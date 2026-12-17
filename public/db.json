@@ -1,0 +1,1874 @@
+[
+  {
+    "id": 1,
+    "question": "Tuproqshunoslik va dehqonchilik fani qishloq xo'jaligi ekinlaridan samarali hosil olishda nimani o'rganadi?",
+    "options": [
+      "Yerlardan oqilona foydalanish usullarini",
+      "O'simliklarning genetik tuzilishi xossasini",
+      "Zararkunandalarga qarshi kimyoviy preparatni",
+      "Texnikalarning mexanik quvvati imkonini"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 2,
+    "question": "O'zbekiston Respublikasi Konstitutsiyasining 55-moddasiga muvofiq yer resurslari kimning boyligi hisoblanadi?",
+    "options": [
+      "Xususiy korxonalar tasarrufidagi mulk",
+      "Umumxalq boyligi va davlat muhofazasida",
+      "Mahalliy hokimliklar balansidagi vosita",
+      "Xalqaro tashkilotlar nazoratidagi resurs"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 3,
+    "question": "V.R.Vilyams tuproqning tog' jinslaridan tubdan farq qiladigan qaysi asosiy sifat belgisini mukammal o'rgangan?",
+    "options": [
+      "Tuproqning mexanik zichlik ko'rsatkichini",
+      "Tuproqning geologik yoshi va davrini",
+      "Tuproqning unumdorlik xossasi va holatini",
+      "Tuproqning minerallashuv darajasi foizini"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 4,
+    "question": "Insoniyat uchun zarur bo'lgan qishloq xo'jalik mahsulotlarining necha foizi tuproqdan foydalanish orqali olinadi?",
+    "options": [
+      "75 foiz miqdoridagi mahsulotlar",
+      "85 foiz miqdoridagi mahsulotlar",
+      "65 foiz miqdoridagi mahsulotlar",
+      "95 foiz miqdoridagi mahsulotlar"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 5,
+    "question": "Yer fondining necha foizi qishloq xo'jaligida dehqonchilik qilish uchun bevosita foydalaniladi?",
+    "options": [
+      "10-11 foiz atrofidagi maydonlar",
+      "20-25 foiz atrofidagi maydonlar",
+      "30-35 foiz atrofidagi maydonlar",
+      "40-45 foiz atrofidagi maydonlar"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 6,
+    "question": "Qadimgi yunon olimi Teofrastning tuproq xossalariga bag'ishlangan mashhur asari qanday nomlanadi?",
+    "options": [
+      "Uy-ro'zg'or xo'jaligi haqida asari",
+      "O'simliklar haqida tadqiqotlar asari",
+      "Turkiston paxta tumanlari asari",
+      "Rossiya va uning yerlari asari"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 7,
+    "question": "Tarixchi Ksenofontning Yunoniston tuproqlari va ulardan foydalanish yoritilgan mashhur asari qanday nomlanadi?",
+    "options": [
+      "O'simliklar haqida tadqiqotlar asari",
+      "Turkiston paxta tumanlari asari",
+      "Uy-ro'zg'or xo'jaligi haqida asari",
+      "Rossiya va uning yerlari asari"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 8,
+    "question": "O'zbekiston tuproqlarini o'rganishning ikkinchi davri qaysi yillarni o'z ichiga qamrab oladi?",
+    "options": [
+      "1932-1943 yillar oralig'idagi davrni",
+      "1943-1963 yillar oralig'idagi davrni",
+      "1963-1992 yillar oralig'idagi davrni",
+      "1920-1932 yillar oralig'idagi davrni"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 9,
+    "question": "Professor N.A.Dimo rahbarligida SAGU qoshida birinchi Tuproqshunoslik va Geobotanika instituti qachon tashkil etilgan?",
+    "options": [
+      "1920-1932 yillardagi ikkinchi davrda",
+      "1932-1943 yillardagi uchinchi davrda",
+      "1943-1963 yillardagi to'rtinchi davrda",
+      "1963-1992 yillardagi beshinchi davrda"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 10,
+    "question": "O'zbekiston tuproqshunosligida uchinchi davrda shakllangan ikkita asosiy ilmiy yo'nalish qaysilar hisoblanadi?",
+    "options": [
+      "Geobotanik va umumiy landshaftshunoslik",
+      "Tuproq-meliorativ va agrotuproqshunoslik",
+      "Ekologik va gidrotexnik geologiya",
+      "Agrokimyoviy va biologik mikrobiologiya"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 11,
+    "question": "O'zbekiston Fanlar Akademiyasi qoshida Tuproqshunoslik instituti nechanchi yilda rasman tashkil qilingan?",
+    "options": [
+      "1932 yilda tashkil etilgan",
+      "1963 yilda tashkil etilgan",
+      "1943 yilda tashkil etilgan",
+      "1920 yilda tashkil etilgan"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 12,
+    "question": "Olim A.A.Rode ta'rifiga ko'ra tuproqning hosil bo'lish jarayoni deganda nima tushuniladi?",
+    "options": [
+      "Minerallarning suvda erish darajasi ko'rsatkichi",
+      "Tog' jinslarining shamolda uvalanish sur'ati",
+      "Organik moddalarning yuvilib ketish foizi",
+      "Moddalar va energiyaning o'zgarishi yig'indisi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 13,
+    "question": "Yer tarixida quruqlik va okeanlar orasida kechadigan moddalarning aylanishi qanday nomlanadi?",
+    "options": [
+      "Katta geologik aylanish jarayoni",
+      "Kichik biologik aylanish jarayoni",
+      "Kichik mikrobiologik aylanish",
+      "Sun'iy agrotexnik aylanish jarayoni"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 14,
+    "question": "Tuproqda biologik to'planish natijasida o'simliklar uchun zarur qaysi muhim elementlar yig'ila boshlaydi?",
+    "options": [
+      "Og'ir metallar hamda zaharli tuzlar",
+      "Kul elementlari hamda azot birikmalari",
+      "Vodorod gazi hamda inert gazlar",
+      "Kremniy oksidi hamda karbonatlar"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 15,
+    "question": "Barcha tuproq genetik gorizontlarining vertikal yig'indisi birgalikda nimani tashkil etadi?",
+    "options": [
+      "Tuproqning mexanik tarkib ko'rsatkichini",
+      "Tuproqning hajmiy massasi miqdorini",
+      "Tuproq profilining yaxlit tuzilishini",
+      "Tuproqning umumiy g'ovaklik hajmini"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 16,
+    "question": "Fizik nurash jarayoni tabiatda qaysi omillar ta'sirida asosiy ko'rinishda sodir bo'ladi?",
+    "options": [
+      "Mikroblar hamda kislotalar ta'sirida",
+      "Kimyoviy gazlar va suv bug'lari ta'sirida",
+      "Mineral o'g'itlar va pestitsidlar ta'sirida",
+      "Harorat o'zgarishi va shamol ta'sirida"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 17,
+    "question": "Yog'ingarchilik miqdori bug'lanishga sarflanadigan suvdan kam bo'lgan tabiiy mintaqa qanday nomlanadi?",
+    "options": [
+      "Arid iklim mintaqasi turi",
+      "Gumid iklim mintaqasi turi",
+      "Nival iklim mintaqasi turi",
+      "Qutbiy iklim mintaqasi turi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 18,
+    "question": "Yirik tog'lar va pasttekisliklar past-balandliklarning qaysi guruhiga bevosita kiradi?",
+    "options": [
+      "Mezo past-balandliklar guruhiga",
+      "Makro past-balandliklar guruhiga",
+      "Mikro past-balandliklar guruhiga",
+      "Nano past-balandliklar guruhiga"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 19,
+    "question": "Mazkur tuproqning to'liq shakllanishi uchun boshlanishidan hozirgi davrgacha o'tgan vaqt qanday nomlanadi?",
+    "options": [
+      "Tuproqning nisbiy yoshi ko'rsatkichi",
+      "Tuproqning biologik yoshi ko'rsatkichi",
+      "Tuproqning mutloq yoshi ko'rsatkichi",
+      "Tuproqning geologik yoshi ko'rsatkichi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 20,
+    "question": "Sug'orma dehqonchilik uchun eng qulay hisoblangan bo'z tuproqlarda gumus miqdori necha foizni tashkil etadi?",
+    "options": [
+      "1-2.5 foiz oralig'idagi miqdorni",
+      "4-7 foiz oralig'idagi miqdorni",
+      "0.5-0.8 foiz oralig'idagi miqdorni",
+      "8-10 foiz oralig'idagi miqdorni"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 21,
+    "question": "Tog' va baland tog' mintaqalarida tarqalgan jigarrang tuproqlarda gumus miqdori necha foizni tashkil etadi?",
+    "options": [
+      "1-2.5 foiz oralig'idagi miqdorni",
+      "4-7 foiz oralig'idagi miqdorni",
+      "0.5-0.8 foiz oralig'idagi miqdorni",
+      "2-3 foiz oralig'idagi miqdorni"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 22,
+    "question": "Daryo vodiylarida yer osti suvlari yaqin joylashgan o'tloqi tuproqlarda chirindi miqdori necha foizni tashkil etadi?",
+    "options": [
+      "0.5-0.8 foiz oralig'idagi miqdorni",
+      "4-7 foiz oralig'idagi miqdorni",
+      "2-3 foiz oralig'idagi miqdorni",
+      "8-10 foiz oralig'idagi miqdorni"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 23,
+    "question": "Inson aralashuvisiz tabiiy omillar ta'sirida yuzaga kelgan tuproq unumdorligi qanday nomlanadi?",
+    "options": [
+      "Sun'iy unumdorlik turi ko'rsatkichi",
+      "Iqtisodiy unumdorlik turi ko'rsatkichi",
+      "Samarali unumdorlik turi ko'rsatkichi",
+      "Tabiiy unumdorlik turi ko'rsatkichi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 24,
+    "question": "Agrotexnik tadbirlar, sug'orish va o'g'itlash natijasida yaratilgan tuproq unumdorligi qanday nomlanadi?",
+    "options": [
+      "Sun'iy unumdorlik turi ko'rsatkichi",
+      "Tabiiy unumdorlik turi ko'rsatkichi",
+      "Potensial unumdorlik turi ko'rsatkichi",
+      "Boshlang'ich unumdorlik turi ko'rsatkichi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 25,
+    "question": "Tuproq morfologiyasi tushunchasining asosiy ta'rifini V.V.Dokuchaevdan so'ng kim har tomonlama mustahkamlagan?",
+    "options": [
+      "Olim S.A.Zaxarov",
+      "Olim V.R.Vilyams",
+      "Olim N.A.Dimo",
+      "Olim A.A.Rode"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 26,
+    "question": "Tuproqning morfologik belgilari dala sharoitida qaysi usul yordamida bevosita o'rganiladi?",
+    "options": [
+      "Tuproq monoliti yordamida",
+      "Maxsus tuproq kesmasi yordamida",
+      "Laboratoriya pipetkasi yordamida",
+      "Elektron mikroskop yordamida"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 27,
+    "question": "Gumusli-akkumulyativ qatlam tuproq profilida qaysi harfli indeks bilan belgilanadi?",
+    "options": [
+      "B harfli indeksi bilan",
+      "C harfli indeksi bilan",
+      "A harfli indeksi bilan",
+      "D harfli indeksi bilan"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 28,
+    "question": "Illyuvial yoki o'tkinchi qatlam tuproq profilida qaysi harfli indeks bilan belgilanadi?",
+    "options": [
+      "A harfli indeksi bilan",
+      "C harfli indeksi bilan",
+      "D harfli indeksi bilan",
+      "B harfli indeksi bilan"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 29,
+    "question": "Tuproq hosil bo'lish jarayonida kam o'zgargan ona jins qaysi indeksi bilan ko'rsatiladi?",
+    "options": [
+      "C harfli indeksi bilan",
+      "A harfli indeksi bilan",
+      "B harfli indeksi bilan",
+      "D harfli indeksi bilan"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 30,
+    "question": "Tuproq tarkibida temir oksidi birikmalari ko'p bo'lganda uning rangi qanday bo'ladi?",
+    "options": [
+      "Qora rang tusida bo'ladi",
+      "Qizil rang tusida bo'ladi",
+      "Oqish rang tusida bo'ladi",
+      "Sariq rang tusida bo'ladi"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 31,
+    "question": "Diametri 0.25 mm dan 10 mm gacha bo'lgan tuproq agregatlari qanday nomlanadi?",
+    "options": [
+      "Mikrodonadorlik agregatlari turi",
+      "Megadonadorlik agregatlari turi",
+      "Makrodonadorlik agregatlari turi",
+      "Kolloidlar agregatlari turi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 32,
+    "question": "Diametri 0.25 mm dan kichik bo'lgan tuproq zarrachalari qanday nomlanadi?",
+    "options": [
+      "Makrodonadorlik agregatlari turi",
+      "Megadonadorlik agregatlari turi",
+      "Skeletli agregatlar turi hisoblanadi",
+      "Mikrodonadorlik agregatlari turi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 33,
+    "question": "Diametri 10 mm dan katta bo'lgan tuproq agregat bo'laklari qanday nomlanadi?",
+    "options": [
+      "Megadonadorlik agregatlari turi",
+      "Mikrodonadorlik agregatlari turi",
+      "Makrodonadorlik agregatlari turi",
+      "Kolloidlar agregatlari turi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 34,
+    "question": "Hayvonlarning suyagi va o'simliklar qoldig'i tuproqning qaysi turdagi qo'shilmasiga kiradi?",
+    "options": [
+      "Mineral qo'shilma turiga kiradi",
+      "Biologik qo'shilma turiga kiradi",
+      "Arxeologik qo'shilma turiga kiradi",
+      "Kimyoviy qo'shilma turiga kiradi"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 35,
+    "question": "Tosh va shag'al bo'laklari tuproq morfologiyasida qaysi turdagi qo'shilmaga kiradi?",
+    "options": [
+      "Biologik qo'shilma turiga kiradi",
+      "Arxeologik qo'shilma turiga kiradi",
+      "Mineral qo'shilma turiga kiradi",
+      "Genetik qo'shilma turiga kiradi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 36,
+    "question": "Ko'mir bo'laklari va uy-ro'zg'or buyumlari sinig'i qanday qo'shilma hisoblanadi?",
+    "options": [
+      "Biologik qo'shilma turiga kiradi",
+      "Mineral qo'shilma turiga kiradi",
+      "Tabiiy qo'shilma turiga kiradi",
+      "Arxeologik qo'shilma turiga kiradi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 37,
+    "question": "Tuproq qatlamida to'plangan kalsiy xlorid va gips tuzlari qanday yangi yaralma hisoblanadi?",
+    "options": [
+      "Kimyoviy yangi yaralma hisoblanadi",
+      "Biologik yangi yaralma hisoblanadi",
+      "Arxeologik yangi yaralma hisoblanadi",
+      "Fizikaviy yangi yaralma hisoblanadi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 38,
+    "question": "Ishlov beriladigan tuproqlardagi haydalma qatlam qaysi harfli indeks bilan ko'rsatiladi?",
+    "options": [
+      "Ach harfli indeksi bilan",
+      "Ao harfli indeksi bilan",
+      "Ah harfli indeksi bilan",
+      "T harfli indeksi bilan"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 39,
+    "question": "O'simliklarning organik qoldiqlaridan iborat organogen to'shama qaysi indeks bilan belgilanadi?",
+    "options": [
+      "Ao harfli indeksi bilan",
+      "Ah harfli indeksi bilan",
+      "Ach harfli indeksi bilan",
+      "G harfli indeksi bilan"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 40,
+    "question": "Torfli organogen gorizont tuproq profilida qaysi harfli indeks bilan ko'rsatiladi?",
+    "options": [
+      "G harfli indeksi bilan",
+      "T harfli indeksi bilan",
+      "S harfli indeksi bilan",
+      "D harfli indeksi bilan"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 41,
+    "question": "Tuproq profilidagi barcha gley qatlam qaysi harfli indeks bilan belgilanadi?",
+    "options": [
+      "T harfli indeksi bilan",
+      "S harfli indeksi bilan",
+      "G harfli indeksi bilan",
+      "D harfli indeksi bilan"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 42,
+    "question": "Tuproqning eng ustki to'q rangli va oziq moddalarga boy qatlami qanday nomlanadi?",
+    "options": [
+      "O'tuvchi illyuvial qatlam",
+      "Birlamchi ona jins qatlami",
+      "Ostki g'ovak qatlam",
+      "Gumusli haydalma qatlam"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 43,
+    "question": "Yuqoridan yuvilib tushgan moddalar to'planadigan zichroq qatlam qanday nomlanadi?",
+    "options": [
+      "O'tuvchi illyuvial qatlam",
+      "Gumusli haydalma qatlam",
+      "Birlamchi ona jins qatlami",
+      "Torfli organogen qatlam"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 44,
+    "question": "Tuproq hosil bo'lish jarayoni deyarli ta'sir qilmagan dastlabki tog' jinsi nima deyiladi?",
+    "options": [
+      "Gumusli haydalma qatlam",
+      "Birlamchi ona jins qatlami",
+      "O'tuvchi illyuvial qatlam",
+      "Chimli organogen qatlam"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 45,
+    "question": "Diametri 1 mm dan katta bo'lgan mineral zarrachalar guruhi qanday nomlanadi?",
+    "options": [
+      "Tuproqning skeletli zarrachalari",
+      "Tuproqning melkozem zarrachalari",
+      "Tuproqning fizik loy zarrachalari",
+      "Tuproqning kolloidli zarrachalari"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 46,
+    "question": "Melkozem tarkibidagi diametri 0.01 mm dan katta bo'lgan zarrachalar qanday nomlanadi?",
+    "options": [
+      "Fizik loy zarrachalari",
+      "Kolloid zarrachalari",
+      "Fizik qum zarrachalari",
+      "Loyi il zarrachalari"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 47,
+    "question": "Melkozem tarkibidagi diametri 0.01 mm dan kichik bo'lgan zarrachalar qanday nomlanadi?",
+    "options": [
+      "Fizik qum zarrachalari",
+      "Yirik qum zarrachalari",
+      "Shag'alli zarrachalar",
+      "Fizik loy zarrachalari"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 48,
+    "question": "N.A.Kachinskiy tasnifiga ko'ra diametri 0.001 mm dan kichik zarrachalar qanday nomlanadi?",
+    "options": [
+      "Loyli fraksiyasi guruhi",
+      "Mayda changli fraksiya",
+      "O'rta changli fraksiya",
+      "Yirik changli fraksiya"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 49,
+    "question": "Dala sharoitida tuproqning mexanik tarkibini tezkor aniqlashda qaysi usul qo'llaniladi?",
+    "options": [
+      "Pipetka bilan cho'ktirish",
+      "Ho'l usulda barmoqda ezish",
+      "Areometrda zichlikni o'lchash",
+      "Sentrifugalash tahlili usuli"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 50,
+    "question": "Laboratoriyada Stoks qonuniga asoslangan holda o'tkaziladigan klassik usul qanday nomlanadi?",
+    "options": [
+      "Quruq elash usuli",
+      "Barmoqda ezish usuli",
+      "Pipetka tahlili usuli",
+      "Organoleptik tahlil usuli"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 51,
+    "question": "Fizik loy miqdori 20 foizdan kam bo'lgan tuproqlar qaysi guruhga kiradi?",
+    "options": [
+      "O'rta tuproqlar guruhiga",
+      "Og'ir tuproqlar guruhiga",
+      "Soz tuproqlar guruhiga",
+      "Yengil tuproqlar guruhiga"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 52,
+    "question": "Fizik loy miqdori 20 foizdan 60 foizgacha bo'lgan tuproqlar qanday nomlanadi?",
+    "options": [
+      "O'rta qumoq tuproqlar",
+      "Yengil qumloq tuproqlar",
+      "Og'ir gilli tuproqlar",
+      "Sho'rxok cho'l tuproqlar"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 53,
+    "question": "Fizik loy miqdori 60 foizdan ortiq bo'lgan tuproqlar qaysi guruhga kiradi?",
+    "options": [
+      "Yengil qumli tuproqlar",
+      "Og'ir soz tuproqlar",
+      "O'rta qumoq tuproqlar",
+      "Qumloq cho'l tuproqlar"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 54,
+    "question": "Qumloq va yengil qumoq tuproqlarni sug'orishda qanday rejim tavsiya etiladi?",
+    "options": [
+      "Kamdan-kam katta me'yorda",
+      "Mavsumda bir yuqori me'yorda",
+      "Tez-tez hamda kam me'yorda",
+      "Qishki sug'orish mavsumida"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 55,
+    "question": "Og'ir qumoq va soz tuproqlarni sug'orishda qanday rejim qo'llanilishi lozim?",
+    "options": [
+      "Tez-tez va kam me'yorda",
+      "Har kuni kichik dozada",
+      "Maxsus yomg'irlatish usulida",
+      "Kamroq va katta me'yorda"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 56,
+    "question": "Og'ir soz va gilli tuproqlarning fizik xossalarini yaxshilash uchun qanday tadbir o'tkaziladi?",
+    "options": [
+      "Tuproqni gillash va oqizish",
+      "Chuqur yumshatish va qum solish",
+      "Yuzaki boronalash va molalash",
+      "Maxsus sentrifuga tahlil usuli"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 57,
+    "question": "Sho'rtob og'ir tuproqlarga donador struktura hosil qilish uchun qaysi modda solinadi?",
+    "options": [
+      "Qum moddasi solinadi",
+      "Kolloid moddasi solinadi",
+      "Gips moddasi solinadi",
+      "Bentonit moddasi solinadi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 58,
+    "question": "Ma'lum hajmdagi absolyut quruq tuproq qattiq qismi og'irligining suv og'irligiga nisbati nima?",
+    "options": [
+      "Tuproqning hajmiy og'irligi",
+      "Tuproqning umumiy g'ovakligi",
+      "Tuproqning plastiklik darajasi",
+      "Tuproqning solishtirma og'irligi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 59,
+    "question": "Tabiiy holati saqlangan quruq tuproq og'irligining suv og'irligiga nisbati qanday nomlanadi?",
+    "options": [
+      "Tuproqning hajmiy og'irligi",
+      "Tuproqning solishtirma og'irligi",
+      "Tuproqning g'ovaklik hajmi",
+      "Tuproqning ilashimlik xossasi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 60,
+    "question": "Umuman tuproqlarning o'rtacha solishtirma og'irligi qaysi oraliqda bo'ladi?",
+    "options": [
+      "1.2-1.4 g/sm3 atrofida",
+      "2.5-2.6 g/sm3 atrofida",
+      "0.9-1.1 g/sm3 atrofida",
+      "3.2-3.5 g/sm3 atrofida"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 61,
+    "question": "Sug'oriladigan bo'z tuproqlarning hajmiy og'irligi o'rtacha qancha qiymatga teng bo'ladi?",
+    "options": [
+      "2.5-2.6 g/sm3 atrofida",
+      "0.5-0.8 g/sm3 atrofida",
+      "1.2-1.4 g/sm3 atrofida",
+      "1.7-1.9 g/sm3 atrofida"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 62,
+    "question": "Og'ir mexanikaviy tarkibli botqoq tuproqlarning hajmiy og'irligi qanchaga teng bo'ladi?",
+    "options": [
+      "0.9-1.1 g/sm3 atrofida",
+      "2.5-2.6 g/sm3 atrofida",
+      "1.2-1.4 g/sm3 atrofida",
+      "1.7-1.9 g/sm3 atrofida"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 63,
+    "question": "Tuproq zarrachalari va agregatlari orasidagi umumiy bo'shliqlar yig'indisi nima deyiladi?",
+    "options": [
+      "Tuproqning umumiy g'ovakligi",
+      "Tuproqning hajmiy og'irligi",
+      "Tuproqning solishtirma og'irligi",
+      "Tuproqning qovushma zichligi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 64,
+    "question": "Tuproqlarda umumiy g'ovaklikning hajmi odatda necha foiz atrofida bo'lishi mumkin?",
+    "options": [
+      "5-10 foiz atrofida",
+      "25-80 foiz atrofida",
+      "85-95 foiz atrofida",
+      "10-15 foiz atrofida"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 65,
+    "question": "Mayda loyqa zarrachalar va mikroagregatlar oralig'ida qanday g'ovaklik hosil bo'ladi?",
+    "options": [
+      "Nokapillyar g'ovaklik turi",
+      "Megag'ovakliklar turi",
+      "Kapillyar g'ovaklik turi",
+      "Aeratsiya g'ovakligi turi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 66,
+    "question": "Yirik mexanik elementlar va makrostrukturalar oralig'ida qaysi turdagi g'ovaklik vujudga keladi?",
+    "options": [
+      "Kapillyar g'ovaklik turi",
+      "Mikrog'ovakliklar turi",
+      "Birikkan g'ovaklik turi",
+      "Nokapillyar g'ovaklik turi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 67,
+    "question": "Namlangan tuproqning tashqi kuch ta'sirida shaklini o'zgartirish va saqlash xossasi nima?",
+    "options": [
+      "Tuproqning plastiklik xossasi",
+      "Tuproqning yopishqoqlik xossasi",
+      "Tuproqning bo'kish xossasi",
+      "Tuproqning qattiqlik xossasi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 68,
+    "question": "Tuproqning ishchi organlar va qishloq xo'jalik qurollariga yopishib qolish xususiyati nima?",
+    "options": [
+      "Tuproqning plastiklik xossasi",
+      "Tuproqning yopishqoqlik xossasi",
+      "Tuproqning cho'kish xossasi",
+      "Tuproqning ilashimlik xossasi"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 69,
+    "question": "Suvda ivigan tuproq zarrachalaring suvni shimib hajmini kengaytirishi qanday nomlanadi?",
+    "options": [
+      "Tuproqning cho'kish xossasi",
+      "Tuproqning qattiqlik xossasi",
+      "Tuproqning bo'kish xossasi",
+      "Tuproqning plastiklik xossasi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 70,
+    "question": "Tuproq unumdor ustki qatlamining suv oqimi yoki shamol ta'sirida yemirilishi nima deyiladi?",
+    "options": [
+      "Tuproq eroziyasi jarayoni",
+      "Tuproqning deflyatsiyasi",
+      "Tuproqning kolmatatsiyasi",
+      "Tuproqning salinizatsiyasi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 71,
+    "question": "Shamol kuchi ta'sirida tuproq zarrachalarining ko'chishi va uchirilishi qanday nomlanadi?",
+    "options": [
+      "Irrigatsiya eroziyasi",
+      "Deflyatsiya hodisasi turi",
+      "Qor erishi eroziyasi turi",
+      "Podzollashish jarayoni"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 72,
+    "question": "Inson faoliyati va noto'g'ri agrotexnika ta'sirida sodir bo'ladigan eroziya nima deyiladi?",
+    "options": [
+      "Tabiiy geologik eroziya",
+      "Nival muzlik eroziyasi",
+      "Antropogen eroziya turi",
+      "Boshlang'ich eroziya"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 73,
+    "question": "Inson ishtirokisiz tabiiy omillar ta'sirida sekin kechadigan yemirilish qanday nomlanadi?",
+    "options": [
+      "Antropogen eroziya turi",
+      "Irrigatsiya eroziyasi",
+      "Sug'orish eroziyasi",
+      "Tabiiy geologik eroziya"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 74,
+    "question": "Suv eroziyasining harakati odatda yer yuzasining nishabligi necha darajadan ortganda boshlanadi?",
+    "options": [
+      "1 darajadan ortganda",
+      "5 darajadan ortganda",
+      "10 darajadan ortganda",
+      "15 darajadan ortganda"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 75,
+    "question": "Qiya yerlarni noto'g'ri sug'orish natijasida kelib chiqadigan suv eroziyasi qanday nomlanadi?",
+    "options": [
+      "Yomg'ir eroziyasi turi",
+      "Irrigatsiya eroziyasi turi",
+      "Qor erishi eroziyasi turi",
+      "Deflyatsiya hodisasi turi"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 76,
+    "question": "Suv eroziyasi ta'sirida haydalma A qatlamning yarmi yuvilgan tuproqlar qanday ataladi?",
+    "options": [
+      "O'rtacha yuvilgan tuproqlar",
+      "Kuchli yuvilgan tuproqlar",
+      "Kam yuvilgan tuproqlar guruhi",
+      "Nisbatan yemirilgan tuproqlar"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 77,
+    "question": "Haydalma A qatlamning yarmidan ko'p qismi yuvilib ketgan tuproqlar qanday guruhlanadi?",
+    "options": [
+      "Kam yuvilgan tuproqlar",
+      "Kuchli yuvilgan tuproqlar",
+      "Loyqa bosgan tuproqlar",
+      "O'rtacha yuvilgan tuproqlar"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 78,
+    "question": "A qatlam to'liq va B qatlam qisman yuvilgan tuproqlar qaysi guruhga kiradi?",
+    "options": [
+      "Kuchli yuvilgan tuproqlar",
+      "Kam yuvilgan tuproqlar",
+      "O'rtacha yuvilgan tuproqlar",
+      "Eroziyaga uchramagan tuproqlar"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 79,
+    "question": "Dala chetlariga ekilgan ihota daraxtzorlari shamol tezligini necha foizga pasaytiradi?",
+    "options": [
+      "10-20 foizga pasaytiradi",
+      "30-50 foizga pasaytiradi",
+      "70-80 foizga pasaytiradi",
+      "90-95 foizga pasaytiradi"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 80,
+    "question": "Tik tog' yonbag'irlarini zinapoya shaklida tekislab bog' barpo etish usuli nima?",
+    "options": [
+      "Chizellash agrotexnik tadbiri",
+      "Mulchalash o'rmon tadbiri",
+      "Terrasalash gidrotexnik tadbiri",
+      "Kolmataj meliorativ tadbiri"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 81,
+    "question": "Cho'l hududlarida qum ko'chishini to'xtatish uchun qaysi o'simliklar ekib ko'paytiriladi?",
+    "options": [
+      "Beda, esparset va g'alla",
+      "Terak, qayrag'och va tut",
+      "G'o'za, makkajo'xori va sholi",
+      "Saksovul, qandim va cherkez"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 82,
+    "question": "Kuchma qum betini kimyoviy polimerlar bilan mustahkamlashda qaysi preparatlar ishlatiladi?",
+    "options": [
+      "K-4 va K-9 preparatlari",
+      "100 ballik o'lchov shkalasi",
+      "2,4-D va Tur preparatlari",
+      "Nitroammofoska va karbamid"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 83,
+    "question": "Tog'oldi adirlarida suv eroziyasiga qarshi qanday sug'orish komplekslari tavsiya etiladi?",
+    "options": [
+      "Bostirib ko'lmaklatish",
+      "Yomg'irlatish uskunalari",
+      "Zax qochirish zovurlari",
+      "Egatlab oqizib sug'orish"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 84,
+    "question": "Yerni ag'darmasdan yumshatish va ang'izni dala yuzida qoldirish texnologiyasi nima?",
+    "options": [
+      "Chuqur shudgorlash texnologiyasi",
+      "Yonlama terrasalash texnologiyasi",
+      "No-till nol ishlov texnologiyasi",
+      "An'anaviy haydash texnologiyasi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 85,
+    "question": "Dalalarni nishablikka ko'ndalang joylashtirish eroziyaga qarshi qaysi kompleks tadbirga kiradi?",
+    "options": [
+      "Gidrotexnik tadbirlar majmuasiga",
+      "O'rmon-meliorativ tadbirlar majmuasiga",
+      "Kimyoviy hisoblangan tadbirlarga",
+      "Tashkiliy-xo'jalik tadbirlari majmuasiga"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 86,
+    "question": "Nishablikka ko'ndalang haydash va egat olish qaysi kompleks tadbirlar guruhiga kiradi?",
+    "options": [
+      "Agrotexnik tadbirlar majmuasiga",
+      "Tashkiliy-xo'jalik majmuaga",
+      "Gidrotexnik muhandislik majmuasiga",
+      "O'rmon-meliorativ majmuaga"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 87,
+    "question": "Jarliklar yoqasiga ildizi baquvvat daraxtlar ekish qaysi kompleks tadbirlarga kiradi?",
+    "options": [
+      "Agrotexnik tadbirlari majmuasiga",
+      "O'rmon-meliorativ tadbirlari majmuasiga",
+      "Tashkiliy-xo'jalik tadbirlari majmuasiga",
+      "Gidrotexnik tadbirlari majmuasiga"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 88,
+    "question": "Marzalar va selxonalar qurish eroziyaga qarshi kurashning qaysi turiga kiradi?",
+    "options": [
+      "Agrotexnik tadbirlar majmuasiga",
+      "Tashkiliy-xo'jalik tadbirlariga",
+      "Gidrotexnik tadbirlar majmuasiga",
+      "O'rmon-meliorativ majmuasiga"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 89,
+    "question": "Eroziyaga uchragan yerlarda qaysi ekinlar ulushini oshirish tuproqni himoya qiladi?",
+    "options": [
+      "0.75 sho'rlanganlik ko'rsatkichi",
+      "0.60 sho'rlanganlik ko'rsatkichi",
+      "Sholi va poliz ekinlari",
+      "Beda va ko'p yillik o'tlar"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 90,
+    "question": "Shamol harakatiga nisbatan asosiy ihota daraxtzorlari qanday holatda joylashtiriladi?",
+    "options": [
+      "Shamolga perpendikulyar holda",
+      "Shamol yo'nalishiga parallel",
+      "Shamol bo'ylab burchak ostida",
+      "Ixtiyoriy tartibsiz yo'nalishda"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 91,
+    "question": "Ihota daraxtlari shamol kuchi ta'sirini daraxt balandligiga nisbatan necha barobar masofada kamaytiradi?",
+    "options": [
+      "5-10 marta uzoq masofada",
+      "20-30 marta uzoq masofada",
+      "50-60 marta uzoq masofada",
+      "100 marta uzoq masofada"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 92,
+    "question": "Shamol eroziyasi natijasida tuproq ustki qatlamining uchib ketishi qaysi hududlarda ko'p uchraydi?",
+    "options": [
+      "Yuqori namlikli gumid zonalarda",
+      "Baland muzlikli nival mintaqalarda",
+      "O'rmonsiz qurg'oqchil rayonlarda",
+      "Botqoqlashgan daryo bo'ylarida"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 93,
+    "question": "Chorva mollarini belgilangan me'yoridan ortiq boqish eroziyaning qaysi turini kuchaytiradi?",
+    "options": [
+      "Antropogen suv va shamol eroziyasini",
+      "Nival muzlik va erish eroziyasini",
+      "Tabiiy geologik eroziya turini",
+      "Yomon baholangan 1-2 sinf guruhi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 94,
+    "question": "Tuproqning unumdorlik darajasini ballik shkala bo'yicha qiyosiy baholash nima deyiladi?",
+    "options": [
+      "Tuproq bonitirovkasi jarayoni",
+      "Tuproqning iqtisodiy bahosi",
+      "Tuproq kadastri ro'yxati",
+      "Tuproqning meliorativ tavsifi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 95,
+    "question": "Tuproq bonitirovkasini o'tkazishda baholash necha ballik yopiq shkala bo'yicha amalga oshiriladi?",
+    "options": [
+      "10 ballik yopiq shkala bo'yicha",
+      "100 ballik yopiq shkala bo'yicha",
+      "50 ballik yopiq shkala bo'yicha",
+      "5 ballik yopiq shkala bo'yicha"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 96,
+    "question": "Bonitirovka qilishda barcha xossalari ideal bo'lgan etalon tuproq necha ball deb olinadi?",
+    "options": [
+      "80 ball deb qabul qilinadi",
+      "90 ball deb qabul qilinadi",
+      "100 ball deb qabul qilinadi",
+      "50 ball deb qabul qilinadi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 97,
+    "question": "Tipik bo'z tuproqlarning 1 gektarida necha tonna gumus bo'lganda 100 balli etalon olinadi?",
+    "options": [
+      "100 tonna gumus bo'lganda",
+      "150 tonna gumus bo'lganda",
+      "80 tonna gumus bo'lganda",
+      "125 tonna gumus bo'lganda"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 98,
+    "question": "Qishloq xo'jaligida 10 yildan kam foydalaniladigan yerlar qanday sug'oriladigan tuproqlarga kiradi?",
+    "options": [
+      "Yangi o'zlashtirilgan tuproqlar",
+      "Qadimdan sug'oriladigan tuproqlar",
+      "Yangidan sug'oriladigan tuproqlar",
+      "Madaniylashgan unumdor tuproqlar"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 99,
+    "question": "Hosildorligi 30-40 sentnerni tashkil etadigan yerlar qanday madaniylashgan tuproqlarga kiradi?",
+    "options": [
+      "Kam madaniylashgan tuproqlar",
+      "Yuqori madaniylashgan tuproqlar",
+      "O'rtacha madaniylashgan tuproqlar",
+      "Yangi o'zlashtirilgan tuproqlar"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 100,
+    "question": "Sug'oriladigan tuproqlarga yengil va o'rta qumoqli mexanik tarkib uchun qaysi koeffitsiyent qo'llaniladi?",
+    "options": [
+      "0.9 qumoq mexanik tarkib koeffitsiyenti",
+      "0.8 qumoq mexanik tarkib koeffitsiyenti",
+      "1.0 qumoq mexanik tarkib koeffitsiyenti",
+      "0.7 qumoq mexanik tarkib koeffitsiyenti"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 101,
+    "question": "Sug'oriladigan tuproqlarga og'ir qumoqli mexanik tarkib uchun qaysi kamaytiruvchi koeffitsiyent beriladi?",
+    "options": [
+      "1.0 og'ir qumoq mexanik koeffitsiyenti",
+      "0.8 og'ir qumoq mexanik koeffitsiyenti",
+      "0.7 og'ir qumoq mexanik koeffitsiyenti",
+      "0.9 og'ir qumoq mexanik koeffitsiyenti"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 102,
+    "question": "Qumli mexanik tarkibli tuproqlarga bonitirovka o'tkazishda qaysi kamaytiruvchi koeffitsiyent qo'llaniladi?",
+    "options": [
+      "1.0 qumli mexanik tarkib koeffitsiyenti",
+      "0.7 qumli mexanik tarkib koeffitsiyenti",
+      "0.9 qumli mexanik tarkib koeffitsiyenti",
+      "0.8 qumli mexanik tarkib koeffitsiyenti"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 103,
+    "question": "O'rtacha sho'rlangan tuproqlar uchun bonitirovka o'tkazishda qaysi kamaytiruvchi koeffitsiyent ishlatiladi?",
+    "options": [
+      "0.75 o'rtacha sho'rlangan koeffitsiyent",
+      "0.60 o'rtacha sho'rlangan koeffitsiyent",
+      "0.70 o'rtacha sho'rlangan koeffitsiyent",
+      "1.00 o'rtacha sho'rlangan koeffitsiyent"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 104,
+    "question": "Kuchli sho'rlangan tuproqlarning bonitet ballini aniqlashda qaysi koeffitsiyent qo'llaniladi?",
+    "options": [
+      "0.75 kuchli sho'rlangan koeffitsiyent",
+      "0.70 kuchli sho'rlangan koeffitsiyent",
+      "0.90 kuchli sho'rlangan koeffitsiyent",
+      "0.60 kuchli sho'rlangan koeffitsiyent"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 105,
+    "question": "Janubiy iqlim mintaqasida issiqlik bilan ta'minlanganlik bo'yicha qaysi koeffitsiyent belgilangan?",
+    "options": [
+      "1.0 janubiy iqlim koeffitsiyenti",
+      "0.95 janubiy iqlim koeffitsiyenti",
+      "0.90 janubiy iqlim koeffitsiyenti",
+      "0.80 janubiy iqlim koeffitsiyenti"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 106,
+    "question": "Markaziy iqlim mintaqasida issiqlik ko'rsatkichiga muvofiq qaysi tabaqalashtirish koeffitsiyenti qo'llaniladi?",
+    "options": [
+      "1.00 markaziy iqlim koeffitsiyenti",
+      "0.95 markaziy iqlim koeffitsiyenti",
+      "0.90 markaziy iqlim koeffitsiyenti",
+      "0.75 markaziy iqlim koeffitsiyenti"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 107,
+    "question": "Shimoliy iqlim mintaqasida issiqlik ta'minoti bo'yicha qaysi tabaqalashtirish koeffitsiyenti olinadi?",
+    "options": [
+      "1.00 shimoliy iqlim koeffitsiyenti",
+      "0.95 shimoliy iqlim koeffitsiyenti",
+      "0.90 shimoliy iqlim koeffitsiyenti",
+      "0.70 shimoliy iqlim koeffitsiyenti"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 108,
+    "question": "Bonitet bali 81-100 oralig'ida bo'lgan tuproqlar qaysi sifat toifasiga kiradi?",
+    "options": [
+      "Yaxshi hisoblangan 7-8 sinf",
+      "O'rtacha hisoblangan 5-6 sinf",
+      "Yomon sanalgan 1-2 sinf guruhiga",
+      "Eng yaxshi 9-10 sinf toifasi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 109,
+    "question": "Bonitet bali 61-80 oralig'ida bo'lgan yerlar qaysi kadastr guruhini tashkil etadi?",
+    "options": [
+      "Yaxshi hisoblangan 7-8 sinf",
+      "Eng yaxshi 9-10 sinf toifasi",
+      "O'rtacha hisoblangan 5-6 sinf",
+      "O'rtachadan past 3-4 sinf"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 110,
+    "question": "Bonitet bali 41-60 oralig'ida bo'lgan tuproqlar qaysi sinf guruhiga ajratiladi?",
+    "options": [
+      "Yaxshi hisoblangan 7-8 sinf",
+      "O'rtacha hisoblangan 5-6 sinf",
+      "O'rtachadan past 3-4 sinf",
+      "Yomon sanalgan 1-2 sinf guruhiga"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 111,
+    "question": "Bonitet bali 21-40 oralig'ida bo'lgan yerlar qaysi sifat sinfiga kiritiladi?",
+    "options": [
+      "O'rtacha hisoblangan 5-6 sinf",
+      "Yomon sanalgan 1-2 sinf",
+      "O'rtachadan past 3-4 sinf",
+      "Yaxshi hisoblangan 7-8 sinf"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 112,
+    "question": "Bonitet bali 1-20 oralig'ida bo'lgan kuchli sho'rlangan yerlar qanday ataladi?",
+    "options": [
+      "O'rtachadan past 3-4 sinf",
+      "O'rtacha hisoblangan 5-6 sinf",
+      "Yaxshi hisoblangan 7-8 sinf",
+      "Yomon hisoblangan 1-2 sinf"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 113,
+    "question": "Tuproq unumdorligi hisobiga olinadigan qo'shimcha daromad qanday nomlanadi?",
+    "options": [
+      "Yalpi mahsulotning umumiy qiymati",
+      "Tabaqalashgan daromad ko'rsatkichi",
+      "Ishlab chiqarish xarajatlari hajmi",
+      "Normal rejalangan hosildorlik"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 114,
+    "question": "O‘simliklarning yashash sharoitiga ta’sir qiluvchi kosmik (koinot) omillar qaysilar?",
+    "options": [
+      "Yorug'lik, issiqlik va havo",
+      "Suv va ozuqa moddalari",
+      "Mineral va organik o'g'itlar",
+      "Tuzlar va chirindi miqdori"
+    ],
+    "correctIndex": 0,
+    "answerSource": "sourceExcerpts"
+  },
+  {
+    "id": 115,
+    "question": "Inson mehnati va bilimi bilan to'liq boshqariladigan tuproq omillari qaysilar?",
+    "options": [
+      "Yorug'lik hamda issiqlik",
+      "Suv va ozuqa moddalari",
+      "Atmosfera bosimi va shamol",
+      "Kun uzunligi va harorat"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 116,
+    "question": "G'o'za va pomidor kabi o'simliklar uchun kun davomida yorug'lik davri qancha bo'lishi kerak?",
+    "options": [
+      "14-17 soat oralig'ida",
+      "4-6 soat oralig'ida",
+      "18-20 soat oralig'ida",
+      "8-12 soat oralig'ida"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 117,
+    "question": "Bug'doy va suli kabi ekinlar uchun kun davomida yorug'lik davri qancha bo'lishi zarur?",
+    "options": [
+      "14-17 soat oralig'ida",
+      "8-12 soat oralig'ida",
+      "5-7 soat oralig'ida",
+      "20-22 soat oralig'ida"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 118,
+    "question": "G'o'za urug'i tuproqda harorat necha daraja bo'lganda ko'kara boshlaydi?",
+    "options": [
+      "+1..+2 gradus issiqda",
+      "+12..+14 gradus issiqda",
+      "+5..+6 gradus issiqda",
+      "+20..+25 gradus issiqda"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 119,
+    "question": "Bug'doy urug'i tuproqda harorat necha darajadan boshlab unib chiqadi?",
+    "options": [
+      "+12..+14 gradus issiqda",
+      "+8..+10 gradus issiqda",
+      "+1..+2 gradus issiqda",
+      "+15..+18 gradus issiqda"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 120,
+    "question": "Makkajo'xori va soya urug'i tuproqda harorat qancha bo'lganda unadi?",
+    "options": [
+      "+1..+2 gradus issiqda",
+      "+15..+20 gradus issiqda",
+      "+25..+30 gradus issiqda",
+      "+8..+10 gradus issiqda"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 121,
+    "question": "G'o'zaning rivojlanishi va ko'sak berishi uchun umumiy foydali harorat yig'indisi qancha?",
+    "options": [
+      "3500-5000 gradus issiqlik",
+      "1300-3000 gradus issiqlik",
+      "1500-1700 gradus issiqlik",
+      "6000-8000 gradus issiqlik"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 122,
+    "question": "Kartoshka o'simligining o'sib-rivojlanishi uchun zarur bo'lgan umumiy harorat necha?",
+    "options": [
+      "3500-5000 gradus issiqlik",
+      "1300-3000 gradus issiqlik",
+      "500-800 gradus issiqlik",
+      "6000-7000 gradus issiqlik"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 123,
+    "question": "G'o'za urug'i unib chiqishi uchun o'z vazniga nisbatan necha foiz suv shimishi shart?",
+    "options": [
+      "40 foiz miqdorida suv",
+      "140 foiz miqdorida suv",
+      "90 foiz miqdorida suv",
+      "15 foiz miqdorida suv"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 124,
+    "question": "Bug'doy urug'i unib chiqishi uchun o'z vazniga nisbatan necha foiz namlik talab qiladi?",
+    "options": [
+      "90 foiz miqdorida namlik",
+      "140 foiz miqdorida namlik",
+      "20 foiz miqdorida namlik",
+      "48-57 foiz miqdorida namlik"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 125,
+    "question": "Beda urug'i ko'karishi uchun o'z vazniga nisbatan necha foiz suv shimishi kerak?",
+    "options": [
+      "140 foiz miqdorida suv",
+      "40 foiz miqdorida suv",
+      "90 foiz miqdorida suv",
+      "50 foiz miqdorida suv"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 126,
+    "question": "Qurg'oqchilikka o'ta chidamli saksovul va yantoq qaysi o'simliklar guruhiga kiradi?",
+    "options": [
+      "Gidrofitlar o'simliklar guruhiga",
+      "Kserofitlar o'simliklar guruhiga",
+      "Mezofitlar o'simliklar guruhiga",
+      "Gigrofitlar o'simliklar guruhiga"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 127,
+    "question": "Suvni juda ko'p talab qiladigan qamich qaysi guruhga kiradi?",
+    "options": [
+      "Kserofitlar o'simliklar guruhiga",
+      "Mezofitlar o'simliklar guruhiga",
+      "Gidrofitlar o'simliklar guruhiga",
+      "Halofitlar o'simliklar guruhiga"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 128,
+    "question": "O'rtacha iqlim sharoitida tarqalgan g'o'za va bug'doy qaysi guruhga mansub?",
+    "options": [
+      "Kserofitlar o'simliklar guruhiga",
+      "Gidrofitlar o'simliklar guruhiga",
+      "Psammofitlar o'simliklar guruhiga",
+      "Mezofitlar o'simliklar guruhiga"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 129,
+    "question": "O'simlik quruq modda to'plashi uchun sarflanadigan suv miqdori nima deyiladi?",
+    "options": [
+      "Transpiratsiya koeffitsienti",
+      "Osmotik bosim ko'rsatkichi",
+      "Turgor bosim ko'rsatkichi",
+      "Suv sig'imi ko'rsatkichi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 130,
+    "question": "Bug'doy o'simligi uchun transpiratsiya koeffitsienti nechaga teng hisoblanadi?",
+    "options": [
+      "646 teng bo'lgan ko'rsatkich",
+      "513 teng bo'lgan ko'rsatkich",
+      "831 teng bo'lgan ko'rsatkich",
+      "368 teng bo'lgan ko'rsatkich"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 131,
+    "question": "O'simliklar tarkibida miqdori 0.02 foizdan ortiq bo'lgan kimyoviy elementlar nima?",
+    "options": [
+      "Makroelementlar oziq guruhi",
+      "Mikroelementlar oziq guruhi",
+      "Ultramikroelementlar oziq guruhi",
+      "Kamyob elementlar guruhi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 132,
+    "question": "O'simlikda oqsil, nuklein kislota va xlorofillning asosi qaysi element?",
+    "options": [
+      "Kaltsi element birikmasi",
+      "Azot elementi birikmasi",
+      "Magniy element birikmasi",
+      "Temir element birikmasi"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 133,
+    "question": "Temir elementi yetishmasligi natijasida o'simlik barglarida qaysi kasallik kelib chiqadi?",
+    "options": [
+      "Vilt kasalligi hodisasi",
+      "Qorakuya kasalligi hodisasi",
+      "Xloroz kasalligi hodisasi",
+      "Zang kasalligi hodisasi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 134,
+    "question": "Haydaladigan yerlarning kam qismidan foydalaniladigan dehqonchilik tizimi nima deyiladi?",
+    "options": [
+      "Ekstensiv dehqonchilik tizimi",
+      "Jadal dehqonchilik tizimi",
+      "Intensiv dehqonchilik tizimi",
+      "Qoloq dehqonchilik tizimi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 135,
+    "question": "G'o'za o'simligi qaysi o'simliklar oilasiga bevosita mansub hisoblanadi?",
+    "options": [
+      "Gulxayrisimonlar oilasiga mansub",
+      "G'alladoshlar oilasiga mansub",
+      "Dukkakdoshlar oilasiga mansub",
+      "Shooradoshlar oilasiga mansub"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 136,
+    "question": "Ingichka tolali Peru g'o'zasi ilmiy tilda qanday nom bilan ataladi?",
+    "options": [
+      "Gossipium hirsutum turi",
+      "Gossipium arboreum turi",
+      "Gossipium barbadense turi",
+      "Gossipium herbaceum turi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 137,
+    "question": "Bir tonna paxta xomashyosidan o'rtacha necha kg tola ajratib olinadi?",
+    "options": [
+      "100-150 kg tola",
+      "500-600 kg tola",
+      "200-250 kg tola",
+      "320-380 kg tola"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 138,
+    "question": "Bir tonna paxtadan ajratib olinadigan chigit miqdori necha kg ni tashkil qiladi?",
+    "options": [
+      "600-640 kg chigit",
+      "300-350 kg chigit",
+      "100-150 kg chigit",
+      "800-850 kg chigit"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 139,
+    "question": "G'o'za poyasida meva hosil qiluvchi shoxlar qanday nomlanadi?",
+    "options": [
+      "Monopodial shoxlar turi",
+      "Vegetativ shoxlar turi",
+      "Simpodial shoxlar turi",
+      "O'suvchi poya shoxlari"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 140,
+    "question": "Simpodial meva shoxidagi bo'g'imlar uzunligi 2-5 sm bo'lsa qaysi tipga kiradi?",
+    "options": [
+      "Ikkinchi tip shoxga kiradi",
+      "Uchinchi tip shoxga kiradi",
+      "To'rtinchi tip shoxga kiradi",
+      "Birinchi tip shoxga kiradi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 141,
+    "question": "Paxta tolasining uzunligi 40-41 mm bo'lsa qaysi tipga mansub bo'ladi?",
+    "options": [
+      "Birinchi tip tolasiga kiradi",
+      "Uchinchi tip tolasiga kiradi",
+      "Beshinchi tip tolasiga kiradi",
+      "Oltinchi tip tolasiga kiradi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 142,
+    "question": "Ingichka tolali paxta navlari tolasining uzunligi bo'yicha qaysi tipga kiradi?",
+    "options": [
+      "Birinchi tip tolasiga kiradi",
+      "Uchinchi tip tolasiga kiradi",
+      "Beshinchi tip tolasiga kiradi",
+      "Oltinchi tip tolasiga kiradi"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 143,
+    "question": "Chigit ekilishi uchun tuproqning 10 sm qatlamida harorat necha daraja bo'lishi shart?",
+    "options": [
+      "5-8 gradus issiqda",
+      "20-25 gradus issiqda",
+      "14-16 gradus issiqda",
+      "30-35 gradus issiqda"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 144,
+    "question": "G'o'zaning pishib yetilishi uchun jami foydali harorat yig'indisi necha daraja?",
+    "options": [
+      "800-1000 gradus issiqlik",
+      "3000-3500 gradus issiqlik",
+      "500-600 gradus issiqlik",
+      "1700-2000 gradus issiqlik"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 145,
+    "question": "O'rta tolali paxta navlarining vegetatsiya davri necha kunni tashkil etadi?",
+    "options": [
+      "125-150 kun oralig'ida",
+      "80-100 kun oralig'ida",
+      "180-200 kun oralig'ida",
+      "210-230 kun oralig'ida"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 146,
+    "question": "Ingichka tolali paxta navlarining vegetatsiya davri necha kun davom etadi?",
+    "options": [
+      "100-110 kun oralig'ida",
+      "145-150 kun oralig'ida",
+      "180-190 kun oralig'ida",
+      "200-220 kun oralig'ida"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 147,
+    "question": "G'o'za urug'i ekilayotganda kasalliklarga qarshi qaysi preparat bilan dorilanadi?",
+    "options": [
+      "Tur preparati vositasi",
+      "2,4-D preparat vositasi",
+      "Fentiuram preparati bilan",
+      "K-4 preparati vositasi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 148,
+    "question": "Tuksizlantirilgan chigitni ekish miqdori har gektarga necha kg belgilanadi?",
+    "options": [
+      "60-70 kg miqdorida",
+      "10-15 kg miqdorida",
+      "100-120 kg miqdorida",
+      "25-30 kg miqdorida"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 149,
+    "question": "Tukli chigitni ekish miqdori har gektarga necha kg qilib belgilanadi?",
+    "options": [
+      "60-70 kg miqdorida",
+      "25-30 kg miqdorida",
+      "10-15 kg miqdorida",
+      "100-120 kg miqdorida"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 150,
+    "question": "G'o'za urug'ining tuproqqa ekilish chuqurligi necha sm bo'lishi kifoya qiladi?",
+    "options": [
+      "1-2 sm chuqurlikda",
+      "4-6 sm chuqurlikda",
+      "10-12 sm chuqurlikda",
+      "15-18 sm chuqurlikda"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 151,
+    "question": "Yagana qilingandan keyin gektariga o'rta tolali paxtadan necha tup ko'chat qoldiriladi?",
+    "options": [
+      "50-60 ming tup",
+      "250-300 ming tup",
+      "110-170 ming tup",
+      "10-20 ming tup"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 152,
+    "question": "G'o'zadan bir tonna paxta hosili yetishtirish uchun necha kg azot talab etiladi?",
+    "options": [
+      "20 kg azot elementi",
+      "100 kg azot elementi",
+      "10 kg azot elementi",
+      "60 kg azot elementi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  },
+  {
+    "id": 153,
+    "question": "Paxtadan bir tonna hosil yetishtirish uchun necha kg fosfor elementi sarflanadi?",
+    "options": [
+      "20 kg fosfor elementi",
+      "60 kg fosfor elementi",
+      "50 kg fosfor elementi",
+      "100 kg fosfor elementi"
+    ],
+    "correctIndex": 0,
+    "answerSource": "document"
+  },
+  {
+    "id": 154,
+    "question": "Paxta hosilining shudgorlashdan oldin fosforli o'g'itining necha foizi solinadi?",
+    "options": [
+      "20 foiz miqdori",
+      "70 foiz miqdori",
+      "100 foiz miqdori",
+      "10 foiz miqdori"
+    ],
+    "correctIndex": 1,
+    "answerSource": "document"
+  },
+  {
+    "id": 155,
+    "question": "O'rta tolali paxta navlarini zamburug'li qaysi kasallik zararlaydi?",
+    "options": [
+      "Fuzarioz kasalligi",
+      "Qorakuya don kasalligi turi",
+      "Vertitsillyoz vilt kasalligi",
+      "Un-shudring zang kasalligi"
+    ],
+    "correctIndex": 2,
+    "answerSource": "document"
+  },
+  {
+    "id": 156,
+    "question": "Ingichka tolali paxta navlariga vilt kasalligining qaysi turi zarar yetkazadi?",
+    "options": [
+      "Vertitsillyoz kasalligi",
+      "Un-shudring zang kasalligi",
+      "Qorakuya don kasalligi",
+      "Fuzarioz vilt kasalligi"
+    ],
+    "correctIndex": 3,
+    "answerSource": "document"
+  }
+]

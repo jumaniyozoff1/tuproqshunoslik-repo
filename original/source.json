@@ -1,0 +1,2357 @@
+[
+  {
+    "id": 1,
+    "question": "Tuproqshunoslik va dehqonchilik fani qishloq xo'jaligi ekinlaridan samarali hosil olishda nimani o'rganadi?",
+    "options": [
+      "#Yerlardan oqilona foydalanish usullarini",
+      "O'simliklarning genetik tuzilishi xossasini",
+      "Zararkunandalarga qarshi kimyoviy preparatni",
+      "Texnikalarning mexanik quvvati imkonini"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Yerlardan oqilona foydalanish usullarini",
+    "sourceExcerpts": [
+      "Tuproqshunoslik va dehqonchilik fani — tuproqning kelib chiqishi, tarkibi va unumdorligini hamda qishloq xo‘jaligi ekinlaridan yuqori hosil olish uchun yerlardan oqilona foydalanish usullarini o‘rganadigan qishloq xo‘jaligi fanidir."
+    ]
+  },
+  {
+    "id": 2,
+    "question": "O'zbekiston Respublikasi Konstitutsiyasining 55-moddasiga muvofiq yer resurslari kimning boyligi hisoblanadi?",
+    "options": [
+      "Xususiy korxonalar tasarrufidagi mulk",
+      "#Umumxalq boyligi va davlat muhofazasida",
+      "Mahalliy hokimliklar balansidagi vosita",
+      "Xalqaro tashkilotlar nazoratidagi resurs"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Umumxalq boyligi va davlat muhofazasida",
+    "sourceExcerpts": [
+      "O‘zbekiston  Respublikasi  Konstitutsiyasining  55 -   moddasiga muvofiq tabiiy ob’ektlar, jumladan yer, umumhalq boyligi va ular davlat muhofazasida  turadi.  Yerdan  oqilona  foydalanish va  tuproqni  muhofaza qilish,  meliorativ  holatini  yaxshilash,  tabiiy  resurslardan  oqilona foydalanish  umumiy  muammosida  alohida  o‘rin  tutadi.  Tabiatshunos olimlar,  ekologlar,  tuproqshunoslar,  melioratorlar,  iqtisodchilar, huquqshunoslar  tuproq  qatlamining  tez  buzilib  va  ba’zida  o‘rnini to‘ldirib  bo‘lmaydigan  talofatlardan,  shuningdek  keng  tarqalayotgan tuproq  inqirozi  holatlaridan  chuqur  tashvishga  tushib  qolishgan,  bu holatlarga jiddiy e’tibor berilmay kelingan, chunki tuproq qatlami eng avvalo  dehqonchilik,  suv  va  o‘rmon  xo‘jaligida,  sanoat,  qurilish, transport,  aloqa  xo‘jaligida,  geologiya-qidiruv  ishlari  va  boshqa mahsulot  ishlab  chiqarish  uchun  qabul  qilinib  kelingan,  yerdan  oqilona foydalanish va muhofaza qilishga qaratilgan qonunlar yetarli ishlamagan va  takomillashtirilmagan,  natijada  yer  resurslaridan  oqilona foydalanilmagan,  meliorativ  holati  yaxshilanmagan,  tuproqlar sho‘rlanishi, degumifikatsiyasi, eroziyasi, agroximikatlar va og‘ir metallar bilan bulg‘alanish, eng dolzarb masala bu tuproqni vilt bilan kasalanganligi, sahrolanish yoki o‘ta namlanishi, qishloq xo‘jalik  bilan  aloqador  bo‘lmagan  maqsadlar  uchun  yerlarni  tejab tergamasdan  ajratilishi va  hakozolardan  muhofaza  qilinmagan  va  yerlar jadallik bilan tanazzulga yuz tutgan."
+    ]
+  },
+  {
+    "id": 3,
+    "question": "V.R.Vilyams tuproqning tog' jinslaridan tubdan farq qiladigan qaysi asosiy sifat belgisini mukammal o'rgangan?",
+    "options": [
+      "Tuproqning mexanik zichlik ko'rsatkichini",
+      "Tuproqning geologik yoshi va davrini",
+      "#Tuproqning unumdorlik xossasi va holatini",
+      "Tuproqning minerallashuv darajasi foizini"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Tuproqning unumdorlik xossasi va holatini",
+    "sourceExcerpts": [
+      "Unumdorlik tuproqning o‘simliklarni turli oziq moddalar, suv, xavo xamda issiqlik bilan taminlash qobiliyatidir.Tuproqning tog‘ jinslaridan tubdan farq qiladigan ana shu sifat belgisini mashhur tuproqshunos olim va agronom V.R.Vilyams mukammal o’rgangan va ko’plab tadqiqotlar o’tkazgan. V.R.Vilyamsning tuproq haqidagi tarifida ham unumdorlik xossasi alohida takidlanadi; “Biz tuproq haqida gapirganda o’simliklardan hosil olishni ta’minlaydigan yer shari quruqlik qismining yuqori g‘ovak gorizontlarini tushunamiz”. Unumdorlik xossasining yuzaga kelishi va rivojlanishi natijasidagina yer kishilarning zarur oziq-ovqat mahsulotlari, sanoatni esa xomashyo bilan taminlaydigan qishloq xo‘jalik ishlab chiqarishning asosiy vositasiga aylanadi. O‘simliklarning hayot faoliyati tuproq bilan bevosita bog‘liq. Insonlarning tuproq unumdorligini belgilovchi asosiy xossalar va omillarga ta’sir etishi tufayli ekinlarning yaxshi o’sib rivojlanishi uchun zarur shart -sharoitlar yaratiladi va yuqori hosil olish ta’minlanadi."
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Insoniyat uchun zarur bo'lgan qishloq xo'jalik mahsulotlarining necha foizi tuproqdan foydalanish orqali olinadi?",
+    "options": [
+      "75 foiz miqdoridagi mahsulotlar",
+      "85 foiz miqdoridagi mahsulotlar",
+      "65 foiz miqdoridagi mahsulotlar",
+      "#95 foiz miqdoridagi mahsulotlar"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "95 foiz miqdoridagi mahsulotlar",
+    "sourceExcerpts": [
+      "Tuproqshunoslik qishloq xo‘jaligi, jumladan dehqonchilik va melioratsiya uchun benihoya katta ahamiyatga ega. Ammo qishloq xo‘jaligi birinchi galda tuproqdan bevosita foydalanishga va uning unumdorligini takror ishlab chiqishga ko‘rsatilgan zonal agronomiyaga hamda tuproqlar geografiyasiga asoslangan. Insoniyat uchun zarur mahsulotlarning  95 % bevosita qishloq xo‘jaligida tuproqdan foydalanish natijasida olinadi, lekin yer fondining faqat 10 - 11 foizigina dehqonchilikda foydalanilishini etiborga olsak, tuproqshunoslik nafaqat qishloq xo‘jaligi uchun balki boshqa sohalarga ham zarurligi namoyon bo‘ladi."
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Yer fondining necha foizi qishloq xo'jaligida dehqonchilik qilish uchun bevosita foydalaniladi?",
+    "options": [
+      "#10-11 foiz atrofidagi maydonlar",
+      "20-25 foiz atrofidagi maydonlar",
+      "30-35 foiz atrofidagi maydonlar",
+      "40-45 foiz atrofidagi maydonlar"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "10-11 foiz atrofidagi maydonlar",
+    "sourceExcerpts": [
+      "Tuproqshunoslik qishloq xo‘jaligi, jumladan dehqonchilik va melioratsiya uchun benihoya katta ahamiyatga ega. Ammo qishloq xo‘jaligi birinchi galda tuproqdan bevosita foydalanishga va uning unumdorligini takror ishlab chiqishga ko‘rsatilgan zonal agronomiyaga hamda tuproqlar geografiyasiga asoslangan. Insoniyat uchun zarur mahsulotlarning  95 % bevosita qishloq xo‘jaligida tuproqdan foydalanish natijasida olinadi, lekin yer fondining faqat 10 - 11 foizigina dehqonchilikda foydalanilishini etiborga olsak, tuproqshunoslik nafaqat qishloq xo‘jaligi uchun balki boshqa sohalarga ham zarurligi namoyon bo‘ladi."
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Qadimgi yunon olimi Teofrastning tuproq xossalariga bag'ishlangan mashhur asari qanday nomlanadi?",
+    "options": [
+      "Uy-ro'zg'or xo'jaligi haqida asari",
+      "#O'simliklar haqida tadqiqotlar asari",
+      "Turkiston paxta tumanlari asari",
+      "Rossiya va uning yerlari asari"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "O'simliklar haqida tadqiqotlar asari",
+    "sourceExcerpts": [
+      "Ayniqsa eramizgacha 5- 4 asrlarda tuproq haqidagi bilimlar Yunonistonda ancha rivojlangan. Qadimgi yunon olimlari va faylasuflari Aristotel (Arastu) va Teofrast asarlarida tuproq haqidagi dialektik qarashlar va g‘oyalar asosiy o‘rinni egallaydi. Arastuning shogirdi Teofrast  (eramizgacha 372 - 287 y.y.) ning “ O‘simliklar haqida tadqiqotlar” asarida tuproq xossalarini o‘simliklarning talabi asosida o‘rganish g‘oyasi oldinga suradi. Unda tuproq unumdorligiga ko‘ra o‘simliklarning turli va navlarni tanlash, tuproqqa ishlov berish usullari haqida ko‘plab ilg‘or fikrlar aytilgan."
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Tarixchi Ksenofontning Yunoniston tuproqlari va ulardan foydalanish yoritilgan mashhur asari qanday nomlanadi?",
+    "options": [
+      "O'simliklar haqida tadqiqotlar asari",
+      "Turkiston paxta tumanlari asari",
+      "#Uy-ro'zg'or xo'jaligi haqida asari",
+      "Rossiya va uning yerlari asari"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Uy-ro'zg'or xo'jaligi haqida asari",
+    "sourceExcerpts": [
+      "Yunoniston tuproqlari va undan foydalanish to‘g‘risidagi ma’lumotlar tarixchi va yozuvchi Ksenofont (eramizgacha 430 - 255 y.y.) ning “ Uy -  ro‘zg‘or xo‘jaligi haqida” asarida yoritilgan. Tuproq haqidagi ko‘plab ma’lumotlar Gerodot (eramizgacha 485 - 425) va Eratosfen (eramizgacha 276 - 194) ning qator tadqiqotlarida keltirilgan."
+    ]
+  },
+  {
+    "id": 8,
+    "question": "O'zbekiston tuproqlarini o'rganishning ikkinchi davri qaysi yillarni o'z ichiga qamrab oladi?",
+    "options": [
+      "1932-1943 yillar oralig'idagi davrni",
+      "1943-1963 yillar oralig'idagi davrni",
+      "1963-1992 yillar oralig'idagi davrni",
+      "#1920-1932 yillar oralig'idagi davrni"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "1920-1932 yillar oralig'idagi davrni",
+    "sourceExcerpts": [
+      "Ikkinchi davr.    (1920-1932 yillar). Bu davrda O‘rta Osiyo Davlat Universiteti qoshida professor N.A.Dimo rahbarligida birinchi marotaba Markaziy Osiyo va Qozog‘istonda  Tuproqshunoslik va Geobotanika ilmiy tadqiqot instituti o’z ishini boshlaydi. Bu institutning olimlari Amudaryo, Zarafshon, Qoraqalpog‘iston, Qirg‘iziston, Tojikiston va boshqa xududlarni turli masshtabda bo‘lgan tuproqlar xaritasini tuzib, tuproqlarni geografik tarqalish qonuniyatini, tuproqlarning  kenglik va vertikal zonalarini, sur tusli tuproqlarni paydo bo’lishi jarayonlarini hamda tuproqlarning meliorativ xususiyatlarini yaxshilash  choralarini o‘rganib chiqadilar. Bajarilgan bu ishlar K.D.Glinkaning “Rossiya va uning atrofidagi mamlakatlarning tuproqlari” (1923), L.I.Prasolovning “Turkiston tuproqlari” (1925), S.S.Neustruev va V.V. Nikitinning (1926) “Turkiston paxta  tumanlarining tuproqlari” asarlarida umumlashtirib berilgan."
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Professor N.A.Dimo rahbarligida SAGU qoshida birinchi Tuproqshunoslik va Geobotanika instituti qachon tashkil etilgan?",
+    "options": [
+      "#1920-1932 yillardagi ikkinchi davrda",
+      "1932-1943 yillardagi uchinchi davrda",
+      "1943-1963 yillardagi to'rtinchi davrda",
+      "1963-1992 yillardagi beshinchi davrda"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "1920-1932 yillardagi ikkinchi davrda",
+    "sourceExcerpts": [
+      "Ikkinchi davr.    (1920-1932 yillar). Bu davrda O‘rta Osiyo Davlat Universiteti qoshida professor N.A.Dimo rahbarligida birinchi marotaba Markaziy Osiyo va Qozog‘istonda  Tuproqshunoslik va Geobotanika ilmiy tadqiqot instituti o’z ishini boshlaydi. Bu institutning olimlari Amudaryo, Zarafshon, Qoraqalpog‘iston, Qirg‘iziston, Tojikiston va boshqa xududlarni turli masshtabda bo‘lgan tuproqlar xaritasini tuzib, tuproqlarni geografik tarqalish qonuniyatini, tuproqlarning  kenglik va vertikal zonalarini, sur tusli tuproqlarni paydo bo’lishi jarayonlarini hamda tuproqlarning meliorativ xususiyatlarini yaxshilash  choralarini o‘rganib chiqadilar. Bajarilgan bu ishlar K.D.Glinkaning “Rossiya va uning atrofidagi mamlakatlarning tuproqlari” (1923), L.I.Prasolovning “Turkiston tuproqlari” (1925), S.S.Neustruev va V.V. Nikitinning (1926) “Turkiston paxta  tumanlarining tuproqlari” asarlarida umumlashtirib berilgan."
+    ]
+  },
+  {
+    "id": 10,
+    "question": "O'zbekiston tuproqshunosligida uchinchi davrda shakllangan ikkita asosiy ilmiy yo'nalish qaysilar hisoblanadi?",
+    "options": [
+      "Geobotanik va umumiy landshaftshunoslik",
+      "#Tuproq-meliorativ va agrotuproqshunoslik",
+      "Ekologik va gidrotexnik geologiya",
+      "Agrokimyoviy va biologik mikrobiologiya"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Tuproq-meliorativ va agrotuproqshunoslik",
+    "sourceExcerpts": [
+      "1. Tuproq-meliorativ,",
+      "2. Agrotuproqshunoslik - agokimyoviy."
+    ]
+  },
+  {
+    "id": 11,
+    "question": "O'zbekiston Fanlar Akademiyasi qoshida Tuproqshunoslik instituti nechanchi yilda rasman tashkil qilingan?",
+    "options": [
+      "1932 yilda tashkil etilgan",
+      "1963 yilda tashkil etilgan",
+      "#1943 yilda tashkil etilgan",
+      "1920 yilda tashkil etilgan"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "1943 yilda tashkil etilgan",
+    "sourceExcerpts": [
+      "To‘rtinchi davr. 1943 yilda Mamlakatimizning Fanlar Akademiyasi qoshida “Tuproqshunoslik instituti” tashkil qilinadi.  Bu institutning ilmiy va amaliy ishlari Respublikamizning  cho’l  zonasida, vodiylarida  va tog’larida olib borilib, shu hududlarining har xil masshtabda bo’lgan tuproqlar xaritasi tuziladi. Shular jumlasiga  1960-1963 yillarda tuzilgan 1:1000000 , 1:1500000 va 1:350000 miqyosdagi  tuproqlar xaritasi hamda 3 tomlik “O‘zbekiston Respublikasi tuproqlari” deb nomlangan monografiyalarni  va boshqa bir qator ilmiy -amaliy ishlarni misol sifatida ko’rsatish mumkin ."
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Olim A.A.Rode ta'rifiga ko'ra tuproqning hosil bo'lish jarayoni deganda nima tushuniladi?",
+    "options": [
+      "Minerallarning suvda erish darajasi ko'rsatkichi",
+      "Tog' jinslarining shamolda uvalanish sur'ati",
+      "Organik moddalarning yuvilib ketish foizi",
+      "#Moddalar va energiyaning o'zgarishi yig'indisi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Moddalar va energiyaning o'zgarishi yig'indisi",
+    "sourceExcerpts": [
+      "Tuproq уег sharidagi barcha qobiqlardagi jarayonlarda muhim ahamiyatga ega vа bir qator vazifalarni bajaradi. Tuproqning hosil bo‘lishi nihoyatda murakkab biofizik-kimyoviy jarayondir. Tuproqning hosil bo‘lish jarayoni deganda, moddalar hamda energiyaning tuproq qatlamida o‘zgarishi va harakati natijasida hosil bo‘lgan moddalar yig‘indisi tushuniladi. Bu faqat tirik organizmlar – yuksak o‘simliklar va mikroorganizmlarning o‘zaro ta’siri tufayli sodir bo‘ladi. Tuproq tog‘ jinslarining nurashi mahsulidir. Lekin tuproq o‘zining bir qancha xususiyatlari bilan tog‘ jinslaridan keskin farq qiladi. O‘ziga xos xususiyatlarga ega bo‘lgan tabiiy jins hisoblangan tuproqning hosil bo‘lishida nurash va tuproq hosil qiluvchi jarayonlarning о‘zarо munosabati muhim ahamiyatga ega."
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Yer tarixida quruqlik va okeanlar orasida kechadigan moddalarning aylanishi qanday nomlanadi?",
+    "options": [
+      "#Katta geologik aylanish jarayoni",
+      "Kichik biologik aylanish jarayoni",
+      "Kichik mikrobiologik aylanish",
+      "Sun'iy agrotexnik aylanish jarayoni"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Katta geologik aylanish jarayoni",
+    "sourceExcerpts": [
+      "Yer tarixida kechadigan uzoq muddatli geologik jarayonlar tufayli dengizlar quruqlikka aylanib, undagi cho‘kindilar yer betiga chiqib qoladi va u yana qator murakkab nurash jarayonlariga uchraydi. Quruqlik va okeanlar orasida kechadigan moddalarning ana bunday aylanishiga katta geologik aylanish deb ataladi. O‘zining yo‘nalishi bilan bu aylanishda nurash po‘sti jinslaridagi o‘simliklar uchun zarur kul elementlari unda to‘planmasdan, aksincha kamayib borib, kambag‘allashuvi ro‘y beradi. Tog‘ jinslarining tuproqqa aylanishi bir vaqtning o‘zida kechadigan nurash va tuproq paydo bo‘lishi kabi ikki jarayonning birgalikdagi ta’siri natijasida yuzaga keladi. Tog‘ jinslari yuzasida o‘sayotgan o‘simlik ildizlari ma’lum chuqurlikgacha kirib boradi va uning ancha qismini egallaydi. Natijada jinslarda tarqoq holda bo‘lgan kul elementlari tarzidagi oziq moddalar (P, S, Ca, Mg, K singarilar) ni ildizlari orqali o‘zlashtirib oladi va bunda azot ham to‘plana boshlaydi. Jinslarda azotning hosil bo‘lishi va to‘planishi asosan mikroorganizmlarning biokimyoviy faoliyati natijasidir. O‘simliklar havodagi karbonat angidridi, suv, kul elementlari, azot va quyosh nurlari energiyasidan foydalanib organik moddalarni sintezlaydi. Tarkibida kul moddalari bo‘lgan o‘simlik qoldiqlari tog‘ jinslarida va uning yuqori qismlarida to‘plana boshlaydi. Bu moddalar o‘z navbatida mikroorganizmlar uchun oziqa va energiya manbai hisoblanadi. Organik qoldiqlar mikroorganizmlar ta’sirida parchalanib, uning bir qismi yangi organik modda - gumusli moddalarga aylanadi. Bu moddalar mikroorganizmlar ta’sirida sekin parchalanib o‘zgarganligi sababli jinslarning yuqori qismlarida to‘plana boshlaydi, qisman esa minerallashib azot va kul elementlari kabi oziq moddalarga ajraladi. Ana shu moddalar eritmaga o‘tib, tuproqning mineral qismi va gumus moddalari bilan yangi kompleks kam harakat birikmalar hosil qiladi va yangi avlod o‘simliklar ildizlari orqali ularni singdirib oladi. Natijada, jinslardagi kul elementlari shuningdek, azot oliy o‘simliklar, mikroorganizmlar ta’sirida tuproqda yig‘ila boshlaydi va qator biokimyoviy o‘zgarishlarga uchraydi. Hosil bo‘lgan yangi, ancha kam harakatchan shakldagi bu moddalar jinslarning yuqori qatlamlarida yig‘iladi. Demak o‘simlik hamda tuproqqa aylanayotgan tog‘ jinslari orasida kul elementlari va azotning aylanishi yuzaga, keladiki, bu jarayon uzluksiz ravishda boradigan organik moddalarning sintezi va parchalanish jarayonlari bilan bog‘liqdir. Buning natijasida tuproq unumdorligining muhim omili hisoblangan mineral va azotli oziq moddalarning tog‘ jinslari yuqori qismlarida asta-sekin biologik to‘planishi yuz beradi. Biologik aylanish tuproq paydo bo‘lishning asosini tashkil etishi bilan birga, tuproqqa aylanayotgan jins yuzasida mineral moddalar bilan bir qatorda quyosh nuri energiyasi tasirida ro‘y beradigan fotosintez tufayli hosil bo‘ladigan kimyoviy energiyaga boy bo‘lgan organik moddalarning to‘planish manbai ham hisoblanadi. Nobud bo‘lgan o‘simliklardagi organik moddalar parchalanganda ma’lum miqdorda kimyoviy energiya ajratiladi va boshqa shakldagi energiyaga aylanadi. Bu energiya jinslarda biologik (organik) moddalarning ishtirokisiz kechishi mumkin bo‘lmagan jarayonlarning rivojlanishi uchun sarflanadi. Tog‘ jinslardagi daslabki minerallar asta - sekin o‘zgarib yangi tarkib, tuzilish va xossalarga ega bo‘la boshlaydi hamda alohida tabiiy jism hisoblangan tuproqda to‘plana boshlaydi. Har bir tuproq gorizonti o‘zining qalinligi, morfologik belgilari shuningdek, fizikaviy xossalari, mexanik, kimyoviy va mineralogik tarkiblari bilan farqlanadi. Muayyan tuproq gorizonti shu tuproqning kelib chiqishi va rivojlanish tarixini aks ettirilganligi uchun ham V.V.Dokuchaev bu qatlamlarni genetik gorizontlar deb aytdi. Barcha tuproq gorizontlari yig‘indisi tuproq profilini tashkil etadi."
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Tuproqda biologik to'planish natijasida o'simliklar uchun zarur qaysi muhim elementlar yig'ila boshlaydi?",
+    "options": [
+      "Og'ir metallar hamda zaharli tuzlar",
+      "#Kul elementlari hamda azot birikmalari",
+      "Vodorod gazi hamda inert gazlar",
+      "Kremniy oksidi hamda karbonatlar"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Kul elementlari hamda azot birikmalari",
+    "sourceExcerpts": [
+      "Yer tarixida kechadigan uzoq muddatli geologik jarayonlar tufayli dengizlar quruqlikka aylanib, undagi cho‘kindilar yer betiga chiqib qoladi va u yana qator murakkab nurash jarayonlariga uchraydi. Quruqlik va okeanlar orasida kechadigan moddalarning ana bunday aylanishiga katta geologik aylanish deb ataladi. O‘zining yo‘nalishi bilan bu aylanishda nurash po‘sti jinslaridagi o‘simliklar uchun zarur kul elementlari unda to‘planmasdan, aksincha kamayib borib, kambag‘allashuvi ro‘y beradi. Tog‘ jinslarining tuproqqa aylanishi bir vaqtning o‘zida kechadigan nurash va tuproq paydo bo‘lishi kabi ikki jarayonning birgalikdagi ta’siri natijasida yuzaga keladi. Tog‘ jinslari yuzasida o‘sayotgan o‘simlik ildizlari ma’lum chuqurlikgacha kirib boradi va uning ancha qismini egallaydi. Natijada jinslarda tarqoq holda bo‘lgan kul elementlari tarzidagi oziq moddalar (P, S, Ca, Mg, K singarilar) ni ildizlari orqali o‘zlashtirib oladi va bunda azot ham to‘plana boshlaydi. Jinslarda azotning hosil bo‘lishi va to‘planishi asosan mikroorganizmlarning biokimyoviy faoliyati natijasidir. O‘simliklar havodagi karbonat angidridi, suv, kul elementlari, azot va quyosh nurlari energiyasidan foydalanib organik moddalarni sintezlaydi. Tarkibida kul moddalari bo‘lgan o‘simlik qoldiqlari tog‘ jinslarida va uning yuqori qismlarida to‘plana boshlaydi. Bu moddalar o‘z navbatida mikroorganizmlar uchun oziqa va energiya manbai hisoblanadi. Organik qoldiqlar mikroorganizmlar ta’sirida parchalanib, uning bir qismi yangi organik modda - gumusli moddalarga aylanadi. Bu moddalar mikroorganizmlar ta’sirida sekin parchalanib o‘zgarganligi sababli jinslarning yuqori qismlarida to‘plana boshlaydi, qisman esa minerallashib azot va kul elementlari kabi oziq moddalarga ajraladi. Ana shu moddalar eritmaga o‘tib, tuproqning mineral qismi va gumus moddalari bilan yangi kompleks kam harakat birikmalar hosil qiladi va yangi avlod o‘simliklar ildizlari orqali ularni singdirib oladi. Natijada, jinslardagi kul elementlari shuningdek, azot oliy o‘simliklar, mikroorganizmlar ta’sirida tuproqda yig‘ila boshlaydi va qator biokimyoviy o‘zgarishlarga uchraydi. Hosil bo‘lgan yangi, ancha kam harakatchan shakldagi bu moddalar jinslarning yuqori qatlamlarida yig‘iladi. Demak o‘simlik hamda tuproqqa aylanayotgan tog‘ jinslari orasida kul elementlari va azotning aylanishi yuzaga, keladiki, bu jarayon uzluksiz ravishda boradigan organik moddalarning sintezi va parchalanish jarayonlari bilan bog‘liqdir. Buning natijasida tuproq unumdorligining muhim omili hisoblangan mineral va azotli oziq moddalarning tog‘ jinslari yuqori qismlarida asta-sekin biologik to‘planishi yuz beradi. Biologik aylanish tuproq paydo bo‘lishning asosini tashkil etishi bilan birga, tuproqqa aylanayotgan jins yuzasida mineral moddalar bilan bir qatorda quyosh nuri energiyasi tasirida ro‘y beradigan fotosintez tufayli hosil bo‘ladigan kimyoviy energiyaga boy bo‘lgan organik moddalarning to‘planish manbai ham hisoblanadi. Nobud bo‘lgan o‘simliklardagi organik moddalar parchalanganda ma’lum miqdorda kimyoviy energiya ajratiladi va boshqa shakldagi energiyaga aylanadi. Bu energiya jinslarda biologik (organik) moddalarning ishtirokisiz kechishi mumkin bo‘lmagan jarayonlarning rivojlanishi uchun sarflanadi. Tog‘ jinslardagi daslabki minerallar asta - sekin o‘zgarib yangi tarkib, tuzilish va xossalarga ega bo‘la boshlaydi hamda alohida tabiiy jism hisoblangan tuproqda to‘plana boshlaydi. Har bir tuproq gorizonti o‘zining qalinligi, morfologik belgilari shuningdek, fizikaviy xossalari, mexanik, kimyoviy va mineralogik tarkiblari bilan farqlanadi. Muayyan tuproq gorizonti shu tuproqning kelib chiqishi va rivojlanish tarixini aks ettirilganligi uchun ham V.V.Dokuchaev bu qatlamlarni genetik gorizontlar deb aytdi. Barcha tuproq gorizontlari yig‘indisi tuproq profilini tashkil etadi."
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Barcha tuproq genetik gorizontlarining vertikal yig'indisi birgalikda nimani tashkil etadi?",
+    "options": [
+      "Tuproqning mexanik tarkib ko'rsatkichini",
+      "Tuproqning hajmiy massasi miqdorini",
+      "#Tuproq profilining yaxlit tuzilishini",
+      "Tuproqning umumiy g'ovaklik hajmini"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Tuproq profilining yaxlit tuzilishini",
+    "sourceExcerpts": [
+      "Yer tarixida kechadigan uzoq muddatli geologik jarayonlar tufayli dengizlar quruqlikka aylanib, undagi cho‘kindilar yer betiga chiqib qoladi va u yana qator murakkab nurash jarayonlariga uchraydi. Quruqlik va okeanlar orasida kechadigan moddalarning ana bunday aylanishiga katta geologik aylanish deb ataladi. O‘zining yo‘nalishi bilan bu aylanishda nurash po‘sti jinslaridagi o‘simliklar uchun zarur kul elementlari unda to‘planmasdan, aksincha kamayib borib, kambag‘allashuvi ro‘y beradi. Tog‘ jinslarining tuproqqa aylanishi bir vaqtning o‘zida kechadigan nurash va tuproq paydo bo‘lishi kabi ikki jarayonning birgalikdagi ta’siri natijasida yuzaga keladi. Tog‘ jinslari yuzasida o‘sayotgan o‘simlik ildizlari ma’lum chuqurlikgacha kirib boradi va uning ancha qismini egallaydi. Natijada jinslarda tarqoq holda bo‘lgan kul elementlari tarzidagi oziq moddalar (P, S, Ca, Mg, K singarilar) ni ildizlari orqali o‘zlashtirib oladi va bunda azot ham to‘plana boshlaydi. Jinslarda azotning hosil bo‘lishi va to‘planishi asosan mikroorganizmlarning biokimyoviy faoliyati natijasidir. O‘simliklar havodagi karbonat angidridi, suv, kul elementlari, azot va quyosh nurlari energiyasidan foydalanib organik moddalarni sintezlaydi. Tarkibida kul moddalari bo‘lgan o‘simlik qoldiqlari tog‘ jinslarida va uning yuqori qismlarida to‘plana boshlaydi. Bu moddalar o‘z navbatida mikroorganizmlar uchun oziqa va energiya manbai hisoblanadi. Organik qoldiqlar mikroorganizmlar ta’sirida parchalanib, uning bir qismi yangi organik modda - gumusli moddalarga aylanadi. Bu moddalar mikroorganizmlar ta’sirida sekin parchalanib o‘zgarganligi sababli jinslarning yuqori qismlarida to‘plana boshlaydi, qisman esa minerallashib azot va kul elementlari kabi oziq moddalarga ajraladi. Ana shu moddalar eritmaga o‘tib, tuproqning mineral qismi va gumus moddalari bilan yangi kompleks kam harakat birikmalar hosil qiladi va yangi avlod o‘simliklar ildizlari orqali ularni singdirib oladi. Natijada, jinslardagi kul elementlari shuningdek, azot oliy o‘simliklar, mikroorganizmlar ta’sirida tuproqda yig‘ila boshlaydi va qator biokimyoviy o‘zgarishlarga uchraydi. Hosil bo‘lgan yangi, ancha kam harakatchan shakldagi bu moddalar jinslarning yuqori qatlamlarida yig‘iladi. Demak o‘simlik hamda tuproqqa aylanayotgan tog‘ jinslari orasida kul elementlari va azotning aylanishi yuzaga, keladiki, bu jarayon uzluksiz ravishda boradigan organik moddalarning sintezi va parchalanish jarayonlari bilan bog‘liqdir. Buning natijasida tuproq unumdorligining muhim omili hisoblangan mineral va azotli oziq moddalarning tog‘ jinslari yuqori qismlarida asta-sekin biologik to‘planishi yuz beradi. Biologik aylanish tuproq paydo bo‘lishning asosini tashkil etishi bilan birga, tuproqqa aylanayotgan jins yuzasida mineral moddalar bilan bir qatorda quyosh nuri energiyasi tasirida ro‘y beradigan fotosintez tufayli hosil bo‘ladigan kimyoviy energiyaga boy bo‘lgan organik moddalarning to‘planish manbai ham hisoblanadi. Nobud bo‘lgan o‘simliklardagi organik moddalar parchalanganda ma’lum miqdorda kimyoviy energiya ajratiladi va boshqa shakldagi energiyaga aylanadi. Bu energiya jinslarda biologik (organik) moddalarning ishtirokisiz kechishi mumkin bo‘lmagan jarayonlarning rivojlanishi uchun sarflanadi. Tog‘ jinslardagi daslabki minerallar asta - sekin o‘zgarib yangi tarkib, tuzilish va xossalarga ega bo‘la boshlaydi hamda alohida tabiiy jism hisoblangan tuproqda to‘plana boshlaydi. Har bir tuproq gorizonti o‘zining qalinligi, morfologik belgilari shuningdek, fizikaviy xossalari, mexanik, kimyoviy va mineralogik tarkiblari bilan farqlanadi. Muayyan tuproq gorizonti shu tuproqning kelib chiqishi va rivojlanish tarixini aks ettirilganligi uchun ham V.V.Dokuchaev bu qatlamlarni genetik gorizontlar deb aytdi. Barcha tuproq gorizontlari yig‘indisi tuproq profilini tashkil etadi."
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Fizik nurash jarayoni tabiatda qaysi omillar ta'sirida asosiy ko'rinishda sodir bo'ladi?",
+    "options": [
+      "Mikroblar hamda kislotalar ta'sirida",
+      "Kimyoviy gazlar va suv bug'lari ta'sirida",
+      "Mineral o'g'itlar va pestitsidlar ta'sirida",
+      "#Harorat o'zgarishi va shamol ta'sirida"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Harorat o'zgarishi va shamol ta'sirida",
+    "sourceExcerpts": [
+      "1. Tuproq hosil qiluvchi ona jins. Tog‘ jinslari, har xil cho‘kindilar, tabiiy kuchlar, haroratning o‘zgarishi, atmosfera yog‘inlari, shamol va yuksak o‘simliklar ta’sirida yemirilishi natijasida har xil kattalikdagi zich joylashmagan, o‘zining topografik va mineral tarkibini saqlab qolgan moddalar hosil bo‘ladi.Yemirilish fizik (tabiiy kuch, harorat, shamol ta’sirida), kimyoviy (atmosfera tarkibidagi har xil gazlar, bug‘lar ishtirokida) va biologik (o‘simlik va organizmlar va ularning qoldiqlari ta’sirida) ko‘rinishda sodir bo‘ladi."
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Yog'ingarchilik miqdori bug'lanishga sarflanadigan suvdan kam bo'lgan tabiiy mintaqa qanday nomlanadi?",
+    "options": [
+      "#Arid iklim mintaqasi turi",
+      "Gumid iklim mintaqasi turi",
+      "Nival iklim mintaqasi turi",
+      "Qutbiy iklim mintaqasi turi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Arid iklim mintaqasi turi",
+    "sourceExcerpts": [
+      "Arid mintaqada yog‘ingarchilik umumiy bug‘lanishga sarflanayotgan suvdan kam bo‘lganligi sababli asosan qurigan tuproqlar tarqalgan. Markaziy Osiyo davlatlari hududining ko‘p qismi arid mintaqada joylashgan."
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Yirik tog'lar va pasttekisliklar past-balandliklarning qaysi guruhiga bevosita kiradi?",
+    "options": [
+      "Mezo past-balandliklar guruhiga",
+      "#Makro past-balandliklar guruhiga",
+      "Mikro past-balandliklar guruhiga",
+      "Nano past-balandliklar guruhiga"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Makro past-balandliklar guruhiga",
+    "sourceExcerpts": [
+      "Makro — Yer sharidagi eng yirik past-balandliklar (tog‘lar, pasttekisliklar, adirlar); mezo — uncha katta bo‘lmagan past-balandliklar (soylar, tepaliklar); mikro — eng kichik shakldagi past-balandliklar (chuqurlik, ariq, do‘ngliklar)."
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Mazkur tuproqning to'liq shakllanishi uchun boshlanishidan hozirgi davrgacha o'tgan vaqt qanday nomlanadi?",
+    "options": [
+      "Tuproqning nisbiy yoshi ko'rsatkichi",
+      "Tuproqning biologik yoshi ko'rsatkichi",
+      "#Tuproqning mutloq yoshi ko'rsatkichi",
+      "Tuproqning geologik yoshi ko'rsatkichi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Tuproqning mutloq yoshi ko'rsatkichi",
+    "sourceExcerpts": [
+      "3. Davr. Yer yuzida hayot vujudga kelishi bilan bir vaqtda boshlangan tuproq hosil bo‘lish jarayoni tuganmas jarayon hisoblanadi. Shu sababli tuproq yoshi mutloq va nisbiy bo‘lishi mumkin. Mutloq yosh mazkur tuproqning to‘liq shakllanishi (hozirgi davrga qadar) uchun o‘tgan vaqt. Nisbiy yosh tuproq hosil bo‘lish jarayonining tezligi bo‘lib, u sharoitlar bilan bog‘liq. Ayrim iqlim-sharoitda tuproq tez hosil bo‘ladi va rivojlanadi, boshqa sharoitda nisbatan sekin shakllanadi va rivojlanadi."
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Sug'orma dehqonchilik uchun eng qulay hisoblangan bo'z tuproqlarda gumus miqdori necha foizni tashkil etadi?",
+    "options": [
+      "#1-2.5 foiz oralig'idagi miqdorni",
+      "4-7 foiz oralig'idagi miqdorni",
+      "0.5-0.8 foiz oralig'idagi miqdorni",
+      "8-10 foiz oralig'idagi miqdorni"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "1-2.5 foiz oralig'idagi miqdorni",
+    "sourceExcerpts": [
+      "Bo‘z tuproqlar | Tog‘oldi tekisliklar (Toshkent, Samarqand, Jizzax, Qashqadaryo) | Sug‘orma dehqonchilik uchun eng qulay. Och, tipik va to‘q bo‘z turlarga bo‘linadi. Gumus miqdori 1–2,5%."
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Tog' va baland tog' mintaqalarida tarqalgan jigarrang tuproqlarda gumus miqdori necha foizni tashkil etadi?",
+    "options": [
+      "1-2.5 foiz oralig'idagi miqdorni",
+      "#4-7 foiz oralig'idagi miqdorni",
+      "0.5-0.8 foiz oralig'idagi miqdorni",
+      "2-3 foiz oralig'idagi miqdorni"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "4-7 foiz oralig'idagi miqdorni",
+    "sourceExcerpts": [
+      "Jigarrang va qo‘ng‘ir | Tog‘ va baland tog‘ mintaqalari | Namgarchilik ko‘proq bo‘lgani uchun gumusga boy (4–7%), asosan lalmikor dehqonchilik va bog‘dorchilikda ishlatiladi."
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Daryo vodiylarida yer osti suvlari yaqin joylashgan o'tloqi tuproqlarda chirindi miqdori necha foizni tashkil etadi?",
+    "options": [
+      "0.5-0.8 foiz oralig'idagi miqdorni",
+      "4-7 foiz oralig'idagi miqdorni",
+      "#2-3 foiz oralig'idagi miqdorni",
+      "8-10 foiz oralig'idagi miqdorni"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "2-3 foiz oralig'idagi miqdorni",
+    "sourceExcerpts": [
+      "O‘tloqi va botqoq-o‘tloqi | Daryo vodiylari (Zarafshon, Sirdaryo, Amudaryo bo‘ylari) | Yer osti suvlari yaqin joylashgan. Namlikka boy, chirindi miqdori nisbatan yuqori (2–3%), ammo sho‘rlanishga moyil."
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Inson aralashuvisiz tabiiy omillar ta'sirida yuzaga kelgan tuproq unumdorligi qanday nomlanadi?",
+    "options": [
+      "Sun'iy unumdorlik turi ko'rsatkichi",
+      "Iqtisodiy unumdorlik turi ko'rsatkichi",
+      "Samarali unumdorlik turi ko'rsatkichi",
+      "#Tabiiy unumdorlik turi ko'rsatkichi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Tabiiy unumdorlik turi ko'rsatkichi",
+    "sourceExcerpts": [
+      "Tabiiy unumdorlik: Inson aralashuvisiz, tabiiy omillar (iqlim, o‘simlik va mikroorganizmlar) ta’sirida yuzaga kelgan unumdorlik."
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Agrotexnik tadbirlar, sug'orish va o'g'itlash natijasida yaratilgan tuproq unumdorligi qanday nomlanadi?",
+    "options": [
+      "#Sun'iy unumdorlik turi ko'rsatkichi",
+      "Tabiiy unumdorlik turi ko'rsatkichi",
+      "Potensial unumdorlik turi ko'rsatkichi",
+      "Boshlang'ich unumdorlik turi ko'rsatkichi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Sun'iy unumdorlik turi ko'rsatkichi",
+    "sourceExcerpts": [
+      "Sun’iy unumdorlik: Insonning agrotexnik tadbirlari (o‘g‘itlash, sug‘orish, yerga ishlov berish, melioratsiya) natijasida yaratilgan unumdorlik."
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Tuproq morfologiyasi tushunchasining asosiy ta'rifini V.V.Dokuchaevdan so'ng kim har tomonlama mustahkamlagan?",
+    "options": [
+      "#Olim S.A.Zaxarov",
+      "Olim V.R.Vilyams",
+      "Olim N.A.Dimo",
+      "Olim A.A.Rode"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Olim S.A.Zaxarov",
+    "sourceExcerpts": [
+      "Tuproqning morfologiyasini asosiy tushunchasini va ta’rifini V.V.Dokuchaev tomonidan ishlab chiqilgan bo‘lib, S.A.Zaxarov tomonidan har tomonlama qo‘shimcha qilinib mustahkamlangan."
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Tuproqning morfologik belgilari dala sharoitida qaysi usul yordamida bevosita o'rganiladi?",
+    "options": [
+      "Tuproq monoliti yordamida",
+      "#Maxsus tuproq kesmasi yordamida",
+      "Laboratoriya pipetkasi yordamida",
+      "Elektron mikroskop yordamida"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Maxsus tuproq kesmasi yordamida",
+    "sourceExcerpts": [
+      "Tuproqning morfologik belgilari laboratoriya sharoitida tuproq monoliti, dala sharoitida esa maxsus tuproq kesmasi  yordamida o‘rganiladi."
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Gumusli-akkumulyativ qatlam tuproq profilida qaysi harfli indeks bilan belgilanadi?",
+    "options": [
+      "B harfli indeksi bilan",
+      "C harfli indeksi bilan",
+      "#A harfli indeksi bilan",
+      "D harfli indeksi bilan"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "A harfli indeksi bilan",
+    "sourceExcerpts": [
+      "A — gumusli-akkumulyativ qatlam;"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Illyuvial yoki o'tkinchi qatlam tuproq profilida qaysi harfli indeks bilan belgilanadi?",
+    "options": [
+      "A harfli indeksi bilan",
+      "C harfli indeksi bilan",
+      "D harfli indeksi bilan",
+      "#B harfli indeksi bilan"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "B harfli indeksi bilan",
+    "sourceExcerpts": [
+      "B — illyuvial yoki o‘tkinchi qatlam;"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Tuproq hosil bo'lish jarayonida kam o'zgargan ona jins qaysi indeksi bilan ko'rsatiladi?",
+    "options": [
+      "#C harfli indeksi bilan",
+      "A harfli indeksi bilan",
+      "B harfli indeksi bilan",
+      "D harfli indeksi bilan"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "C harfli indeksi bilan",
+    "sourceExcerpts": [
+      "• C — Ona jins: Tuproq hosil bo‘lish jarayoni deyarli ta’sir qilmagan dastlabki tog‘ jinsi (lyoss, qum, gil)."
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Tuproq tarkibida temir oksidi birikmalari ko'p bo'lganda uning rangi qanday bo'ladi?",
+    "options": [
+      "Qora rang tusida bo'ladi",
+      "#Qizil rang tusida bo'ladi",
+      "Oqish rang tusida bo'ladi",
+      "Sariq rang tusida bo'ladi"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Qizil rang tusida bo'ladi",
+    "sourceExcerpts": [
+      "Tuproqning rangi asosiy morfologik ko‘rsatgichlardan hisoblanadi. Uning rangi qora rangdan  oqish ranggacha o‘zgarib turadi. Tuproq rangining har xil bo‘lishi birinchi navbatda tuproq hosil bo‘lish jarayoniga bog‘liqdir. Shu bilan birga tuproq rangining o‘zgarishiga uning mineralogik tarkibi ham ta’sir qiladi. Tuproq tarkibida organik moddalarning ko‘pligi hisobiga tuproq rangi to‘q jigarrangdan qora ranggacha bo‘lishi mumkin. Tuproq tarkibida temir oksidi birikmalari ko‘p bo‘lganda uning rangi qizil bo‘ladi."
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Diametri 0.25 mm dan 10 mm gacha bo'lgan tuproq agregatlari qanday nomlanadi?",
+    "options": [
+      "Mikrodonadorlik agregatlari turi",
+      "Megadonadorlik agregatlari turi",
+      "#Makrodonadorlik agregatlari turi",
+      "Kolloidlar agregatlari turi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Makrodonadorlik agregatlari turi",
+    "sourceExcerpts": [
+      "makrodonadorlik — zarrachalar diametri 0,25 mm dan 10 mm gacha;"
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Diametri 0.25 mm dan kichik bo'lgan tuproq zarrachalari qanday nomlanadi?",
+    "options": [
+      "Makrodonadorlik agregatlari turi",
+      "Megadonadorlik agregatlari turi",
+      "Skeletli agregatlar turi hisoblanadi",
+      "#Mikrodonadorlik agregatlari turi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Mikrodonadorlik agregatlari turi",
+    "sourceExcerpts": [
+      "mikrodonadorlik — zarrachalar diametri 0,25 mm dan kichik;"
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Diametri 10 mm dan katta bo'lgan tuproq agregat bo'laklari qanday nomlanadi?",
+    "options": [
+      "#Megadonadorlik agregatlari turi",
+      "Mikrodonadorlik agregatlari turi",
+      "Makrodonadorlik agregatlari turi",
+      "Kolloidlar agregatlari turi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Megadonadorlik agregatlari turi",
+    "sourceExcerpts": [
+      "megadonadorlik – zarrachalar diametri 10 mm dan katta."
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Hayvonlarning suyagi va o'simliklar qoldig'i tuproqning qaysi turdagi qo'shilmasiga kiradi?",
+    "options": [
+      "Mineral qo'shilma turiga kiradi",
+      "#Biologik qo'shilma turiga kiradi",
+      "Arxeologik qo'shilma turiga kiradi",
+      "Kimyoviy qo'shilma turiga kiradi"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Biologik qo'shilma turiga kiradi",
+    "sourceExcerpts": [
+      "Hayvonlarning suyagi, o‘simliklar qoldig‘i biologik qo‘shilma, tosh, shag‘al va boshqalar mineral qo‘shilma, ko‘mir bo‘laklari, uy hayvonlari suyagi, uy-ro‘zg‘or asboblarining sinig‘i, inson suyaklari arxeologik qo‘shilma deyiladi."
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Tosh va shag'al bo'laklari tuproq morfologiyasida qaysi turdagi qo'shilmaga kiradi?",
+    "options": [
+      "Biologik qo'shilma turiga kiradi",
+      "Arxeologik qo'shilma turiga kiradi",
+      "#Mineral qo'shilma turiga kiradi",
+      "Genetik qo'shilma turiga kiradi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Mineral qo'shilma turiga kiradi",
+    "sourceExcerpts": [
+      "Hayvonlarning suyagi, o‘simliklar qoldig‘i biologik qo‘shilma, tosh, shag‘al va boshqalar mineral qo‘shilma, ko‘mir bo‘laklari, uy hayvonlari suyagi, uy-ro‘zg‘or asboblarining sinig‘i, inson suyaklari arxeologik qo‘shilma deyiladi."
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Ko'mir bo'laklari va uy-ro'zg'or buyumlari sinig'i qanday qo'shilma hisoblanadi?",
+    "options": [
+      "Biologik qo'shilma turiga kiradi",
+      "Mineral qo'shilma turiga kiradi",
+      "Tabiiy qo'shilma turiga kiradi",
+      "#Arxeologik qo'shilma turiga kiradi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Arxeologik qo'shilma turiga kiradi",
+    "sourceExcerpts": [
+      "Hayvonlarning suyagi, o‘simliklar qoldig‘i biologik qo‘shilma, tosh, shag‘al va boshqalar mineral qo‘shilma, ko‘mir bo‘laklari, uy hayvonlari suyagi, uy-ro‘zg‘or asboblarining sinig‘i, inson suyaklari arxeologik qo‘shilma deyiladi."
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Tuproq qatlamida to'plangan kalsiy xlorid va gips tuzlari qanday yangi yaralma hisoblanadi?",
+    "options": [
+      "#Kimyoviy yangi yaralma hisoblanadi",
+      "Biologik yangi yaralma hisoblanadi",
+      "Arxeologik yangi yaralma hisoblanadi",
+      "Fizikaviy yangi yaralma hisoblanadi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Kimyoviy yangi yaralma hisoblanadi",
+    "sourceExcerpts": [
+      "Tuproq hosil bo‘lish jarayonida vujudga kelgan, shakli va tarkibi har xil bo‘lgan turli holatdagi moddaga yangi yaralma deyiladi. Qatlamda to‘planib qolgan kalsiy xlorid, magniy sulfat, gips va ohak singari tuzlar, temir, marganes va kremniy oksidlari birikmalari kimyoviy yangi yaralmadir. O‘simliklar ildizlarining o‘rni, jonivorlar chiqargan moddalar biologik yaralma deyiladi."
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Ishlov beriladigan tuproqlardagi haydalma qatlam qaysi harfli indeks bilan ko'rsatiladi?",
+    "options": [
+      "Ach harfli indeksi bilan",
+      "Ao harfli indeksi bilan",
+      "#Ah harfli indeksi bilan",
+      "T harfli indeksi bilan"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Ah harfli indeksi bilan",
+    "sourceExcerpts": [
+      "Ao - o‘simliklarning organik qoldiqlaridan iborat organogen gorizont (o‘rmon to‘shamasi, dasht o‘simliklari); T - torfli organogen gorizont; A - gumusli - akkumuluyativ ( chirindi to‘planadigan) gorizont; A2 - ellyuvial; V- illyuvial yoki o‘tuvchi; G - gley ( berch) . S - ona jinslar. D - ostki g‘ovak tog‘ jinslari bo‘lib, S - dan o‘zining litologik tarkibi bilan farqlanadi. Ah - haydalma gorizont, ishlov beriladigan tuproqlardagi haydalima qatlam. Qo‘riq yerlarda Ach gorizont - chimli qatlam ajratiladi.Ao va T organogen gorizontlari tuproq mineral qismining yuzasiga to‘shama sifatida paydo bo‘ladi."
+    ]
+  },
+  {
+    "id": 39,
+    "question": "O'simliklarning organik qoldiqlaridan iborat organogen to'shama qaysi indeks bilan belgilanadi?",
+    "options": [
+      "#Ao harfli indeksi bilan",
+      "Ah harfli indeksi bilan",
+      "Ach harfli indeksi bilan",
+      "G harfli indeksi bilan"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Ao harfli indeksi bilan",
+    "sourceExcerpts": [
+      "Ao - o‘simliklarning organik qoldiqlaridan iborat organogen gorizont (o‘rmon to‘shamasi, dasht o‘simliklari); T - torfli organogen gorizont; A - gumusli - akkumuluyativ ( chirindi to‘planadigan) gorizont; A2 - ellyuvial; V- illyuvial yoki o‘tuvchi; G - gley ( berch) . S - ona jinslar. D - ostki g‘ovak tog‘ jinslari bo‘lib, S - dan o‘zining litologik tarkibi bilan farqlanadi. Ah - haydalma gorizont, ishlov beriladigan tuproqlardagi haydalima qatlam. Qo‘riq yerlarda Ach gorizont - chimli qatlam ajratiladi.Ao va T organogen gorizontlari tuproq mineral qismining yuzasiga to‘shama sifatida paydo bo‘ladi."
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Torfli organogen gorizont tuproq profilida qaysi harfli indeks bilan ko'rsatiladi?",
+    "options": [
+      "G harfli indeksi bilan",
+      "#T harfli indeksi bilan",
+      "S harfli indeksi bilan",
+      "D harfli indeksi bilan"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "T harfli indeksi bilan",
+    "sourceExcerpts": [
+      "Ao - o‘simliklarning organik qoldiqlaridan iborat organogen gorizont (o‘rmon to‘shamasi, dasht o‘simliklari); T - torfli organogen gorizont; A - gumusli - akkumuluyativ ( chirindi to‘planadigan) gorizont; A2 - ellyuvial; V- illyuvial yoki o‘tuvchi; G - gley ( berch) . S - ona jinslar. D - ostki g‘ovak tog‘ jinslari bo‘lib, S - dan o‘zining litologik tarkibi bilan farqlanadi. Ah - haydalma gorizont, ishlov beriladigan tuproqlardagi haydalima qatlam. Qo‘riq yerlarda Ach gorizont - chimli qatlam ajratiladi.Ao va T organogen gorizontlari tuproq mineral qismining yuzasiga to‘shama sifatida paydo bo‘ladi."
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Tuproq profilidagi barcha gley qatlam qaysi harfli indeks bilan belgilanadi?",
+    "options": [
+      "T harfli indeksi bilan",
+      "S harfli indeksi bilan",
+      "#G harfli indeksi bilan",
+      "D harfli indeksi bilan"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "G harfli indeksi bilan",
+    "sourceExcerpts": [
+      "Ao - o‘simliklarning organik qoldiqlaridan iborat organogen gorizont (o‘rmon to‘shamasi, dasht o‘simliklari); T - torfli organogen gorizont; A - gumusli - akkumuluyativ ( chirindi to‘planadigan) gorizont; A2 - ellyuvial; V- illyuvial yoki o‘tuvchi; G - gley ( berch) . S - ona jinslar. D - ostki g‘ovak tog‘ jinslari bo‘lib, S - dan o‘zining litologik tarkibi bilan farqlanadi. Ah - haydalma gorizont, ishlov beriladigan tuproqlardagi haydalima qatlam. Qo‘riq yerlarda Ach gorizont - chimli qatlam ajratiladi.Ao va T organogen gorizontlari tuproq mineral qismining yuzasiga to‘shama sifatida paydo bo‘ladi."
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Tuproqning eng ustki to'q rangli va oziq moddalarga boy qatlami qanday nomlanadi?",
+    "options": [
+      "O'tuvchi illyuvial qatlam",
+      "Birlamchi ona jins qatlami",
+      "Ostki g'ovak qatlam",
+      "#Gumusli haydalma qatlam"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Gumusli haydalma qatlam",
+    "sourceExcerpts": [
+      "• A — Gumusli (haydalma) qatlam: Eng ustki, to‘q rangli, oziq moddalarga boy qatlam."
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Yuqoridan yuvilib tushgan moddalar to'planadigan zichroq qatlam qanday nomlanadi?",
+    "options": [
+      "#O'tuvchi illyuvial qatlam",
+      "Gumusli haydalma qatlam",
+      "Birlamchi ona jins qatlami",
+      "Torfli organogen qatlam"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "O'tuvchi illyuvial qatlam",
+    "sourceExcerpts": [
+      "• B — O‘tuvchi (illyuvial) qatlam: Yuqoridan yuvilib tushgan moddalar to‘planadigan zichroq qatlam."
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Tuproq hosil bo'lish jarayoni deyarli ta'sir qilmagan dastlabki tog' jinsi nima deyiladi?",
+    "options": [
+      "Gumusli haydalma qatlam",
+      "#Birlamchi ona jins qatlami",
+      "O'tuvchi illyuvial qatlam",
+      "Chimli organogen qatlam"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Birlamchi ona jins qatlami",
+    "sourceExcerpts": [
+      "• C — Ona jins: Tuproq hosil bo‘lish jarayoni deyarli ta’sir qilmagan dastlabki tog‘ jinsi (lyoss, qum, gil)."
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Diametri 1 mm dan katta bo'lgan mineral zarrachalar guruhi qanday nomlanadi?",
+    "options": [
+      "#Tuproqning skeletli zarrachalari",
+      "Tuproqning melkozem zarrachalari",
+      "Tuproqning fizik loy zarrachalari",
+      "Tuproqning kolloidli zarrachalari"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Tuproqning skeletli zarrachalari",
+    "sourceExcerpts": [
+      "Mexanik elementlar diametri 1 mm dan katta bo‘lsa tuproq skeleti, undan kichik bo‘lsa melkozem deyiladi. Melkozem ham ikkiga bo‘linadi. Diametri 0,01 mm dan katta bo‘lganlari fizik qum, undan kichiklari esa fizik loy deyiladi."
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Melkozem tarkibidagi diametri 0.01 mm dan katta bo'lgan zarrachalar qanday nomlanadi?",
+    "options": [
+      "Fizik loy zarrachalari",
+      "Kolloid zarrachalari",
+      "#Fizik qum zarrachalari",
+      "Loyi il zarrachalari"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Fizik qum zarrachalari",
+    "sourceExcerpts": [
+      "Mexanik elementlar diametri 1 mm dan katta bo‘lsa tuproq skeleti, undan kichik bo‘lsa melkozem deyiladi. Melkozem ham ikkiga bo‘linadi. Diametri 0,01 mm dan katta bo‘lganlari fizik qum, undan kichiklari esa fizik loy deyiladi."
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Melkozem tarkibidagi diametri 0.01 mm dan kichik bo'lgan zarrachalar qanday nomlanadi?",
+    "options": [
+      "Fizik qum zarrachalari",
+      "Yirik qum zarrachalari",
+      "Shag'alli zarrachalar",
+      "#Fizik loy zarrachalari"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Fizik loy zarrachalari",
+    "sourceExcerpts": [
+      "Mexanik elementlar diametri 1 mm dan katta bo‘lsa tuproq skeleti, undan kichik bo‘lsa melkozem deyiladi. Melkozem ham ikkiga bo‘linadi. Diametri 0,01 mm dan katta bo‘lganlari fizik qum, undan kichiklari esa fizik loy deyiladi."
+    ]
+  },
+  {
+    "id": 48,
+    "question": "N.A.Kachinskiy tasnifiga ko'ra diametri 0.001 mm dan kichik zarrachalar qanday nomlanadi?",
+    "options": [
+      "#Loyli fraksiyasi guruhi",
+      "Mayda changli fraksiya",
+      "O'rta changli fraksiya",
+      "Yirik changli fraksiya"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Loyli fraksiyasi guruhi",
+    "sourceExcerpts": [
+      "Loy (il) fraksiyasi | < 0,001 | Eng faol qism. Yuqori singdirish qobiliyatiga ega, gumus va oziq elementlarga boy, namlanganda bo‘kadi, quriganda yoriladi."
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Dala sharoitida tuproqning mexanik tarkibini tezkor aniqlashda qaysi usul qo'llaniladi?",
+    "options": [
+      "Pipetka bilan cho'ktirish",
+      "#Ho'l usulda barmoqda ezish",
+      "Areometrda zichlikni o'lchash",
+      "Sentrifugalash tahlili usuli"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Ho'l usulda barmoqda ezish",
+    "sourceExcerpts": [
+      "Tuproqning mexanik tarkibi dala sharoitida tezkor organoleptik (qo‘l bilan) usulda hamda laboratoriya sharoitida aniq fizik-kimyoviy tahlil usullarida aniqlanadi. 5.1. Dala sharoitida qo‘l bilan (\"Ho‘l usulda\") aniqlash Dala tadqiqotlarida tuproq namunasi olinib, undagi tosh va ildizlar tozalanadi. So‘ngra tuproqqa oz-ozdan suv tomizilib, xamir holiga (plastik konsistensiyaga) kelguncha barmoqlar orasida eziladi. Tayyor xamirdan kaft orasida diametri 3 mm bo‘lgan shnurcha (ip) yasaladi va u diametri 3 sm bo‘lgan halqa shakliga keltiriladi."
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Laboratoriyada Stoks qonuniga asoslangan holda o'tkaziladigan klassik usul qanday nomlanadi?",
+    "options": [
+      "Quruq elash usuli",
+      "Barmoqda ezish usuli",
+      "#Pipetka tahlili usuli",
+      "Organoleptik tahlil usuli"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Pipetka tahlili usuli",
+    "sourceExcerpts": [
+      "Aniq ilmiy va loyihalash ishlari uchun laboratoriya usullari qo‘llaniladi. Ular Stoks qonuniga — ya’ni turli o‘lchamdagi zarrachalarning tinch turgan suv ustunida har xil tezlikda cho‘kishiga asoslangan:",
+      "Pipetka usuli (N.A. Kachinskiy usuli): Silindrdagi suspenziya aralashtirilgandan so‘ng, ma’lum vaqt oralig‘ida va ma’lum chuqurlikdan maxsus pipetka yordamida namuna olinadi, quritiladi va tortiladi. Bu eng aniq klassik usuldir."
+    ]
+  },
+  {
+    "id": 51,
+    "question": "Fizik loy miqdori 20 foizdan kam bo'lgan tuproqlar qaysi guruhga kiradi?",
+    "options": [
+      "O'rta tuproqlar guruhiga",
+      "Og'ir tuproqlar guruhiga",
+      "Soz tuproqlar guruhiga",
+      "#Yengil tuproqlar guruhiga"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Yengil tuproqlar guruhiga",
+    "sourceExcerpts": [
+      "Dehqonchilik amaliyotida barcha mexanik tarkib turlari agronomik xususiyatlariga ko‘ra uchta asosiy guruhga jamlab o‘rganiladi: yengil, o‘rta va og‘ir tuproqlar.",
+      "4.1 Yengil tuproqlar (Qumli va qumloq tuproqlar) Bu tuproqlarda fizik loy miqdori 20% dan kam bo‘ladi. Ular O‘zbekistonning Markaziy Farg‘ona, Qizilqum etaklari, Buxoro va Qashqadaryo vohalarining chekka hududlarida uchraydi.Yerga ishlov berish (haydash, kultivatsiya) juda oson, kam yonilg‘i sarflanadi. Bahorda tez isiydi, shu sababli ertapishar sabzavot va poliz ekinlari ekish uchun qulay. Havo almashinuvi yaxshi. Salbiy jihatlari: Nam sig‘imi juda past, sug‘orilgan suv tezda pastki qatlamlarga shimilib ketadi. Gumus va oziq moddalar kam, o‘g‘itlar suv bilan yuvilib ketishga moyil. Kuchli shamol ta’sirida shamol eroziyasiga (qum ko‘chishiga) uchraydi."
+    ]
+  },
+  {
+    "id": 52,
+    "question": "Fizik loy miqdori 20 foizdan 60 foizgacha bo'lgan tuproqlar qanday nomlanadi?",
+    "options": [
+      "#O'rta qumoq tuproqlar",
+      "Yengil qumloq tuproqlar",
+      "Og'ir gilli tuproqlar",
+      "Sho'rxok cho'l tuproqlar"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "O'rta qumoq tuproqlar",
+    "sourceExcerpts": [
+      "4.2. O‘rta tuproqlar (Yengil, o‘rta va og‘ir qumoq tuproqlar) Fizik loy miqdori 20% dan 60% gacha bo‘lgan bu tuproqlar dehqonchilik uchun eng maqbul (ideal) tuproqlar hisoblanadi.  Suvni yaxshi shimadi va uzoq vaqt ushlab turadi. Havo va issiqlik tartibi muvozanatlashgan. Gumus va mineral oziq moddalarga boy. Haydalganda yaxshi uvalanadi, qatqaloq kam hosil qiladi. G‘o‘za, g‘alla, bog‘dorchilik va barcha ekinlar uchun yuqori unumdor muhit yaratadi. Salbiy jihatlari: Chang fraksiyasi ko‘p bo‘lgan qumoq tuproqlar kuchli yomg‘ir yoki bostirib sug‘orishdan keyin yuzasida qattiq qatqaloq hosil qilishi mumkin. 4.3. Og‘ir tuproqlar (Soz yoki gilli tuproqlar) Tarkibida fizik loy 60% dan ortiq bo‘lgan tuproqlar bo‘lib, asosan daryo deltalarida, pasttekisliklarda va taqirli hududlarda uchraydi. Ijobiy jihatlari: Oziq elementlar (azot, fosfor, kaliy, mikroelementlar) zaxirasi juda yuqori. Namlikni ko‘p miqdorda saqlaydi, o‘g‘itlar yuvilib ketmaydi."
+    ]
+  },
+  {
+    "id": 53,
+    "question": "Fizik loy miqdori 60 foizdan ortiq bo'lgan tuproqlar qaysi guruhga kiradi?",
+    "options": [
+      "Yengil qumli tuproqlar",
+      "#Og'ir soz tuproqlar",
+      "O'rta qumoq tuproqlar",
+      "Qumloq cho'l tuproqlar"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Og'ir soz tuproqlar",
+    "sourceExcerpts": [
+      "4.2. O‘rta tuproqlar (Yengil, o‘rta va og‘ir qumoq tuproqlar) Fizik loy miqdori 20% dan 60% gacha bo‘lgan bu tuproqlar dehqonchilik uchun eng maqbul (ideal) tuproqlar hisoblanadi.  Suvni yaxshi shimadi va uzoq vaqt ushlab turadi. Havo va issiqlik tartibi muvozanatlashgan. Gumus va mineral oziq moddalarga boy. Haydalganda yaxshi uvalanadi, qatqaloq kam hosil qiladi. G‘o‘za, g‘alla, bog‘dorchilik va barcha ekinlar uchun yuqori unumdor muhit yaratadi. Salbiy jihatlari: Chang fraksiyasi ko‘p bo‘lgan qumoq tuproqlar kuchli yomg‘ir yoki bostirib sug‘orishdan keyin yuzasida qattiq qatqaloq hosil qilishi mumkin. 4.3. Og‘ir tuproqlar (Soz yoki gilli tuproqlar) Tarkibida fizik loy 60% dan ortiq bo‘lgan tuproqlar bo‘lib, asosan daryo deltalarida, pasttekisliklarda va taqirli hududlarda uchraydi. Ijobiy jihatlari: Oziq elementlar (azot, fosfor, kaliy, mikroelementlar) zaxirasi juda yuqori. Namlikni ko‘p miqdorda saqlaydi, o‘g‘itlar yuvilib ketmaydi.",
+      "Salbiy jihatlari: Fizik xossalari noqulay. Nam holatda yopishqoq bo‘lib, texnika yurishini"
+    ]
+  },
+  {
+    "id": 54,
+    "question": "Qumloq va yengil qumoq tuproqlarni sug'orishda qanday rejim tavsiya etiladi?",
+    "options": [
+      "Kamdan-kam katta me'yorda",
+      "Mavsumda bir yuqori me'yorda",
+      "#Tez-tez hamda kam me'yorda",
+      "Qishki sug'orish mavsumida"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Tez-tez hamda kam me'yorda",
+    "sourceExcerpts": [
+      "6.1. Suv va tuz rejimiga ta’siri Sug‘orma dehqonchilikda sug‘orish me’yori va muddatlari mexanik tarkibga qarab belgilanadi: Qumloq va yengil qumoq tuproqlarda suv tez shimiladi, shuning uchun ularni tez-tez, lekin kam me’yorda (gektariga 500–700 m³) sug‘orish talab etiladi. Aks holda suv ildiz qatlamidan pastga o‘tib, zovur suvlarini ko‘taradi. Og‘ir qumoq va soz tuproqlarda suv sekin shimiladi va uzoq saqlanadi, shuning uchun ularni kamroq, ammo katta me’yorda (gektariga 900–1200 m³) sug‘orish maqsadga muvofiq. Sho‘r yuvishda: Yengil tuproqlarda zararli tuzlar 1–2 marta yuvishda oson chiqib ketadi. Og‘ir soz tuproqlarda esa suv o‘tkazuvchanlik pastligi sababli sho‘r yuvish uzoq vaqt va ko‘p suv sarfini talab qiladi."
+    ]
+  },
+  {
+    "id": 55,
+    "question": "Og'ir qumoq va soz tuproqlarni sug'orishda qanday rejim qo'llanilishi lozim?",
+    "options": [
+      "Tez-tez va kam me'yorda",
+      "Har kuni kichik dozada",
+      "Maxsus yomg'irlatish usulida",
+      "#Kamroq va katta me'yorda"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Kamroq va katta me'yorda",
+    "sourceExcerpts": [
+      "6.1. Suv va tuz rejimiga ta’siri Sug‘orma dehqonchilikda sug‘orish me’yori va muddatlari mexanik tarkibga qarab belgilanadi: Qumloq va yengil qumoq tuproqlarda suv tez shimiladi, shuning uchun ularni tez-tez, lekin kam me’yorda (gektariga 500–700 m³) sug‘orish talab etiladi. Aks holda suv ildiz qatlamidan pastga o‘tib, zovur suvlarini ko‘taradi. Og‘ir qumoq va soz tuproqlarda suv sekin shimiladi va uzoq saqlanadi, shuning uchun ularni kamroq, ammo katta me’yorda (gektariga 900–1200 m³) sug‘orish maqsadga muvofiq. Sho‘r yuvishda: Yengil tuproqlarda zararli tuzlar 1–2 marta yuvishda oson chiqib ketadi. Og‘ir soz tuproqlarda esa suv o‘tkazuvchanlik pastligi sababli sho‘r yuvish uzoq vaqt va ko‘p suv sarfini talab qiladi."
+    ]
+  },
+  {
+    "id": 56,
+    "question": "Og'ir soz va gilli tuproqlarning fizik xossalarini yaxshilash uchun qanday tadbir o'tkaziladi?",
+    "options": [
+      "Tuproqni gillash va oqizish",
+      "#Chuqur yumshatish va qum solish",
+      "Yuzaki boronalash va molalash",
+      "Maxsus sentrifuga tahlil usuli"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Chuqur yumshatish va qum solish",
+    "sourceExcerpts": [
+      "7.2. Og‘ir (soz va gilli) tuproqlarni yaxshilash Qum solish: Juda og‘ir gilli yerlarga daryo qumi keltirib haydash orqali g‘ovaklikni oshirish (asosan issiqxona va intensiv bog‘larda qo‘llaniladi). Chuqur yumshatish (Chizellash va Riperlash): Har 2–3 yilda bir marta tuproqni 45–60 sm chuqurlikda ag‘darmasdan yumshatish orqali zichlashgan \"plug tovoni\" qatlamini buzish va havo kirishini ta’minlash. Gipslash va ohaklash: Sho‘rtob og‘ir tuproqlarga gips (CaSO₄) solish natijasida loy zarrachalarining bir-biriga yopishqoqligi kamayadi va donador struktura hosil bo‘ladi. Organik moddalar kiritish: Somon qoldiqlarini maydalab tuproqqa aralashtirish va organik o‘g‘itlar berish og‘ir tuproqni yumshoq va g‘ovak qiladi."
+    ]
+  },
+  {
+    "id": 57,
+    "question": "Sho'rtob og'ir tuproqlarga donador struktura hosil qilish uchun qaysi modda solinadi?",
+    "options": [
+      "Qum moddasi solinadi",
+      "Kolloid moddasi solinadi",
+      "#Gips moddasi solinadi",
+      "Bentonit moddasi solinadi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Gips moddasi solinadi",
+    "sourceExcerpts": [
+      "7.2. Og‘ir (soz va gilli) tuproqlarni yaxshilash Qum solish: Juda og‘ir gilli yerlarga daryo qumi keltirib haydash orqali g‘ovaklikni oshirish (asosan issiqxona va intensiv bog‘larda qo‘llaniladi). Chuqur yumshatish (Chizellash va Riperlash): Har 2–3 yilda bir marta tuproqni 45–60 sm chuqurlikda ag‘darmasdan yumshatish orqali zichlashgan \"plug tovoni\" qatlamini buzish va havo kirishini ta’minlash. Gipslash va ohaklash: Sho‘rtob og‘ir tuproqlarga gips (CaSO₄) solish natijasida loy zarrachalarining bir-biriga yopishqoqligi kamayadi va donador struktura hosil bo‘ladi. Organik moddalar kiritish: Somon qoldiqlarini maydalab tuproqqa aralashtirish va organik o‘g‘itlar berish og‘ir tuproqni yumshoq va g‘ovak qiladi."
+    ]
+  },
+  {
+    "id": 58,
+    "question": "Ma'lum hajmdagi absolyut quruq tuproq qattiq qismi og'irligining suv og'irligiga nisbati nima?",
+    "options": [
+      "Tuproqning hajmiy og'irligi",
+      "Tuproqning umumiy g'ovakligi",
+      "Tuproqning plastiklik darajasi",
+      "#Tuproqning solishtirma og'irligi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Tuproqning solishtirma og'irligi",
+    "sourceExcerpts": [
+      "Ma’lum xajmdagi absolyut quruq tuproq qattiq qismi og‘irligining 4° issiq xuddi shuncha hajmdagi toza suvning og‘irligiga bo‘lgan nisbati tuproqning solishtirma og‘irligi deyiladi. Tuproqning solishtirma og‘irligi uning mineralogik tarkibiga va chirindi mikdoriga bog‘liq. Yengil tog‘ jinslaridan hosil bo‘lgan serchirindi tuprokning solishtirma og‘irligi 2,3—2,6 g/sm3 bo‘lib, og‘ir tog‘ jinslaridan hosil bulgan, oz chirindili tuproqlarniki esa 2,9 ga teng. Umuman, tuproqlarning o’rtacha solishtirma og‘irligi 2,5—2,6 atrofida buladi."
+    ]
+  },
+  {
+    "id": 59,
+    "question": "Tabiiy holati saqlangan quruq tuproq og'irligining suv og'irligiga nisbati qanday nomlanadi?",
+    "options": [
+      "#Tuproqning hajmiy og'irligi",
+      "Tuproqning solishtirma og'irligi",
+      "Tuproqning g'ovaklik hajmi",
+      "Tuproqning ilashimlik xossasi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Tuproqning hajmiy og'irligi",
+    "sourceExcerpts": [
+      "Tabiiy holati saqlangan ma’lum xajmdagi quruq tuproq og‘irligining 4° issiq shuncha xajmdagi toza suvning og‘irligiga bo‘lgan nisbati tuproqning hajmiy og‘irligi deyiladi."
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Umuman tuproqlarning o'rtacha solishtirma og'irligi qaysi oraliqda bo'ladi?",
+    "options": [
+      "1.2-1.4 g/sm3 atrofida",
+      "#2.5-2.6 g/sm3 atrofida",
+      "0.9-1.1 g/sm3 atrofida",
+      "3.2-3.5 g/sm3 atrofida"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "2.5-2.6 g/sm3 atrofida",
+    "sourceExcerpts": [
+      "Ma’lum xajmdagi absolyut quruq tuproq qattiq qismi og‘irligining 4° issiq xuddi shuncha hajmdagi toza suvning og‘irligiga bo‘lgan nisbati tuproqning solishtirma og‘irligi deyiladi. Tuproqning solishtirma og‘irligi uning mineralogik tarkibiga va chirindi mikdoriga bog‘liq. Yengil tog‘ jinslaridan hosil bo‘lgan serchirindi tuprokning solishtirma og‘irligi 2,3—2,6 g/sm3 bo‘lib, og‘ir tog‘ jinslaridan hosil bulgan, oz chirindili tuproqlarniki esa 2,9 ga teng. Umuman, tuproqlarning o’rtacha solishtirma og‘irligi 2,5—2,6 atrofida buladi."
+    ]
+  },
+  {
+    "id": 61,
+    "question": "Sug'oriladigan bo'z tuproqlarning hajmiy og'irligi o'rtacha qancha qiymatga teng bo'ladi?",
+    "options": [
+      "2.5-2.6 g/sm3 atrofida",
+      "0.5-0.8 g/sm3 atrofida",
+      "#1.2-1.4 g/sm3 atrofida",
+      "1.7-1.9 g/sm3 atrofida"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "1.2-1.4 g/sm3 atrofida",
+    "sourceExcerpts": [
+      "Tuproqning hajmiy og‘irligi tuproq tipiga, turiga, qatlamlarning tarkibi va xususiyatiga xamda ishlanish darajasiga bog‘liq xolda 0,9—1,8 g/sm3 atrofida o‘zgarib turadi; sug‘oriladigan bo‘z tuproqlarning xajmiy og‘irlngi o‘rtacha 1,2—1,4, og‘ir mexanikaviy tarkibli botqoq tuproqlarniki 1,7—1,9 atrofida bo‘ladi."
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Og'ir mexanikaviy tarkibli botqoq tuproqlarning hajmiy og'irligi qanchaga teng bo'ladi?",
+    "options": [
+      "0.9-1.1 g/sm3 atrofida",
+      "2.5-2.6 g/sm3 atrofida",
+      "1.2-1.4 g/sm3 atrofida",
+      "#1.7-1.9 g/sm3 atrofida"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "1.7-1.9 g/sm3 atrofida",
+    "sourceExcerpts": [
+      "Tuproqning hajmiy og‘irligi tuproq tipiga, turiga, qatlamlarning tarkibi va xususiyatiga xamda ishlanish darajasiga bog‘liq xolda 0,9—1,8 g/sm3 atrofida o‘zgarib turadi; sug‘oriladigan bo‘z tuproqlarning xajmiy og‘irlngi o‘rtacha 1,2—1,4, og‘ir mexanikaviy tarkibli botqoq tuproqlarniki 1,7—1,9 atrofida bo‘ladi."
+    ]
+  },
+  {
+    "id": 63,
+    "question": "Tuproq zarrachalari va agregatlari orasidagi umumiy bo'shliqlar yig'indisi nima deyiladi?",
+    "options": [
+      "#Tuproqning umumiy g'ovakligi",
+      "Tuproqning hajmiy og'irligi",
+      "Tuproqning solishtirma og'irligi",
+      "Tuproqning qovushma zichligi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Tuproqning umumiy g'ovakligi",
+    "sourceExcerpts": [
+      "Tuproq qatlamlari mayda zarrachalar va mikroagregatlardan tuzilganligi uchun har qancha zich qovushmali bo‘lsa ham, zarrachalar va agregatlar orasida xamda agregatlar ichida ozmi-ko‘pmi bo‘shliqlar bo‘ladi. Ana shu bo‘shliqlar va turli jonivorlar faoliyati va o‘simliklar ildizi hisobiga hosil bo‘lgan bo‘shliqlarning umumiy hajmiy yig‘indisi tuproqning g‘ovakligi deyiladi. Umumiy g‘ovaklik, odatda, tuproqning hajmiga nisbatan foiz bilan  ifodalanadi va tuproqning xajmiy hamda solishtirma og‘irligi nisbati quyidagi formula asosida hisoblab chiqiladi:"
+    ]
+  },
+  {
+    "id": 64,
+    "question": "Tuproqlarda umumiy g'ovaklikning hajmi odatda necha foiz atrofida bo'lishi mumkin?",
+    "options": [
+      "5-10 foiz atrofida",
+      "#25-80 foiz atrofida",
+      "85-95 foiz atrofida",
+      "10-15 foiz atrofida"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "25-80 foiz atrofida",
+    "sourceExcerpts": [
+      "G‘ovaklikning turi va hajmi tuproqning strukturasiga va zichlik darajasiga bog‘liq. Tuproq qanchalik strukturali bo‘lsa, g‘ovakligining umumiy hajmi ham shu qadar ortadi, chunki strukturali tuproqda zarrachalar og‘irligidagi bo‘shliqlardan tashqari, tuproqning xar bir agregati orasida va agregatlar ichida ham bo‘shliqlar bo‘ladi. Tuproqlarda umumiy  g‘ovaklikning xajmi 25—80% atrofida bo‘lishi mumkin. Tuproqning quyi gorizontlarida, ayniqsa, og‘ir mexanikaviy tarkibli berch qatlamda umumiy g‘ovaklik 45—35 va 30—25%, juda zich «sho‘x» qatlamlarda hatto 13% gacha kamayadi."
+    ]
+  },
+  {
+    "id": 65,
+    "question": "Mayda loyqa zarrachalar va mikroagregatlar oralig'ida qanday g'ovaklik hosil bo'ladi?",
+    "options": [
+      "Nokapillyar g'ovaklik turi",
+      "Megag'ovakliklar turi",
+      "#Kapillyar g'ovaklik turi",
+      "Aeratsiya g'ovakligi turi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Kapillyar g'ovaklik turi",
+    "sourceExcerpts": [
+      "Tuproqning g‘ovakligi kapillyar va nokapillyar bo‘ladi. Kapillyar g‘ovaklik tuproqda mayda loyqa zarrachalar va mikroagregatlar oralig‘ida, nokapillyar g‘ovaklik esa yirik mexanikaviy elementlar va makrostrukturalar oralig‘ida vujudga keladi. Tuproqdagi tirik organizmlar va o‘simliklarning yashashi, o‘sib rivojlanishida tuproq strukturasining ahamiyati beqiyosdir. Tuproq strukturasining yaxshi holatda bo‘lishi va suvda yuvilishga chidamliligi tuproq unumdorligini oshirishda muhimdir.  O‘simliklarning o‘sish, rivojlanish xususiyatlarini o‘rganishda hamda yerni ishlashning turli usullarini qo‘llanishda tuproqning fizik-mexanikaviy xossalarini har tomonlama aniqlash katta ahamiyatga ega. Tuproqning plastikligi, yopishqoqligi, bo‘kishi, cho‘kishi, qattiqligi, ilashimligi va solishtirma qarshiligi eng muhim fizik-mexanikaviy xossalaridir."
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Yirik mexanik elementlar va makrostrukturalar oralig'ida qaysi turdagi g'ovaklik vujudga keladi?",
+    "options": [
+      "Kapillyar g'ovaklik turi",
+      "Mikrog'ovakliklar turi",
+      "Birikkan g'ovaklik turi",
+      "#Nokapillyar g'ovaklik turi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Nokapillyar g'ovaklik turi",
+    "sourceExcerpts": [
+      "Tuproqning g‘ovakligi kapillyar va nokapillyar bo‘ladi. Kapillyar g‘ovaklik tuproqda mayda loyqa zarrachalar va mikroagregatlar oralig‘ida, nokapillyar g‘ovaklik esa yirik mexanikaviy elementlar va makrostrukturalar oralig‘ida vujudga keladi. Tuproqdagi tirik organizmlar va o‘simliklarning yashashi, o‘sib rivojlanishida tuproq strukturasining ahamiyati beqiyosdir. Tuproq strukturasining yaxshi holatda bo‘lishi va suvda yuvilishga chidamliligi tuproq unumdorligini oshirishda muhimdir.  O‘simliklarning o‘sish, rivojlanish xususiyatlarini o‘rganishda hamda yerni ishlashning turli usullarini qo‘llanishda tuproqning fizik-mexanikaviy xossalarini har tomonlama aniqlash katta ahamiyatga ega. Tuproqning plastikligi, yopishqoqligi, bo‘kishi, cho‘kishi, qattiqligi, ilashimligi va solishtirma qarshiligi eng muhim fizik-mexanikaviy xossalaridir."
+    ]
+  },
+  {
+    "id": 67,
+    "question": "Namlangan tuproqning tashqi kuch ta'sirida shaklini o'zgartirish va saqlash xossasi nima?",
+    "options": [
+      "#Tuproqning plastiklik xossasi",
+      "Tuproqning yopishqoqlik xossasi",
+      "Tuproqning bo'kish xossasi",
+      "Tuproqning qattiqlik xossasi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Tuproqning plastiklik xossasi",
+    "sourceExcerpts": [
+      "Tuproqning mexanik tarkibi dala sharoitida tezkor organoleptik (qo‘l bilan) usulda hamda laboratoriya sharoitida aniq fizik-kimyoviy tahlil usullarida aniqlanadi. 5.1. Dala sharoitida qo‘l bilan (\"Ho‘l usulda\") aniqlash Dala tadqiqotlarida tuproq namunasi olinib, undagi tosh va ildizlar tozalanadi. So‘ngra tuproqqa oz-ozdan suv tomizilib, xamir holiga (plastik konsistensiyaga) kelguncha barmoqlar orasida eziladi. Tayyor xamirdan kaft orasida diametri 3 mm bo‘lgan shnurcha (ip) yasaladi va u diametri 3 sm bo‘lgan halqa shakliga keltiriladi.",
+      "O‘simliklarning o‘sish, rivojlanish xususiyatlarini o‘rganishda hamda yerni ishlashning turli usullarini qo‘llanishda tuproqning fizik-mexanikaviy xossalarini har tomonlama aniqlash katta ahamiyatga ega. Tuproqning plastikligi, yopishqoqligi, bo‘kishi, cho‘kishi, qattiqligi, ilashimligi va solishtirma qarshiligi eng muhim fizik-mexanikaviy xossalaridir."
+    ]
+  },
+  {
+    "id": 68,
+    "question": "Tuproqning ishchi organlar va qishloq xo'jalik qurollariga yopishib qolish xususiyati nima?",
+    "options": [
+      "Tuproqning plastiklik xossasi",
+      "#Tuproqning yopishqoqlik xossasi",
+      "Tuproqning cho'kish xossasi",
+      "Tuproqning ilashimlik xossasi"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Tuproqning yopishqoqlik xossasi",
+    "sourceExcerpts": [
+      "Salbiy jihatlari: Fizik xossalari noqulay. Nam holatda yopishqoq bo‘lib, texnika yurishini",
+      "qiyinlashtiradi, quriganda esa toshdek qotib, chuqur yoriqlar hosil qiladi. Bahorda sekin isiydi, havo o‘tkazuvchanligi past bo‘lgani uchun ildizlar kislorod yetishmasligidan aziyat chekadi.",
+      "O‘simliklarning o‘sish, rivojlanish xususiyatlarini o‘rganishda hamda yerni ishlashning turli usullarini qo‘llanishda tuproqning fizik-mexanikaviy xossalarini har tomonlama aniqlash katta ahamiyatga ega. Tuproqning plastikligi, yopishqoqligi, bo‘kishi, cho‘kishi, qattiqligi, ilashimligi va solishtirma qarshiligi eng muhim fizik-mexanikaviy xossalaridir."
+    ]
+  },
+  {
+    "id": 69,
+    "question": "Suvda ivigan tuproq zarrachalaring suvni shimib hajmini kengaytirishi qanday nomlanadi?",
+    "options": [
+      "Tuproqning cho'kish xossasi",
+      "Tuproqning qattiqlik xossasi",
+      "#Tuproqning bo'kish xossasi",
+      "Tuproqning plastiklik xossasi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Tuproqning bo'kish xossasi",
+    "sourceExcerpts": [
+      "Loy (il) fraksiyasi | < 0,001 | Eng faol qism. Yuqori singdirish qobiliyatiga ega, gumus va oziq elementlarga boy, namlanganda bo‘kadi, quriganda yoriladi.",
+      "O‘simliklarning o‘sish, rivojlanish xususiyatlarini o‘rganishda hamda yerni ishlashning turli usullarini qo‘llanishda tuproqning fizik-mexanikaviy xossalarini har tomonlama aniqlash katta ahamiyatga ega. Tuproqning plastikligi, yopishqoqligi, bo‘kishi, cho‘kishi, qattiqligi, ilashimligi va solishtirma qarshiligi eng muhim fizik-mexanikaviy xossalaridir."
+    ]
+  },
+  {
+    "id": 70,
+    "question": "Tuproq unumdor ustki qatlamining suv oqimi yoki shamol ta'sirida yemirilishi nima deyiladi?",
+    "options": [
+      "#Tuproq eroziyasi jarayoni",
+      "Tuproqning deflyatsiyasi",
+      "Tuproqning kolmatatsiyasi",
+      "Tuproqning salinizatsiyasi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Tuproq eroziyasi jarayoni",
+    "sourceExcerpts": [
+      "Tuproq eroziyasi (lotincha erosio — yemirilish) — tuproqning eng unumdor ustki qatlamining suv oqimi yoki shamol ta’sirida yuvilishi, uchirilishi va buzilishi jarayonidir."
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Shamol kuchi ta'sirida tuproq zarrachalarining ko'chishi va uchirilishi qanday nomlanadi?",
+    "options": [
+      "Irrigatsiya eroziyasi",
+      "#Deflyatsiya hodisasi turi",
+      "Qor erishi eroziyasi turi",
+      "Podzollashish jarayoni"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Deflyatsiya hodisasi turi",
+    "sourceExcerpts": [
+      "Suv eroziyasini — tuproq eroziyasi, shamol eroziyasini — deflyatsiya deb ataladi. Eroziya va deflyatsiya inson ishtirokisiz sodir bo‘lsa, «tabiiy» yoki «geologik» eroziya deyiladi. Inson ta’siri natijasida (yerga noto‘g‘ri ishlov berish, sug‘orish va boshqalar)  sodir bo‘ladigan eroziya «antropogen» eroziya deyiladi."
+    ]
+  },
+  {
+    "id": 72,
+    "question": "Inson faoliyati va noto'g'ri agrotexnika ta'sirida sodir bo'ladigan eroziya nima deyiladi?",
+    "options": [
+      "Tabiiy geologik eroziya",
+      "Nival muzlik eroziyasi",
+      "#Antropogen eroziya turi",
+      "Boshlang'ich eroziya"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Antropogen eroziya turi",
+    "sourceExcerpts": [
+      "Suv eroziyasini — tuproq eroziyasi, shamol eroziyasini — deflyatsiya deb ataladi. Eroziya va deflyatsiya inson ishtirokisiz sodir bo‘lsa, «tabiiy» yoki «geologik» eroziya deyiladi. Inson ta’siri natijasida (yerga noto‘g‘ri ishlov berish, sug‘orish va boshqalar)  sodir bo‘ladigan eroziya «antropogen» eroziya deyiladi."
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Inson ishtirokisiz tabiiy omillar ta'sirida sekin kechadigan yemirilish qanday nomlanadi?",
+    "options": [
+      "Antropogen eroziya turi",
+      "Irrigatsiya eroziyasi",
+      "Sug'orish eroziyasi",
+      "#Tabiiy geologik eroziya"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Tabiiy geologik eroziya",
+    "sourceExcerpts": [
+      "Suv eroziyasini — tuproq eroziyasi, shamol eroziyasini — deflyatsiya deb ataladi. Eroziya va deflyatsiya inson ishtirokisiz sodir bo‘lsa, «tabiiy» yoki «geologik» eroziya deyiladi. Inson ta’siri natijasida (yerga noto‘g‘ri ishlov berish, sug‘orish va boshqalar)  sodir bo‘ladigan eroziya «antropogen» eroziya deyiladi."
+    ]
+  },
+  {
+    "id": 74,
+    "question": "Suv eroziyasining harakati odatda yer yuzasining nishabligi necha darajadan ortganda boshlanadi?",
+    "options": [
+      "#1 darajadan ortganda",
+      "5 darajadan ortganda",
+      "10 darajadan ortganda",
+      "15 darajadan ortganda"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "1 darajadan ortganda",
+    "sourceExcerpts": [
+      "Suv eroziyasining asosiy mohiyati ma’lum sathga kelayotgan (yomg‘ir sug‘orish) suv miqdorining shimilayotgan suvdan ortiq bo‘lishidir. Natijada suv nishablik bo‘yicha harakatlanadi va tuproq zarrachalarini bir yerdan ikkinchi yerga ko‘chiradi. Suv harakati odatda nishablik 1˚ dan ortiq bo‘lgan maydonlarda boshlanadi. Suv eroziyasining jadalligi relefga, iqlimga, tuproq va jinslarning tarkibi va tuzilishga, o‘simliklarning tarkibi va qalinligiga bog‘liq bo‘ladi. Sug‘oriladigan dehqonchilik mintaqasida suv eroziyasi inson faoliyati bilan bog‘liq bo‘ladi."
+    ]
+  },
+  {
+    "id": 75,
+    "question": "Qiya yerlarni noto'g'ri sug'orish natijasida kelib chiqadigan suv eroziyasi qanday nomlanadi?",
+    "options": [
+      "Yomg'ir eroziyasi turi",
+      "#Irrigatsiya eroziyasi turi",
+      "Qor erishi eroziyasi turi",
+      "Deflyatsiya hodisasi turi"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Irrigatsiya eroziyasi turi",
+    "sourceExcerpts": [
+      "Suv eroziyasining shakllanishida yuza oqimi mavjud bo‘lishi shart. Suv eroziyasida yuza oqimining 3 turi — yomg‘ir suvi oqimi, erigan qor suvi oqimi, sug‘orishda beriladigan suv oqimi ishtirok etadi. Shunga qarab yomg‘ir eroziyasi, qor erigan vaqtdagi eroziya va sug‘orish (irrigatsiya) eroziyasi sodir bo‘ladi."
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Suv eroziyasi ta'sirida haydalma A qatlamning yarmi yuvilgan tuproqlar qanday ataladi?",
+    "options": [
+      "O'rtacha yuvilgan tuproqlar",
+      "Kuchli yuvilgan tuproqlar",
+      "#Kam yuvilgan tuproqlar guruhi",
+      "Nisbatan yemirilgan tuproqlar"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Kam yuvilgan tuproqlar guruhi",
+    "sourceExcerpts": [
+      "- kam yuvilgan (A qatlamning yarmi yuvilgan);"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Haydalma A qatlamning yarmidan ko'p qismi yuvilib ketgan tuproqlar qanday guruhlanadi?",
+    "options": [
+      "Kam yuvilgan tuproqlar",
+      "Kuchli yuvilgan tuproqlar",
+      "Loyqa bosgan tuproqlar",
+      "#O'rtacha yuvilgan tuproqlar"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "O'rtacha yuvilgan tuproqlar",
+    "sourceExcerpts": [
+      "- o‘rtacha yuvilgan (A qatlamning yarmidan ko‘pi yuvilgan);"
+    ]
+  },
+  {
+    "id": 78,
+    "question": "A qatlam to'liq va B qatlam qisman yuvilgan tuproqlar qaysi guruhga kiradi?",
+    "options": [
+      "#Kuchli yuvilgan tuproqlar",
+      "Kam yuvilgan tuproqlar",
+      "O'rtacha yuvilgan tuproqlar",
+      "Eroziyaga uchramagan tuproqlar"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Kuchli yuvilgan tuproqlar",
+    "sourceExcerpts": [
+      "- kuchli yuvilgan (A qatlam to‘liq, V qatlam qisman yuvilgan);"
+    ]
+  },
+  {
+    "id": 79,
+    "question": "Dala chetlariga ekilgan ihota daraxtzorlari shamol tezligini necha foizga pasaytiradi?",
+    "options": [
+      "10-20 foizga pasaytiradi",
+      "#30-50 foizga pasaytiradi",
+      "70-80 foizga pasaytiradi",
+      "90-95 foizga pasaytiradi"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "30-50 foizga pasaytiradi",
+    "sourceExcerpts": [
+      "Ihota daraxtzorlari barpo etish: Dala chetlariga shamol yo‘nalishiga ko‘ndalang qilib daraxtlar (terak, qayrag‘och, tut, saksovul) ekish shamol tezligini 30–50% ga pasaytiradi."
+    ]
+  },
+  {
+    "id": 80,
+    "question": "Tik tog' yonbag'irlarini zinapoya shaklida tekislab bog' barpo etish usuli nima?",
+    "options": [
+      "Chizellash agrotexnik tadbiri",
+      "Mulchalash o'rmon tadbiri",
+      "#Terrasalash gidrotexnik tadbiri",
+      "Kolmataj meliorativ tadbiri"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Terrasalash gidrotexnik tadbiri",
+    "sourceExcerpts": [
+      "Terrasalash: Tik tog‘ yonbag‘irlarini zinapoya (terrasa) shaklida tekislab, bog‘ va uzumzorlar barpo etish."
+    ]
+  },
+  {
+    "id": 81,
+    "question": "Cho'l hududlarida qum ko'chishini to'xtatish uchun qaysi o'simliklar ekib ko'paytiriladi?",
+    "options": [
+      "Beda, esparset va g'alla",
+      "Terak, qayrag'och va tut",
+      "G'o'za, makkajo'xori va sholi",
+      "#Saksovul, qandim va cherkez"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Saksovul, qandim va cherkez",
+    "sourceExcerpts": [
+      "Qum ko‘chishini to‘xtatish: Cho‘l hududlarida saksovul, qandim va cherkez kabi butalarni ekish."
+    ]
+  },
+  {
+    "id": 82,
+    "question": "Kuchma qum betini kimyoviy polimerlar bilan mustahkamlashda qaysi preparatlar ishlatiladi?",
+    "options": [
+      "#K-4 va K-9 preparatlari",
+      "100 ballik o'lchov shkalasi",
+      "2,4-D va Tur preparatlari",
+      "Nitroammofoska va karbamid"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "K-4 va K-9 preparatlari",
+    "sourceExcerpts": [
+      "Keyingi yillarda eroziyaga qarshi kurashish uchun kuchma qum betiga har xil yelimlovchi ( kimyoviy polimer birikmalar preparati K – 4 va K - 9 ) moddalari sepib parda hosil qilinadi."
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Tog'oldi adirlarida suv eroziyasiga qarshi qanday sug'orish komplekslari tavsiya etiladi?",
+    "options": [
+      "Bostirib ko'lmaklatish",
+      "#Yomg'irlatish uskunalari",
+      "Zax qochirish zovurlari",
+      "Egatlab oqizib sug'orish"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Yomg'irlatish uskunalari",
+    "sourceExcerpts": [
+      "Yuqori nishablik (uklonlik ) tog‘ oldi adirlarida suv eroziyasiga qarshi kurashishda tuproqni himoya qilish uchun, bedapoyalar, donli ekinlar va boshqa ekinlarni sug‘orishda sinxron - impulsli yomg‘irlatib sug‘orish komplekslari g‘ uskunalari  ( KSI D - 10, DU - 30 va DU- 60 ) qo‘llanishini tavsiya qilamiz."
+    ]
+  },
+  {
+    "id": 84,
+    "question": "Yerni ag'darmasdan yumshatish va ang'izni dala yuzida qoldirish texnologiyasi nima?",
+    "options": [
+      "Chuqur shudgorlash texnologiyasi",
+      "Yonlama terrasalash texnologiyasi",
+      "#No-till nol ishlov texnologiyasi",
+      "An'anaviy haydash texnologiyasi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "No-till nol ishlov texnologiyasi",
+    "sourceExcerpts": [
+      "Tuproqqa minimal va nol (No-till) ishlov berish: Yerni ag‘darmasdan (plugsiz) yumshatish va dala yuzasida o‘simlik qoldiqlarini (ang‘iz, somon) qoldirish — bu shamol va yomg‘ir zarbasini kamaytiradi."
+    ]
+  },
+  {
+    "id": 85,
+    "question": "Dalalarni nishablikka ko'ndalang joylashtirish eroziyaga qarshi qaysi kompleks tadbirga kiradi?",
+    "options": [
+      "Gidrotexnik tadbirlar majmuasiga",
+      "O'rmon-meliorativ tadbirlar majmuasiga",
+      "Kimyoviy hisoblangan tadbirlarga",
+      "#Tashkiliy-xo'jalik tadbirlari majmuasiga"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Tashkiliy-xo'jalik tadbirlari majmuasiga",
+    "sourceExcerpts": [
+      "1. Tashkiliy-xo‘jalik tadbirlari",
+      "Yer tuzish: Dalalarni nishablikka ko‘ndalang qilib joylashtirish."
+    ]
+  },
+  {
+    "id": 86,
+    "question": "Nishablikka ko'ndalang haydash va egat olish qaysi kompleks tadbirlar guruhiga kiradi?",
+    "options": [
+      "#Agrotexnik tadbirlar majmuasiga",
+      "Tashkiliy-xo'jalik majmuaga",
+      "Gidrotexnik muhandislik majmuasiga",
+      "O'rmon-meliorativ majmuaga"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Agrotexnik tadbirlar majmuasiga",
+    "sourceExcerpts": [
+      "2. Agrotexnik tadbirlar",
+      "Nishablikka ko‘ndalang haydash: Ekin qatorlari va egatlarni qiyalik bo‘ylab emas, balki unga ko‘ndalang (gorizontallar bo‘yicha) olish."
+    ]
+  },
+  {
+    "id": 87,
+    "question": "Jarliklar yoqasiga ildizi baquvvat daraxtlar ekish qaysi kompleks tadbirlarga kiradi?",
+    "options": [
+      "Agrotexnik tadbirlari majmuasiga",
+      "#O'rmon-meliorativ tadbirlari majmuasiga",
+      "Tashkiliy-xo'jalik tadbirlari majmuasiga",
+      "Gidrotexnik tadbirlari majmuasiga"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "O'rmon-meliorativ tadbirlari majmuasiga",
+    "sourceExcerpts": [
+      "3.O‘rmon-meliorativ tadbirlar",
+      "Jarliklarni mustahkamlash: Jarliklar yoqasiga va tubiga ildizi baquvvat daraxt-butalar ekish."
+    ]
+  },
+  {
+    "id": 88,
+    "question": "Marzalar va selxonalar qurish eroziyaga qarshi kurashning qaysi turiga kiradi?",
+    "options": [
+      "Agrotexnik tadbirlar majmuasiga",
+      "Tashkiliy-xo'jalik tadbirlariga",
+      "#Gidrotexnik tadbirlar majmuasiga",
+      "O'rmon-meliorativ majmuasiga"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Gidrotexnik tadbirlar majmuasiga",
+    "sourceExcerpts": [
+      "4. Gidrotexnik tadbirlar",
+      "Suv tutuvchi inshootlar: Qor va yomg‘ir suvlarini ushlab qolish uchun marzalar, suv tashlagich lotoklar va selxonalar qurish."
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Eroziyaga uchragan yerlarda qaysi ekinlar ulushini oshirish tuproqni himoya qiladi?",
+    "options": [
+      "0.75 sho'rlanganlik ko'rsatkichi",
+      "0.60 sho'rlanganlik ko'rsatkichi",
+      "Sholi va poliz ekinlari",
+      "#Beda va ko'p yillik o'tlar"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Beda va ko'p yillik o'tlar",
+    "sourceExcerpts": [
+      "Tuproqni muhofaza qiluvchi almashlab ekish: Nishab yerlarda ko‘p yillik o‘tlar (beda, esparset) va boshoqli don ekinlari ulushini oshirish, chopiqtalab ekinlarni (paxta, makkajo‘xori) kamaytirish."
+    ]
+  },
+  {
+    "id": 90,
+    "question": "Shamol harakatiga nisbatan asosiy ihota daraxtzorlari qanday holatda joylashtiriladi?",
+    "options": [
+      "#Shamolga perpendikulyar holda",
+      "Shamol yo'nalishiga parallel",
+      "Shamol bo'ylab burchak ostida",
+      "Ixtiyoriy tartibsiz yo'nalishda"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Shamolga perpendikulyar holda",
+    "sourceExcerpts": [
+      "Ihota daraxtzorlari barpo etish: Dala chetlariga shamol yo‘nalishiga ko‘ndalang qilib daraxtlar (terak, qayrag‘och, tut, saksovul) ekish shamol tezligini 30–50% ga pasaytiradi."
+    ]
+  },
+  {
+    "id": 91,
+    "question": "Ihota daraxtlari shamol kuchi ta'sirini daraxt balandligiga nisbatan necha barobar masofada kamaytiradi?",
+    "options": [
+      "5-10 marta uzoq masofada",
+      "#20-30 marta uzoq masofada",
+      "50-60 marta uzoq masofada",
+      "100 marta uzoq masofada"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "20-30 marta uzoq masofada",
+    "sourceExcerpts": [
+      "V.V.Dokuchaev shamol eroziyasiga qarshi kurashish uchun ekinlarni tug‘ri navbatlashni, tuproq strukturasini tiklovchi o‘tlar ekishni, o‘rmon polosalari tashkil qilishni taklif qilgan edi. Shamol daraxtzorlarga yetganda kuchi kamayadi. Havo oqimining bir qismi yuqoriga kutarilib, ihota daraxtzor ustida harakatlanadi va o‘rmonshunoslar hisobiga kura, daraxtlarning balandligiga nisbatan 20 30 marta uzoq masofaga borganda yer betiga tushadi. Vayron qiluvchi kuchdagi eng kup esadigan shamollarga qarshi kundalang qilib utqaziladigan qator qator daraxtzor polosalar sistemasini vujudga keltirish bilan tuproqni shamol uchirib ketishdan saqlash va bundan tashqari, yuqorida aytib utilgandek, qor tuplash yuli bilan bug‘lanishga sarf bo‘ladigan namni kamaytirish gidrologik rejimni yaxshilash mumkin va hokazo"
+    ]
+  },
+  {
+    "id": 92,
+    "question": "Shamol eroziyasi natijasida tuproq ustki qatlamining uchib ketishi qaysi hududlarda ko'p uchraydi?",
+    "options": [
+      "Yuqori namlikli gumid zonalarda",
+      "Baland muzlikli nival mintaqalarda",
+      "#O'rmonsiz qurg'oqchil rayonlarda",
+      "Botqoqlashgan daryo bo'ylarida"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "O'rmonsiz qurg'oqchil rayonlarda",
+    "sourceExcerpts": [
+      "O‘rmonsiz qurg‘oqchil bulgan kupchilik rayonlardagi tuproqlarda shamol eroziyasi ruy beradi. Xaydalgan yerlarda noto‘g‘ri agrotexnika natijasida tuproq kupincha strukturasini yuqotadi va chang tuproqqa aylanadi. Qurg‘oqchil bulganda shamol tuproqning mayda zarrali ustki gorizontini olib ketadi, urug‘larini uchirib yuboradi, ildiz bo‘g‘zi va ildizlar ochidib qolib, ekinlar nobud buladi."
+    ]
+  },
+  {
+    "id": 93,
+    "question": "Chorva mollarini belgilangan me'yoridan ortiq boqish eroziyaning qaysi turini kuchaytiradi?",
+    "options": [
+      "#Antropogen suv va shamol eroziyasini",
+      "Nival muzlik va erish eroziyasini",
+      "Tabiiy geologik eroziya turini",
+      "Yomon baholangan 1-2 sinf guruhi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Antropogen suv va shamol eroziyasini",
+    "sourceExcerpts": [
+      "Suv eroziyasini — tuproq eroziyasi, shamol eroziyasini — deflyatsiya deb ataladi. Eroziya va deflyatsiya inson ishtirokisiz sodir bo‘lsa, «tabiiy» yoki «geologik» eroziya deyiladi. Inson ta’siri natijasida (yerga noto‘g‘ri ishlov berish, sug‘orish va boshqalar)  sodir bo‘ladigan eroziya «antropogen» eroziya deyiladi.",
+      "Ha deb chorva mollari boqilaverishi ham eroziya protsesslarini ancha kuchaytiradi. Mollar o‘t qoplamini va yosh novdalarni yakson qiladi hamda tuproq yuzasini tuyoq bilan o‘yib yuboradi, oqibatda yon bag‘irdan oqib kelayotgan suv hej qanday to‘siqqa uchramay, tuproqni yemirib yuboradi.",
+      "Yaylovlardan oqilona foydalanish: Chorva mollarini me’yoridan ortiq boqishni cheklash va yaylovlarni navbatlab almashtirish."
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Tuproqning unumdorlik darajasini ballik shkala bo'yicha qiyosiy baholash nima deyiladi?",
+    "options": [
+      "#Tuproq bonitirovkasi jarayoni",
+      "Tuproqning iqtisodiy bahosi",
+      "Tuproq kadastri ro'yxati",
+      "Tuproqning meliorativ tavsifi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Tuproq bonitirovkasi jarayoni",
+    "sourceExcerpts": [
+      "Bonitirovka (lotincha bonitas — sifat, yaxshilik) tuproqlarning unumdorligini 100 ballik yopiq shkala bo‘yicha baholaydi. Bunda eng unumdor, barcha xossalari ideal bo‘lgan etalon tuproq 100 ball deb olinadi."
+    ]
+  },
+  {
+    "id": 95,
+    "question": "Tuproq bonitirovkasini o'tkazishda baholash necha ballik yopiq shkala bo'yicha amalga oshiriladi?",
+    "options": [
+      "10 ballik yopiq shkala bo'yicha",
+      "#100 ballik yopiq shkala bo'yicha",
+      "50 ballik yopiq shkala bo'yicha",
+      "5 ballik yopiq shkala bo'yicha"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "100 ballik yopiq shkala bo'yicha",
+    "sourceExcerpts": [
+      "Bonitirovka (lotincha bonitas — sifat, yaxshilik) tuproqlarning unumdorligini 100 ballik yopiq shkala bo‘yicha baholaydi. Bunda eng unumdor, barcha xossalari ideal bo‘lgan etalon tuproq 100 ball deb olinadi."
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Bonitirovka qilishda barcha xossalari ideal bo'lgan etalon tuproq necha ball deb olinadi?",
+    "options": [
+      "80 ball deb qabul qilinadi",
+      "90 ball deb qabul qilinadi",
+      "#100 ball deb qabul qilinadi",
+      "50 ball deb qabul qilinadi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "100 ball deb qabul qilinadi",
+    "sourceExcerpts": [
+      "Bonitirovka (lotincha bonitas — sifat, yaxshilik) tuproqlarning unumdorligini 100 ballik yopiq shkala bo‘yicha baholaydi. Bunda eng unumdor, barcha xossalari ideal bo‘lgan etalon tuproq 100 ball deb olinadi."
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Tipik bo'z tuproqlarning 1 gektarida necha tonna gumus bo'lganda 100 balli etalon olinadi?",
+    "options": [
+      "100 tonna gumus bo'lganda",
+      "150 tonna gumus bo'lganda",
+      "80 tonna gumus bo'lganda",
+      "#125 tonna gumus bo'lganda"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "125 tonna gumus bo'lganda",
+    "sourceExcerpts": [
+      "bunda, B – bonitet balli; Af – baholanyotgan tuproq belgisi (gumus,azot, fosfor va boshqa ozuqa elementlarning zaxirasi hamda boshqa xususiyatlari) ning haqiqiy ko‘rsatkichi; Am – tuproq belgisi (xususiyatlari) ning etalon (andoza) ko‘rsatkichi (baholanayotgan belgining optimal ko‘rsatkichi). Masalan, tipik bo‘z tuproqlarning 1 gektarida o‘rtacha 125 tonna gumus bo‘ladi (Am = 100 ball etalon). Tekshirilayotgan dala tuproqlarida gumus miqdori 1 gektarda 105 tonnani tashkil etadi. Bunda tuproqning shu belgisiga ko‘ra balli quyidagicha bo‘ladi:"
+    ]
+  },
+  {
+    "id": 98,
+    "question": "Qishloq xo'jaligida 10 yildan kam foydalaniladigan yerlar qanday sug'oriladigan tuproqlarga kiradi?",
+    "options": [
+      "#Yangi o'zlashtirilgan tuproqlar",
+      "Qadimdan sug'oriladigan tuproqlar",
+      "Yangidan sug'oriladigan tuproqlar",
+      "Madaniylashgan unumdor tuproqlar"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Yangi o'zlashtirilgan tuproqlar",
+    "sourceExcerpts": [
+      "3) yangi o‘zlashtirilgan tuproqlar – qishloq xo‘jaligida 10 yildan kam foydalaniladigan qo‘riq va bo‘z tuproqlar, foydalanish davrida asosiy xossalari kam o‘zgargan. Tuproq qatlamida ozuq moddalar nisbatan kam. Tuproq yuzasi yetarli darajada tekislanmagan. Sug‘orish natijasida tuproq cho‘kadi."
+    ]
+  },
+  {
+    "id": 99,
+    "question": "Hosildorligi 30-40 sentnerni tashkil etadigan yerlar qanday madaniylashgan tuproqlarga kiradi?",
+    "options": [
+      "Kam madaniylashgan tuproqlar",
+      "#Yuqori madaniylashgan tuproqlar",
+      "O'rtacha madaniylashgan tuproqlar",
+      "Yangi o'zlashtirilgan tuproqlar"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Yuqori madaniylashgan tuproqlar",
+    "sourceExcerpts": [
+      "3) yuqori madaniylashgan tuproqlar – agrotexnik tadbirlar o‘z vaqtida sifatli o‘tkaziladigan tuproqlar (hosildorlik 30–40 s/ga)."
+    ]
+  },
+  {
+    "id": 100,
+    "question": "Sug'oriladigan tuproqlarga yengil va o'rta qumoqli mexanik tarkib uchun qaysi koeffitsiyent qo'llaniladi?",
+    "options": [
+      "0.9 qumoq mexanik tarkib koeffitsiyenti",
+      "0.8 qumoq mexanik tarkib koeffitsiyenti",
+      "#1.0 qumoq mexanik tarkib koeffitsiyenti",
+      "0.7 qumoq mexanik tarkib koeffitsiyenti"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "1.0 qumoq mexanik tarkib koeffitsiyenti",
+    "sourceExcerpts": [
+      "Barcha sug‘oriladigan tuproqlarga mexanik tarkibiga ko‘ra quyidagi kamaytiruvchi koeffisiyentlar belgilangan: l) yengil vа o‘rta qumoqli – 1,0 koeffisiyent; 2) og‘ir qumoqli – 0,9; 3) soz vа qumloq – 0,8; 4) qumli – 0,7."
+    ]
+  },
+  {
+    "id": 101,
+    "question": "Sug'oriladigan tuproqlarga og'ir qumoqli mexanik tarkib uchun qaysi kamaytiruvchi koeffitsiyent beriladi?",
+    "options": [
+      "1.0 og'ir qumoq mexanik koeffitsiyenti",
+      "0.8 og'ir qumoq mexanik koeffitsiyenti",
+      "0.7 og'ir qumoq mexanik koeffitsiyenti",
+      "#0.9 og'ir qumoq mexanik koeffitsiyenti"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "0.9 og'ir qumoq mexanik koeffitsiyenti",
+    "sourceExcerpts": [
+      "Barcha sug‘oriladigan tuproqlarga mexanik tarkibiga ko‘ra quyidagi kamaytiruvchi koeffisiyentlar belgilangan: l) yengil vа o‘rta qumoqli – 1,0 koeffisiyent; 2) og‘ir qumoqli – 0,9; 3) soz vа qumloq – 0,8; 4) qumli – 0,7."
+    ]
+  },
+  {
+    "id": 102,
+    "question": "Qumli mexanik tarkibli tuproqlarga bonitirovka o'tkazishda qaysi kamaytiruvchi koeffitsiyent qo'llaniladi?",
+    "options": [
+      "1.0 qumli mexanik tarkib koeffitsiyenti",
+      "#0.7 qumli mexanik tarkib koeffitsiyenti",
+      "0.9 qumli mexanik tarkib koeffitsiyenti",
+      "0.8 qumli mexanik tarkib koeffitsiyenti"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "0.7 qumli mexanik tarkib koeffitsiyenti",
+    "sourceExcerpts": [
+      "Barcha sug‘oriladigan tuproqlarga mexanik tarkibiga ko‘ra quyidagi kamaytiruvchi koeffisiyentlar belgilangan: l) yengil vа o‘rta qumoqli – 1,0 koeffisiyent; 2) og‘ir qumoqli – 0,9; 3) soz vа qumloq – 0,8; 4) qumli – 0,7."
+    ]
+  },
+  {
+    "id": 103,
+    "question": "O'rtacha sho'rlangan tuproqlar uchun bonitirovka o'tkazishda qaysi kamaytiruvchi koeffitsiyent ishlatiladi?",
+    "options": [
+      "0.75 o'rtacha sho'rlangan koeffitsiyent",
+      "0.60 o'rtacha sho'rlangan koeffitsiyent",
+      "#0.70 o'rtacha sho'rlangan koeffitsiyent",
+      "1.00 o'rtacha sho'rlangan koeffitsiyent"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "0.70 o'rtacha sho'rlangan koeffitsiyent",
+    "sourceExcerpts": [
+      "1) kam sho‘rlangan tuproqlar – 0,75; 2) o‘rtacha sho‘rlangan tuproqlar – 0,70; 3) kuchli sho‘rlangan tuproqlar – 0,60."
+    ]
+  },
+  {
+    "id": 104,
+    "question": "Kuchli sho'rlangan tuproqlarning bonitet ballini aniqlashda qaysi koeffitsiyent qo'llaniladi?",
+    "options": [
+      "0.75 kuchli sho'rlangan koeffitsiyent",
+      "0.70 kuchli sho'rlangan koeffitsiyent",
+      "0.90 kuchli sho'rlangan koeffitsiyent",
+      "#0.60 kuchli sho'rlangan koeffitsiyent"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "0.60 kuchli sho'rlangan koeffitsiyent",
+    "sourceExcerpts": [
+      "1) kam sho‘rlangan tuproqlar – 0,75; 2) o‘rtacha sho‘rlangan tuproqlar – 0,70; 3) kuchli sho‘rlangan tuproqlar – 0,60."
+    ]
+  },
+  {
+    "id": 105,
+    "question": "Janubiy iqlim mintaqasida issiqlik bilan ta'minlanganlik bo'yicha qaysi koeffitsiyent belgilangan?",
+    "options": [
+      "#1.0 janubiy iqlim koeffitsiyenti",
+      "0.95 janubiy iqlim koeffitsiyenti",
+      "0.90 janubiy iqlim koeffitsiyenti",
+      "0.80 janubiy iqlim koeffitsiyenti"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "1.0 janubiy iqlim koeffitsiyenti",
+    "sourceExcerpts": [
+      "Tuproq bonitetini aniqlashda mintaqalarda issiqlik bilan ta’minlanganlik darajasiga ko‘ra differensiatsiyalash (tabaqalashtirish) ko‘rsatkichlari muhim ko‘rsatkich hisoblanadi. Janubiy iqlim mintaqasida 1,0, Markaziy iqlim mintaqasida 0,95 va shimoliy iqlim mintaqasida 0,9 koeffisiyentlar belgilangan."
+    ]
+  },
+  {
+    "id": 106,
+    "question": "Markaziy iqlim mintaqasida issiqlik ko'rsatkichiga muvofiq qaysi tabaqalashtirish koeffitsiyenti qo'llaniladi?",
+    "options": [
+      "1.00 markaziy iqlim koeffitsiyenti",
+      "#0.95 markaziy iqlim koeffitsiyenti",
+      "0.90 markaziy iqlim koeffitsiyenti",
+      "0.75 markaziy iqlim koeffitsiyenti"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "0.95 markaziy iqlim koeffitsiyenti",
+    "sourceExcerpts": [
+      "Tuproq bonitetini aniqlashda mintaqalarda issiqlik bilan ta’minlanganlik darajasiga ko‘ra differensiatsiyalash (tabaqalashtirish) ko‘rsatkichlari muhim ko‘rsatkich hisoblanadi. Janubiy iqlim mintaqasida 1,0, Markaziy iqlim mintaqasida 0,95 va shimoliy iqlim mintaqasida 0,9 koeffisiyentlar belgilangan."
+    ]
+  },
+  {
+    "id": 107,
+    "question": "Shimoliy iqlim mintaqasida issiqlik ta'minoti bo'yicha qaysi tabaqalashtirish koeffitsiyenti olinadi?",
+    "options": [
+      "1.00 shimoliy iqlim koeffitsiyenti",
+      "0.95 shimoliy iqlim koeffitsiyenti",
+      "#0.90 shimoliy iqlim koeffitsiyenti",
+      "0.70 shimoliy iqlim koeffitsiyenti"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "0.90 shimoliy iqlim koeffitsiyenti",
+    "sourceExcerpts": [
+      "Tuproq bonitetini aniqlashda mintaqalarda issiqlik bilan ta’minlanganlik darajasiga ko‘ra differensiatsiyalash (tabaqalashtirish) ko‘rsatkichlari muhim ko‘rsatkich hisoblanadi. Janubiy iqlim mintaqasida 1,0, Markaziy iqlim mintaqasida 0,95 va shimoliy iqlim mintaqasida 0,9 koeffisiyentlar belgilangan."
+    ]
+  },
+  {
+    "id": 108,
+    "question": "Bonitet bali 81-100 oralig'ida bo'lgan tuproqlar qaysi sifat toifasiga kiradi?",
+    "options": [
+      "Yaxshi hisoblangan 7-8 sinf",
+      "O'rtacha hisoblangan 5-6 sinf",
+      "Yomon sanalgan 1-2 sinf guruhiga",
+      "#Eng yaxshi 9-10 sinf toifasi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Eng yaxshi 9-10 sinf toifasi",
+    "sourceExcerpts": [
+      "81 – 100 ball | Eng yaxshi (9–10-sinf) | Unumdorligi juda yuqori, sho‘rlanmagan, qumoq tarkibli, gumusga boy yerlar."
+    ]
+  },
+  {
+    "id": 109,
+    "question": "Bonitet bali 61-80 oralig'ida bo'lgan yerlar qaysi kadastr guruhini tashkil etadi?",
+    "options": [
+      "#Yaxshi hisoblangan 7-8 sinf",
+      "Eng yaxshi 9-10 sinf toifasi",
+      "O'rtacha hisoblangan 5-6 sinf",
+      "O'rtachadan past 3-4 sinf"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Yaxshi hisoblangan 7-8 sinf",
+    "sourceExcerpts": [
+      "61 – 80 ball | Yaxshi (7–8-sinf) | Yuqori hosil beradigan, biroz madaniylashtirishni talab qiluvchi yerlar."
+    ]
+  },
+  {
+    "id": 110,
+    "question": "Bonitet bali 41-60 oralig'ida bo'lgan tuproqlar qaysi sinf guruhiga ajratiladi?",
+    "options": [
+      "Yaxshi hisoblangan 7-8 sinf",
+      "#O'rtacha hisoblangan 5-6 sinf",
+      "O'rtachadan past 3-4 sinf",
+      "Yomon sanalgan 1-2 sinf guruhiga"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "O'rtacha hisoblangan 5-6 sinf",
+    "sourceExcerpts": [
+      "41 – 60 ball | O‘rtacha (5–6-sinf) | Kuchsiz sho‘rlangan yoki mexanik tarkibi og‘ir/yengil bo‘lgan, doimiy agrotexnik tadbirlar talab etuvchi yerlar."
+    ]
+  },
+  {
+    "id": 111,
+    "question": "Bonitet bali 21-40 oralig'ida bo'lgan yerlar qaysi sifat sinfiga kiritiladi?",
+    "options": [
+      "O'rtacha hisoblangan 5-6 sinf",
+      "Yomon sanalgan 1-2 sinf",
+      "#O'rtachadan past 3-4 sinf",
+      "Yaxshi hisoblangan 7-8 sinf"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "O'rtachadan past 3-4 sinf",
+    "sourceExcerpts": [
+      "21 – 40 ball | O‘rtachadan past (3–4-sinf) | O‘rtacha sho‘rlangan, eroziyaga uchragan, meliorativ yaxshilashga muhtoj yerlar."
+    ]
+  },
+  {
+    "id": 112,
+    "question": "Bonitet bali 1-20 oralig'ida bo'lgan kuchli sho'rlangan yerlar qanday ataladi?",
+    "options": [
+      "O'rtachadan past 3-4 sinf",
+      "O'rtacha hisoblangan 5-6 sinf",
+      "Yaxshi hisoblangan 7-8 sinf",
+      "#Yomon hisoblangan 1-2 sinf"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Yomon hisoblangan 1-2 sinf",
+    "sourceExcerpts": [
+      "1 – 20 ball | Yomon (1–2-sinf) | Kuchli sho‘rlangan (sho‘rxok), toshloq yoki qumli, qishloq xo‘jaligida foydalanish qiyin bo‘lgan yerlar."
+    ]
+  },
+  {
+    "id": 113,
+    "question": "Tuproq unumdorligi hisobiga olinadigan qo'shimcha daromad qanday nomlanadi?",
+    "options": [
+      "Yalpi mahsulotning umumiy qiymati",
+      "#Tabaqalashgan daromad ko'rsatkichi",
+      "Ishlab chiqarish xarajatlari hajmi",
+      "Normal rejalangan hosildorlik"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Tabaqalashgan daromad ko'rsatkichi",
+    "sourceExcerpts": [
+      "d) tabaqalashgan daromad, ya’ni tuproq unumdorligi va sifatining yaxshiligi, dalaning yo‘lga, bozorga yaqinligi va boshqa qulayliklar hisobiga olinadigan qo‘shimcha daromad, so‘m/ga."
+    ]
+  },
+  {
+    "id": 114,
+    "question": "O'simliklarning yashash sharoitlariga kiruvchi omillari qaysilar hisoblanadi?",
+    "options": [
+      "Yorug'lik, issiqlik va havo",
+      "Suv va ozuqa moddalari",
+      "Mineral va organik o'g'itlar",
+      "Tuzlar va chirindi miqdori"
+    ],
+    "correctIndex": null,
+    "correctAnswer": null,
+    "sourceExcerpts": [
+      "O‘simliklarning yashash sharoitlariga yorug‘lik, issiqlik, suv, havo va ozuqa moddalari kiradi. Yorug‘lik,  issiqlik, havo kosmik (koinot) omillar hisoblanadi va nisbatan inson tomonidan boshqariladi. Suv va ozuqa moddalari o‘simlikka tuproq orqali o‘tadi va inson  mehnati va bilimi bilan to‘liq boshqariladi. O‘simlik rivojlanishiga tuproqning tuzilishi, biologik xususiyatlari, organik moddalarning parchalanishi ham ta’sir etadi. O‘simliklarning rivojlanishiga salbiy ta’sir ko‘rsatuvchi omillarga har xil zararkunanda, hasharotlar va kasalliklar kiradi. O‘simlik yashash  sharoitlarining asosiy vazifasi va mohiyati quyida keltiriladi."
+    ]
+  },
+  {
+    "id": 115,
+    "question": "Inson mehnati va bilimi bilan to'liq boshqariladigan tuproq omillari qaysilar?",
+    "options": [
+      "Yorug'lik hamda issiqlik",
+      "#Suv va ozuqa moddalari",
+      "Atmosfera bosimi va shamol",
+      "Kun uzunligi va harorat"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Suv va ozuqa moddalari",
+    "sourceExcerpts": [
+      "Dehqonchilik tizimi.Akademik V.R.Vilyams tomonidan olamshumul qonun yaratilgan bo‘lib, bu quyidagicha ta’riflanadi. O‘simliklarning yashash sharoitlariga yorug‘lik, issiqlik, havo, suv va ozuqa moddalari kiradi. Yorug‘lik, issiqlik, havo kosmik ( koinot ) omillari hisoblanadi va nisbatan inson tomonidan boshqariladi. Suv va ozuqa moddalari o‘simlikka tuproq orqali o‘tadi va inson mehnati va bilimi bilan to‘liq boshqariladi."
+    ]
+  },
+  {
+    "id": 116,
+    "question": "G'o'za va pomidor kabi o'simliklar uchun kun davomida yorug'lik davri qancha bo'lishi kerak?",
+    "options": [
+      "14-17 soat oralig'ida",
+      "4-6 soat oralig'ida",
+      "18-20 soat oralig'ida",
+      "#8-12 soat oralig'ida"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "8-12 soat oralig'ida",
+    "sourceExcerpts": [
+      "Quyoshning infraqizil nurlari ta’sirida bargning issiqlik rejimi va fiziologik jarayonlarning jadalligi o‘zgaradi. O‘simlik rivojlanishida kun davomida yorug‘likning miqdori muhim ahamiyatga ega. O‘simlik rivojlanish davrida yorug‘lik davrini o‘tmasdan gullash va hosil  qilish davriga  o‘tolmaydi. Ayrim o‘simliklar uchun yorug‘lik davri kun davomida quyidagicha bo‘lishi zarur: g‘o‘za, bodring, pomidor, garmdori uchun  — 8—12 soat;"
+    ]
+  },
+  {
+    "id": 117,
+    "question": "Bug'doy va suli kabi ekinlar uchun kun davomida yorug'lik davri qancha bo'lishi zarur?",
+    "options": [
+      "#14-17 soat oralig'ida",
+      "8-12 soat oralig'ida",
+      "5-7 soat oralig'ida",
+      "20-22 soat oralig'ida"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "14-17 soat oralig'ida",
+    "sourceExcerpts": [
+      "bug‘doy, suli, rediska, ko‘katlar uchun — 14—17 soat."
+    ]
+  },
+  {
+    "id": 118,
+    "question": "G'o'za urug'i tuproqda harorat necha daraja bo'lganda ko'kara boshlaydi?",
+    "options": [
+      "+1..+2 gradus issiqda",
+      "#+12..+14 gradus issiqda",
+      "+5..+6 gradus issiqda",
+      "+20..+25 gradus issiqda"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "+12..+14 gradus issiqda",
+    "sourceExcerpts": [
+      "g‘o‘za — + 12— +14°C; bug‘doy — + 1— +2°C; lavlagi —+ 3— +4°C; makkajo‘xori  +8— +10°C; kungaboqar — + 5— +6°C; soya — + 8— +10°C."
+    ]
+  },
+  {
+    "id": 119,
+    "question": "Bug'doy urug'i tuproqda harorat necha darajadan boshlab unib chiqadi?",
+    "options": [
+      "+12..+14 gradus issiqda",
+      "+8..+10 gradus issiqda",
+      "#+1..+2 gradus issiqda",
+      "+15..+18 gradus issiqda"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "+1..+2 gradus issiqda",
+    "sourceExcerpts": [
+      "g‘o‘za — + 12— +14°C; bug‘doy — + 1— +2°C; lavlagi —+ 3— +4°C; makkajo‘xori  +8— +10°C; kungaboqar — + 5— +6°C; soya — + 8— +10°C."
+    ]
+  },
+  {
+    "id": 120,
+    "question": "Makkajo'xori va soya urug'i tuproqda harorat qancha bo'lganda unadi?",
+    "options": [
+      "+1..+2 gradus issiqda",
+      "+15..+20 gradus issiqda",
+      "+25..+30 gradus issiqda",
+      "#+8..+10 gradus issiqda"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "+8..+10 gradus issiqda",
+    "sourceExcerpts": [
+      "g‘o‘za — + 12— +14°C; bug‘doy — + 1— +2°C; lavlagi —+ 3— +4°C; makkajo‘xori  +8— +10°C; kungaboqar — + 5— +6°C; soya — + 8— +10°C."
+    ]
+  },
+  {
+    "id": 121,
+    "question": "G'o'zaning rivojlanishi va ko'sak berishi uchun umumiy foydali harorat yig'indisi qancha?",
+    "options": [
+      "#3500-5000 gradus issiqlik",
+      "1300-3000 gradus issiqlik",
+      "1500-1700 gradus issiqlik",
+      "6000-8000 gradus issiqlik"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "3500-5000 gradus issiqlik",
+    "sourceExcerpts": [
+      "Issiqlik. O‘simlik rivojlanishi jarayonida sodir bo‘ladigan asosiy jarayonlar — fotosintez, nafas olish va transpiratsiya (o‘simlik bargi va tanasidan suv bug‘lanishi) atrof-muhitdagi haroratga bog‘liq. O‘simlik rivojlanishi uchun maqbul harorat biokimyoviy jarayonlar eng rivojlangan davrdagi issiqlik hisoblanadi. O‘simlik uchun asosiy issiqlik manbai quyosh radiatsiyasidir. O‘simlik rivojlanishi davrida zarur bo‘lgan umumiy issiqlik miqdori mazkur o‘simlikning rivojlanish (vegetatsiya) davri va kun davomida u sarflaydigan maqbul issiqlik miqdori bilan belgilanadi. Shu bilan birga o‘simlik naviga, oziqlanish tartibiga, meteorologik sharoitlarga, rivojlanish   davrining uzun-qisqaligiga, yer sathining past-balandligiga bog‘liq bo‘ladi. Ayrim o‘simliklarning o‘sib-rivojlanishi va hosil berishi uchun quyidagi miqdorda kundagi o‘rtacha harorat zarur: g‘o‘za uchun — 3500—5000°S; kartoshka uchun— 1300—3000°C."
+    ]
+  },
+  {
+    "id": 122,
+    "question": "Kartoshka o'simligining o'sib-rivojlanishi uchun zarur bo'lgan umumiy harorat necha?",
+    "options": [
+      "3500-5000 gradus issiqlik",
+      "#1300-3000 gradus issiqlik",
+      "500-800 gradus issiqlik",
+      "6000-7000 gradus issiqlik"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "1300-3000 gradus issiqlik",
+    "sourceExcerpts": [
+      "Issiqlik. O‘simlik rivojlanishi jarayonida sodir bo‘ladigan asosiy jarayonlar — fotosintez, nafas olish va transpiratsiya (o‘simlik bargi va tanasidan suv bug‘lanishi) atrof-muhitdagi haroratga bog‘liq. O‘simlik rivojlanishi uchun maqbul harorat biokimyoviy jarayonlar eng rivojlangan davrdagi issiqlik hisoblanadi. O‘simlik uchun asosiy issiqlik manbai quyosh radiatsiyasidir. O‘simlik rivojlanishi davrida zarur bo‘lgan umumiy issiqlik miqdori mazkur o‘simlikning rivojlanish (vegetatsiya) davri va kun davomida u sarflaydigan maqbul issiqlik miqdori bilan belgilanadi. Shu bilan birga o‘simlik naviga, oziqlanish tartibiga, meteorologik sharoitlarga, rivojlanish   davrining uzun-qisqaligiga, yer sathining past-balandligiga bog‘liq bo‘ladi. Ayrim o‘simliklarning o‘sib-rivojlanishi va hosil berishi uchun quyidagi miqdorda kundagi o‘rtacha harorat zarur: g‘o‘za uchun — 3500—5000°S; kartoshka uchun— 1300—3000°C."
+    ]
+  },
+  {
+    "id": 123,
+    "question": "G'o'za urug'i unib chiqishi uchun o'z vazniga nisbatan necha foiz suv shimishi shart?",
+    "options": [
+      "40 foiz miqdorida suv",
+      "140 foiz miqdorida suv",
+      "#90 foiz miqdorida suv",
+      "15 foiz miqdorida suv"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "90 foiz miqdorida suv",
+    "sourceExcerpts": [
+      "Suv. Suv — o‘simlik  o‘sib-rivojlanishida eng muhim omillardan hisoblanadi. O‘simlik tanasida 75—90%, ayrim qismlarda 98% gacha suv bo‘ladi. Suv hujayra protoplazmasida va yadrosida  bo‘ladi. Suv o‘simlikning  barcha rivojlanish davrlarida zarur. O‘simlik urug‘i ma’lum qism namlikni shimib olgandan so‘ng ko‘kara boshlaydi. Masalan, ayrim o‘simliklar urug‘i suv quyidagi miqdorda bo‘lganda unadi (tuproq og‘irligiga  nisbatan foiz hisobida): g‘o‘za — 90%, bug‘-   doy — 48—57%, makkajo‘xori — 40%, beda — 140%, no‘xot — 114%."
+    ]
+  },
+  {
+    "id": 124,
+    "question": "Bug'doy urug'i unib chiqishi uchun o'z vazniga nisbatan necha foiz namlik talab qiladi?",
+    "options": [
+      "90 foiz miqdorida namlik",
+      "140 foiz miqdorida namlik",
+      "20 foiz miqdorida namlik",
+      "#48-57 foiz miqdorida namlik"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "48-57 foiz miqdorida namlik",
+    "sourceExcerpts": [
+      "Suv. Suv — o‘simlik  o‘sib-rivojlanishida eng muhim omillardan hisoblanadi. O‘simlik tanasida 75—90%, ayrim qismlarda 98% gacha suv bo‘ladi. Suv hujayra protoplazmasida va yadrosida  bo‘ladi. Suv o‘simlikning  barcha rivojlanish davrlarida zarur. O‘simlik urug‘i ma’lum qism namlikni shimib olgandan so‘ng ko‘kara boshlaydi. Masalan, ayrim o‘simliklar urug‘i suv quyidagi miqdorda bo‘lganda unadi (tuproq og‘irligiga  nisbatan foiz hisobida): g‘o‘za — 90%, bug‘-   doy — 48—57%, makkajo‘xori — 40%, beda — 140%, no‘xot — 114%."
+    ]
+  },
+  {
+    "id": 125,
+    "question": "Beda urug'i ko'karishi uchun o'z vazniga nisbatan necha foiz suv shimishi kerak?",
+    "options": [
+      "#140 foiz miqdorida suv",
+      "40 foiz miqdorida suv",
+      "90 foiz miqdorida suv",
+      "50 foiz miqdorida suv"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "140 foiz miqdorida suv",
+    "sourceExcerpts": [
+      "Suv. Suv — o‘simlik  o‘sib-rivojlanishida eng muhim omillardan hisoblanadi. O‘simlik tanasida 75—90%, ayrim qismlarda 98% gacha suv bo‘ladi. Suv hujayra protoplazmasida va yadrosida  bo‘ladi. Suv o‘simlikning  barcha rivojlanish davrlarida zarur. O‘simlik urug‘i ma’lum qism namlikni shimib olgandan so‘ng ko‘kara boshlaydi. Masalan, ayrim o‘simliklar urug‘i suv quyidagi miqdorda bo‘lganda unadi (tuproq og‘irligiga  nisbatan foiz hisobida): g‘o‘za — 90%, bug‘-   doy — 48—57%, makkajo‘xori — 40%, beda — 140%, no‘xot — 114%."
+    ]
+  },
+  {
+    "id": 126,
+    "question": "Qurg'oqchilikka o'ta chidamli saksovul va yantoq qaysi o'simliklar guruhiga kiradi?",
+    "options": [
+      "Gidrofitlar o'simliklar guruhiga",
+      "#Kserofitlar o'simliklar guruhiga",
+      "Mezofitlar o'simliklar guruhiga",
+      "Gigrofitlar o'simliklar guruhiga"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Kserofitlar o'simliklar guruhiga",
+    "sourceExcerpts": [
+      "Suv kimyoviy modda sifatida o‘simlik tanasida organik moddalarni hosil bo‘lishi uchun zarur. Uning ishtirokida biokimyoviy jarayonlar sodir bo‘ladi. Suv hisobiga hujayra va o‘simlik tanasida turgor holati saqlanib turadi. Hujayralarning bo‘linishi (ko‘payishi), fotosintez jarayoni, o‘simlikning nafas olishi turgor  holatda sodir bo‘ladi. Fotosintez jarayoni ustitsalar ning ochilishi bilan birga bargdagi suvning miqdoriga ham  bog‘liq bo‘ladi. O‘simlik tanasida suv kamayishi natijasida uning nafas olishi  jadallashadi, fotosintez jarayoni sekinlashadi, uglevodlar kamayadi, o‘simlik quriy boshlaydi. O‘simlikda suv bug‘langanda issiqlik sarflanadi, natijada uning tanasida harorat pasayadi va issiqlikning salbiy ta’siridan himoyalanadi. O‘simliklar suvga bo‘lgan talabiga qarab:  kserofitlarga — qurg‘oqchilikka chidamli (saksovul, yantog‘); gidrofitlarga — suv ko‘p talab qiladigan (qamich, suv o‘tlari, sholi); va mezofitlarga — suvni  nisbatan kam talab qiladiganlarga  bo‘linadi. Mezofitlar asosan o‘rtacha iqlim sharoitda tarqalgan bo‘lib, ayrimlari suvni ko‘proq, ayrimlari kamroq iste’mol qiladi: g‘o‘za — 6500—8000 m3/ga; bug‘doy —2000—2500 m3/ga; beda — 8000—10000 m3/ga; makkajo‘xori — 5000—6500 m3/ga, qand lavlagi —3000—3500 m3/ga."
+    ]
+  },
+  {
+    "id": 127,
+    "question": "Suvni juda ko'p talab qiladigan qamich qaysi guruhga kiradi?",
+    "options": [
+      "Kserofitlar o'simliklar guruhiga",
+      "Mezofitlar o'simliklar guruhiga",
+      "#Gidrofitlar o'simliklar guruhiga",
+      "Halofitlar o'simliklar guruhiga"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Gidrofitlar o'simliklar guruhiga",
+    "sourceExcerpts": [
+      "Suv kimyoviy modda sifatida o‘simlik tanasida organik moddalarni hosil bo‘lishi uchun zarur. Uning ishtirokida biokimyoviy jarayonlar sodir bo‘ladi. Suv hisobiga hujayra va o‘simlik tanasida turgor holati saqlanib turadi. Hujayralarning bo‘linishi (ko‘payishi), fotosintez jarayoni, o‘simlikning nafas olishi turgor  holatda sodir bo‘ladi. Fotosintez jarayoni ustitsalar ning ochilishi bilan birga bargdagi suvning miqdoriga ham  bog‘liq bo‘ladi. O‘simlik tanasida suv kamayishi natijasida uning nafas olishi  jadallashadi, fotosintez jarayoni sekinlashadi, uglevodlar kamayadi, o‘simlik quriy boshlaydi. O‘simlikda suv bug‘langanda issiqlik sarflanadi, natijada uning tanasida harorat pasayadi va issiqlikning salbiy ta’siridan himoyalanadi. O‘simliklar suvga bo‘lgan talabiga qarab:  kserofitlarga — qurg‘oqchilikka chidamli (saksovul, yantog‘); gidrofitlarga — suv ko‘p talab qiladigan (qamich, suv o‘tlari, sholi); va mezofitlarga — suvni  nisbatan kam talab qiladiganlarga  bo‘linadi. Mezofitlar asosan o‘rtacha iqlim sharoitda tarqalgan bo‘lib, ayrimlari suvni ko‘proq, ayrimlari kamroq iste’mol qiladi: g‘o‘za — 6500—8000 m3/ga; bug‘doy —2000—2500 m3/ga; beda — 8000—10000 m3/ga; makkajo‘xori — 5000—6500 m3/ga, qand lavlagi —3000—3500 m3/ga."
+    ]
+  },
+  {
+    "id": 128,
+    "question": "O'rtacha iqlim sharoitida tarqalgan g'o'za va bug'doy qaysi guruhga mansub?",
+    "options": [
+      "Kserofitlar o'simliklar guruhiga",
+      "Gidrofitlar o'simliklar guruhiga",
+      "Psammofitlar o'simliklar guruhiga",
+      "#Mezofitlar o'simliklar guruhiga"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Mezofitlar o'simliklar guruhiga",
+    "sourceExcerpts": [
+      "Suv kimyoviy modda sifatida o‘simlik tanasida organik moddalarni hosil bo‘lishi uchun zarur. Uning ishtirokida biokimyoviy jarayonlar sodir bo‘ladi. Suv hisobiga hujayra va o‘simlik tanasida turgor holati saqlanib turadi. Hujayralarning bo‘linishi (ko‘payishi), fotosintez jarayoni, o‘simlikning nafas olishi turgor  holatda sodir bo‘ladi. Fotosintez jarayoni ustitsalar ning ochilishi bilan birga bargdagi suvning miqdoriga ham  bog‘liq bo‘ladi. O‘simlik tanasida suv kamayishi natijasida uning nafas olishi  jadallashadi, fotosintez jarayoni sekinlashadi, uglevodlar kamayadi, o‘simlik quriy boshlaydi. O‘simlikda suv bug‘langanda issiqlik sarflanadi, natijada uning tanasida harorat pasayadi va issiqlikning salbiy ta’siridan himoyalanadi. O‘simliklar suvga bo‘lgan talabiga qarab:  kserofitlarga — qurg‘oqchilikka chidamli (saksovul, yantog‘); gidrofitlarga — suv ko‘p talab qiladigan (qamich, suv o‘tlari, sholi); va mezofitlarga — suvni  nisbatan kam talab qiladiganlarga  bo‘linadi. Mezofitlar asosan o‘rtacha iqlim sharoitda tarqalgan bo‘lib, ayrimlari suvni ko‘proq, ayrimlari kamroq iste’mol qiladi: g‘o‘za — 6500—8000 m3/ga; bug‘doy —2000—2500 m3/ga; beda — 8000—10000 m3/ga; makkajo‘xori — 5000—6500 m3/ga, qand lavlagi —3000—3500 m3/ga."
+    ]
+  },
+  {
+    "id": 129,
+    "question": "O'simlik quruq modda to'plashi uchun sarflanadigan suv miqdori nima deyiladi?",
+    "options": [
+      "#Transpiratsiya koeffitsienti",
+      "Osmotik bosim ko'rsatkichi",
+      "Turgor bosim ko'rsatkichi",
+      "Suv sig'imi ko'rsatkichi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Transpiratsiya koeffitsienti",
+    "sourceExcerpts": [
+      "O‘simlikning suvga bo‘lgan talabi transpiratsiya (suv bug‘latish) koeffitsienti bilan belgilanadi. Transpiratsiya koeffitsienti deganda bir o‘lchamdagi quruq o‘simlik moddasini hosil qilishga sarflanadigan suv miqdori tushuniladi. Bu ko‘rsatkich bug‘doyda — 513, g‘o‘zada — 646, bedada — 831, makkajo‘xorida — 368 ga teng. S.N.Rijov ma’lumotlariga qaraganda o‘simliklarning transpiratsiya koeffitsienti tuproq unumdorligiga bog‘liq bo‘ladi. Unumdorlik yuqori bo‘lsa tuproq eritmasida ozuqa moddalari ko‘p bo‘ladi, o‘simlik transpiratsiya koeffitsienti nisbatan past bo‘ladi. Masalan, unumdor yerlarda yuqori hosil olinganda (40—50 s/ga) va talabga muvofiq suv berilganda  g‘o‘zaning transpiratsiya  koeffitsienti 400—500 ga, unumsiz yerlarda kam hosil olinganda 800—1000 ga teng bo‘ladi."
+    ]
+  },
+  {
+    "id": 130,
+    "question": "Bug'doy o'simligi uchun transpiratsiya koeffitsienti nechaga teng hisoblanadi?",
+    "options": [
+      "646 teng bo'lgan ko'rsatkich",
+      "#513 teng bo'lgan ko'rsatkich",
+      "831 teng bo'lgan ko'rsatkich",
+      "368 teng bo'lgan ko'rsatkich"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "513 teng bo'lgan ko'rsatkich",
+    "sourceExcerpts": [
+      "O‘simlikning suvga bo‘lgan talabi transpiratsiya (suv bug‘latish) koeffitsienti bilan belgilanadi. Transpiratsiya koeffitsienti deganda bir o‘lchamdagi quruq o‘simlik moddasini hosil qilishga sarflanadigan suv miqdori tushuniladi. Bu ko‘rsatkich bug‘doyda — 513, g‘o‘zada — 646, bedada — 831, makkajo‘xorida — 368 ga teng. S.N.Rijov ma’lumotlariga qaraganda o‘simliklarning transpiratsiya koeffitsienti tuproq unumdorligiga bog‘liq bo‘ladi. Unumdorlik yuqori bo‘lsa tuproq eritmasida ozuqa moddalari ko‘p bo‘ladi, o‘simlik transpiratsiya koeffitsienti nisbatan past bo‘ladi. Masalan, unumdor yerlarda yuqori hosil olinganda (40—50 s/ga) va talabga muvofiq suv berilganda  g‘o‘zaning transpiratsiya  koeffitsienti 400—500 ga, unumsiz yerlarda kam hosil olinganda 800—1000 ga teng bo‘ladi."
+    ]
+  },
+  {
+    "id": 131,
+    "question": "O'simliklar tarkibida miqdori 0.02 foizdan ortiq bo'lgan kimyoviy elementlar nima?",
+    "options": [
+      "#Makroelementlar oziq guruhi",
+      "Mikroelementlar oziq guruhi",
+      "Ultramikroelementlar oziq guruhi",
+      "Kamyob elementlar guruhi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Makroelementlar oziq guruhi",
+    "sourceExcerpts": [
+      "makroelementlar — azot, fosfor, kaliy, kalsiy, magniy, oltingugurt, temir, o‘simlik tarkibida ularning  miqdori 0,02% dan ortiq;"
+    ]
+  },
+  {
+    "id": 132,
+    "question": "O'simlikda oqsil, nuklein kislota va xlorofillning asosi qaysi element?",
+    "options": [
+      "Kaltsi element birikmasi",
+      "#Azot elementi birikmasi",
+      "Magniy element birikmasi",
+      "Temir element birikmasi"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Azot elementi birikmasi",
+    "sourceExcerpts": [
+      "Azot.  O‘simlik tarkibida bu modda organik birikmalar shaklida bo‘lib oqsil,  nuklein kislota,  xlorofill, lipid va fermentlarni asosi hisoblanadi.  Azot yetarli bo‘lmasa fotosintez jarayoni sustlashadi, o‘simlik bargi yaxshi rivojlanmaydi. Azot ortiqcha bo‘lsa o‘simlik jadal o‘sadi, lekin kam hosil beradi.  O‘simlik tanasida azot juda ham harakatchan bo‘ladi, tanasi qariganda urug‘ga, yosh navdalarga o‘tadi."
+    ]
+  },
+  {
+    "id": 133,
+    "question": "Temir elementi yetishmasligi natijasida o'simlik barglarida qaysi kasallik kelib chiqadi?",
+    "options": [
+      "Vilt kasalligi hodisasi",
+      "Qorakuya kasalligi hodisasi",
+      "#Xloroz kasalligi hodisasi",
+      "Zang kasalligi hodisasi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Xloroz kasalligi hodisasi",
+    "sourceExcerpts": [
+      "Temir o‘simlik tanasida oksidlanish—qayta tiklanish jarayonlarning yo‘nalishini  ta’minlaydi, xlorofill donalari nitratlar hosil bo‘lishida ishtirok etadi. Temir yetishmasa o‘simlik barglari sarg‘ayadi, rangsiz bo‘ladi, xloroz kasaliga yo‘liqadi."
+    ]
+  },
+  {
+    "id": 134,
+    "question": "Haydaladigan yerlarning kam qismidan foydalaniladigan dehqonchilik tizimi nima deyiladi?",
+    "options": [
+      "Ekstensiv dehqonchilik tizimi",
+      "Jadal dehqonchilik tizimi",
+      "Intensiv dehqonchilik tizimi",
+      "#Qoloq dehqonchilik tizimi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Qoloq dehqonchilik tizimi",
+    "sourceExcerpts": [
+      "«Qoloq» dehqonchilik tizimida hududning kam qismi (25% yoki undan kam qismi) haydaladi va ekin ekiladi. Tuproq unumdorligi tabiiy jarayonlar ishtirokida shakllanadi. Bu tizimga yerlardan uzoq muddatdan so‘ng (30—40 yildan so‘ng) va nisbatan qisqa muddat (10—15 yildan so‘ng) o‘tgandan keyin qayta foydalanish kiradi."
+    ]
+  },
+  {
+    "id": 135,
+    "question": "G'o'za o'simligi qaysi o'simliklar oilasiga bevosita mansub hisoblanadi?",
+    "options": [
+      "#Gulxayrisimonlar oilasiga mansub",
+      "G'alladoshlar oilasiga mansub",
+      "Dukkakdoshlar oilasiga mansub",
+      "Shooradoshlar oilasiga mansub"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Gulxayrisimonlar oilasiga mansub",
+    "sourceExcerpts": [
+      "Kelib chiqishi va tarqalishi. G‘o‘za Gossipium avlodiga,  gulxayrisimonlar oilasiga mansubdir. Uning 35 turi ma’lum, shundan 5 turi, bizning mamlakatimizda esa 2 turi ekiladi:"
+    ]
+  },
+  {
+    "id": 136,
+    "question": "Ingichka tolali Peru g'o'zasi ilmiy tilda qanday nom bilan ataladi?",
+    "options": [
+      "Gossipium hirsutum turi",
+      "Gossipium arboreum turi",
+      "#Gossipium barbadense turi",
+      "Gossipium herbaceum turi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Gossipium barbadense turi",
+    "sourceExcerpts": [
+      "2. Gossipium barbadenze — ingichka tolali Peru g‘o‘zasi."
+    ]
+  },
+  {
+    "id": 137,
+    "question": "Bir tonna paxta xomashyosidan o'rtacha necha kg tola ajratib olinadi?",
+    "options": [
+      "100-150 kg tola",
+      "500-600 kg tola",
+      "200-250 kg tola",
+      "#320-380 kg tola"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "320-380 kg tola",
+    "sourceExcerpts": [
+      "G‘o‘za asosan tolasi uchun ekiladi. Lekin undan 150 xildan oshiqroq mahsulot olinadi. Ayniqsa, to‘qimachilik, oziq-ovqat sanoatiga xomashyo, chorva mollariga ozuqa beradi. 1 tonna paxtadan 320—380 kg tola, 10—14 kg momiq, 10—12 kg ulyuk va 600—640 kg chigit olinadi. Chigitdan esa inson iste’mol qiladigan 100—120 kg yog‘, 210—230 kg kunjara, 170—180 kg sheluxa chiqadi. Tolasidan esa 300 m mato, 8000 m polotno, 1200 m chit,  2000 m batist yoki 140000 tagacha g‘altak ip olish mumkin. Bundan tashqari sovun, spirt, margarin, glitserin, moy mahsulotlari, limon va olma kislotalari, atir-upalar, sellyuloza, selofan, karton, qog‘oz, glyukoza, lak, bo‘yoq, alif, dorivor preparatlar, oqsil, achitqi va boshqa narsalar tayyorlanadi. 1 t sheluxadan 85 l spirt, 20 kg karbon kislota, 20 kg sirka kislota, 3—4 kg yelim, 55 kg xamirturush olish mumkin."
+    ]
+  },
+  {
+    "id": 138,
+    "question": "Bir tonna paxtadan ajratib olinadigan chigit miqdori necha kg ni tashkil qiladi?",
+    "options": [
+      "#600-640 kg chigit",
+      "300-350 kg chigit",
+      "100-150 kg chigit",
+      "800-850 kg chigit"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "600-640 kg chigit",
+    "sourceExcerpts": [
+      "G‘o‘za asosan tolasi uchun ekiladi. Lekin undan 150 xildan oshiqroq mahsulot olinadi. Ayniqsa, to‘qimachilik, oziq-ovqat sanoatiga xomashyo, chorva mollariga ozuqa beradi. 1 tonna paxtadan 320—380 kg tola, 10—14 kg momiq, 10—12 kg ulyuk va 600—640 kg chigit olinadi. Chigitdan esa inson iste’mol qiladigan 100—120 kg yog‘, 210—230 kg kunjara, 170—180 kg sheluxa chiqadi. Tolasidan esa 300 m mato, 8000 m polotno, 1200 m chit,  2000 m batist yoki 140000 tagacha g‘altak ip olish mumkin. Bundan tashqari sovun, spirt, margarin, glitserin, moy mahsulotlari, limon va olma kislotalari, atir-upalar, sellyuloza, selofan, karton, qog‘oz, glyukoza, lak, bo‘yoq, alif, dorivor preparatlar, oqsil, achitqi va boshqa narsalar tayyorlanadi. 1 t sheluxadan 85 l spirt, 20 kg karbon kislota, 20 kg sirka kislota, 3—4 kg yelim, 55 kg xamirturush olish mumkin."
+    ]
+  },
+  {
+    "id": 139,
+    "question": "G'o'za poyasida meva hosil qiluvchi shoxlar qanday nomlanadi?",
+    "options": [
+      "Monopodial shoxlar turi",
+      "Vegetativ shoxlar turi",
+      "#Simpodial shoxlar turi",
+      "O'suvchi poya shoxlari"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Simpodial shoxlar turi",
+    "sourceExcerpts": [
+      "Ildizi baquvvat o‘q ildiz bo‘lib 2,4—2,6 m chuqurlikka ketadi. Asosiy qismi esa 0,5 m joylashadi. Ildizining diametri 1—3 sm keladi. Yon ildizlari ham juda rivojlangan. Poyasi tik o‘sadi. Oddiy g‘o‘zaning bo‘yi 70—140 sm, ingichka tolaliniki esa 120—200 sm yetadi. Poyaning diametri 1—2 sm. G‘o‘zada ikki xil shox bo‘ladi. Birinchi — monopodial (o‘suv shoxi), ikkinchisi — simpodial (meva shoxi). Bular asosiy poyadagi  barglar qo‘ltig‘ida paydo bo‘ladi. Asosiy poyadan 20—25 tagacha barg chiqadi. Monopodial shoxlar  ikkinchi yoki  uchinchi barg qo‘ltig‘idan paydo bo‘lishi mumkin. Ularning soni bitta o‘simlikda 2—3 ta bo‘ladi. Monopodial shoxlar asosiy poyaga o‘tkir burchak hosil qilib baquvvat o‘sadi. Ular hosil bermasligi mumkin. Asosiy poya shikastlansa, sinib nobud bo‘lsa, shundagina rivojlanib, ular ham hosil berishga qarashadi.",
+      "Poyasining 4—6-barglari qo‘ltig‘idan simpodial shoxlar paydo bo‘ladi. Ularning soni 15—20 ta bo‘lishi mumkin. Simpodial shoxlar 4 tipga bo‘linadi. Bunda hosil shoxdagi bo‘g‘imlarning uzunligi hisobga olinadi: I tip — 2—5 sm, II tip — 5—10 sm, III tip — 10—15 sm va IV tip — 15—20 sm bo‘lishi lozim."
+    ]
+  },
+  {
+    "id": 140,
+    "question": "Simpodial meva shoxidagi bo'g'imlar uzunligi 2-5 sm bo'lsa qaysi tipga kiradi?",
+    "options": [
+      "Ikkinchi tip shoxga kiradi",
+      "Uchinchi tip shoxga kiradi",
+      "To'rtinchi tip shoxga kiradi",
+      "#Birinchi tip shoxga kiradi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Birinchi tip shoxga kiradi",
+    "sourceExcerpts": [
+      "Poyasining 4—6-barglari qo‘ltig‘idan simpodial shoxlar paydo bo‘ladi. Ularning soni 15—20 ta bo‘lishi mumkin. Simpodial shoxlar 4 tipga bo‘linadi. Bunda hosil shoxdagi bo‘g‘imlarning uzunligi hisobga olinadi: I tip — 2—5 sm, II tip — 5—10 sm, III tip — 10—15 sm va IV tip — 15—20 sm bo‘lishi lozim."
+    ]
+  },
+  {
+    "id": 141,
+    "question": "Paxta tolasining uzunligi 40-41 mm bo'lsa qaysi tipga mansub bo'ladi?",
+    "options": [
+      "#Birinchi tip tolasiga kiradi",
+      "Uchinchi tip tolasiga kiradi",
+      "Beshinchi tip tolasiga kiradi",
+      "Oltinchi tip tolasiga kiradi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Birinchi tip tolasiga kiradi",
+    "sourceExcerpts": [
+      "Chigit tuxumsimon yoki noksimon shaklda bo‘lib, uzunligi 0,6—1,5 sm, diametri 0,5—0,8 sm keladi.  Chigitning 1000 ta donasi vazni 80—160 g, uning mag‘zida 22—29 foiz yog‘, 20—22 foiz oqsil bor. Paxta tolasining uzunligi 40—41 mm bo‘lsa — I tipga, 38—39 mm bo‘lsa — II tipga, 37—38 bo‘lsa — III tipga, 35—36 mm bo‘lsa — IV tipga, 33—34 mm bo‘lsa — V tipga, 32—33 bo‘lsa — VI tipga mansub bo‘ladi. Ingichka tolali paxtalar — III tipga, oddiy paxta tolalari esa — IV, V, VI tiplarga kiradi."
+    ]
+  },
+  {
+    "id": 142,
+    "question": "Ingichka tolali paxta navlari tolasining uzunligi bo'yicha qaysi tipga kiradi?",
+    "options": [
+      "Birinchi tip tolasiga kiradi",
+      "#Uchinchi tip tolasiga kiradi",
+      "Beshinchi tip tolasiga kiradi",
+      "Oltinchi tip tolasiga kiradi"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Uchinchi tip tolasiga kiradi",
+    "sourceExcerpts": [
+      "Chigit tuxumsimon yoki noksimon shaklda bo‘lib, uzunligi 0,6—1,5 sm, diametri 0,5—0,8 sm keladi.  Chigitning 1000 ta donasi vazni 80—160 g, uning mag‘zida 22—29 foiz yog‘, 20—22 foiz oqsil bor. Paxta tolasining uzunligi 40—41 mm bo‘lsa — I tipga, 38—39 mm bo‘lsa — II tipga, 37—38 bo‘lsa — III tipga, 35—36 mm bo‘lsa — IV tipga, 33—34 mm bo‘lsa — V tipga, 32—33 bo‘lsa — VI tipga mansub bo‘ladi. Ingichka tolali paxtalar — III tipga, oddiy paxta tolalari esa — IV, V, VI tiplarga kiradi."
+    ]
+  },
+  {
+    "id": 143,
+    "question": "Chigit ekilishi uchun tuproqning 10 sm qatlamida harorat necha daraja bo'lishi shart?",
+    "options": [
+      "5-8 gradus issiqda",
+      "20-25 gradus issiqda",
+      "#14-16 gradus issiqda",
+      "30-35 gradus issiqda"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "14-16 gradus issiqda",
+    "sourceExcerpts": [
+      "Chigitning yerdan ko‘karib chiqishi uchun tuproqning  10 sm qatlamida harorat 14—16°S bo‘lishi lozim. Agar u 12°S da ekilsa — 16 kunda, 18°S da ekilsa — 10 kunda, 25°S da ekilsa — 5 kunda un ib chiqadi. o‘zaning yaxshi o‘sib rivojlanishi uchun 25—36°S harorat zarur. Agar harorat 17—20°S dan pasayib yoki 38—40°S dan ko‘tarilib   ketsa, unga yomon ta’sir qiladi. Harorat 0°S dan pasayib ketsa o‘simlik nobud bo‘ladi."
+    ]
+  },
+  {
+    "id": 144,
+    "question": "G'o'zaning pishib yetilishi uchun jami foydali harorat yig'indisi necha daraja?",
+    "options": [
+      "800-1000 gradus issiqlik",
+      "3000-3500 gradus issiqlik",
+      "500-600 gradus issiqlik",
+      "#1700-2000 gradus issiqlik"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "1700-2000 gradus issiqlik",
+    "sourceExcerpts": [
+      "G‘o‘za ekilgandan toki pishib yetilguncha 1700—2000°S foydali harorat talab qiladi. Bu quyidagicha taqsimlanadi: chigit ekilgandan unib chiqquncha 84°S, shonalaguncha 500°S, gullaguncha 950°S va pishguncha 680°S."
+    ]
+  },
+  {
+    "id": 145,
+    "question": "O'rta tolali paxta navlarining vegetatsiya davri necha kunni tashkil etadi?",
+    "options": [
+      "#125-150 kun oralig'ida",
+      "80-100 kun oralig'ida",
+      "180-200 kun oralig'ida",
+      "210-230 kun oralig'ida"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "125-150 kun oralig'ida",
+    "sourceExcerpts": [
+      "1. O‘rta tolali oddiy paxta navlari uchun 125 —150 kun."
+    ]
+  },
+  {
+    "id": 146,
+    "question": "Ingichka tolali paxta navlarining vegetatsiya davri necha kun davom etadi?",
+    "options": [
+      "100-110 kun oralig'ida",
+      "#145-150 kun oralig'ida",
+      "180-190 kun oralig'ida",
+      "200-220 kun oralig'ida"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "145-150 kun oralig'ida",
+    "sourceExcerpts": [
+      "2. Ingichka tolali paxta navlari uchun 145—150 kun. G‘o‘za quyoshli yorug‘ kunlarni yoqtiradi. Shunday bo‘lganda fotosintez  yaxshi o‘tadi. Yoki 1 soatda 1 m2 barg yuzasida 1,46 g quruq modda hosil qiladi. Havo bulut bo‘lganda esa assimilyatsiya mahsuli juda kama-yib 0,0073 g ni tashkil qiladi. Shuning uchun g‘o‘za qalinligi me’yorida bo‘lisi begona o‘tlardan xoli va salqinda qolmaslik kerak."
+    ]
+  },
+  {
+    "id": 147,
+    "question": "G'o'za urug'i ekilayotganda kasalliklarga qarshi qaysi preparat bilan dorilanadi?",
+    "options": [
+      "Tur preparati vositasi",
+      "2,4-D preparat vositasi",
+      "#Fentiuram preparati bilan",
+      "K-4 preparati vositasi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Fentiuram preparati bilan",
+    "sourceExcerpts": [
+      "Chigit ekish.  Chigitni ekishdan oldin oftobga yoyib 5—6 kun qizdiriladi. Kasallik va zararkunandalarga qarshi dorilanadi. Bunda «fentiuram» preparatidan foydalaniladi. Tukli chigitni ekish oldidan namlanadi. Buning uchun 1 t chigitga birinchi namlanganda  300 l, keyingi ikkinchi va uchinchi namlashlarda esa 600 l dan suv sarflanadi. Ekishning daslabki davrlarida 12 soat, keyinchalik esa 18 soatgacha namlanadi. Tuksizlantirilgan chigitlar quruqligicha ekiladi."
+    ]
+  },
+  {
+    "id": 148,
+    "question": "Tuksizlantirilgan chigitni ekish miqdori har gektarga necha kg belgilanadi?",
+    "options": [
+      "60-70 kg miqdorida",
+      "10-15 kg miqdorida",
+      "100-120 kg miqdorida",
+      "#25-30 kg miqdorida"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "25-30 kg miqdorida",
+    "sourceExcerpts": [
+      "Chigit ekish  miqdori tuksizlantirilgan bo‘lsa har gektarga 25—30 kg, tukli bo‘lsa 60—70 kg belgilanadi."
+    ]
+  },
+  {
+    "id": 149,
+    "question": "Tukli chigitni ekish miqdori har gektarga necha kg qilib belgilanadi?",
+    "options": [
+      "#60-70 kg miqdorida",
+      "25-30 kg miqdorida",
+      "10-15 kg miqdorida",
+      "100-120 kg miqdorida"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "60-70 kg miqdorida",
+    "sourceExcerpts": [
+      "Chigit ekish  miqdori tuksizlantirilgan bo‘lsa har gektarga 25—30 kg, tukli bo‘lsa 60—70 kg belgilanadi."
+    ]
+  },
+  {
+    "id": 150,
+    "question": "G'o'za urug'ining tuproqqa ekilish chuqurligi necha sm bo'lishi kifoya qiladi?",
+    "options": [
+      "1-2 sm chuqurlikda",
+      "#4-6 sm chuqurlikda",
+      "10-12 sm chuqurlikda",
+      "15-18 sm chuqurlikda"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "4-6 sm chuqurlikda",
+    "sourceExcerpts": [
+      "Chigitning ekish chuqurligi 4—6 sm bo‘lishi kifoyadir."
+    ]
+  },
+  {
+    "id": 151,
+    "question": "Yagana qilingandan keyin gektariga o'rta tolali paxtadan necha tup ko'chat qoldiriladi?",
+    "options": [
+      "50-60 ming tup",
+      "250-300 ming tup",
+      "#110-170 ming tup",
+      "10-20 ming tup"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "110-170 ming tup",
+    "sourceExcerpts": [
+      "Yagana qilingandan keyin har gektarga o‘rta tolali paxta  navlaridan 110—170 ming tup ko‘chat qoldiriladi. G‘o‘za 1—2 chin barg chiqargunga qadar yaganani tugallash lozim."
+    ]
+  },
+  {
+    "id": 152,
+    "question": "G'o'zadan bir tonna paxta hosili yetishtirish uchun necha kg azot talab etiladi?",
+    "options": [
+      "20 kg azot elementi",
+      "100 kg azot elementi",
+      "10 kg azot elementi",
+      "#60 kg azot elementi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "60 kg azot elementi",
+    "sourceExcerpts": [
+      "O‘g‘itlash. Yerlarga navbatlab har 3—4 yilda gektariga 30—40 t dan organik (go‘ng hisobida) o‘g‘it solib turiladi. Bu ish shudgorlash oldidan amalga oshiriladi. Go‘ng albatta chirigan bo‘lishi shart. Organik o‘g‘it solingan maydonlarda mikroelementlarning miqdori  ham oshadi. Paxta mineral o‘g‘itlardan azot, fosfor va kaliyga talabchan. o‘za 1 t paxta hosili yetishtirish uchun 60 kg azot, 20 kg fosfor va 50 kg kaliy elementi talab qiladi. Ingichka tolali g‘o‘zalar esa yana 10—15 foiz oshiqroq iste’mol qiladi."
+    ]
+  },
+  {
+    "id": 153,
+    "question": "Paxtadan bir tonna hosil yetishtirish uchun necha kg fosfor elementi sarflanadi?",
+    "options": [
+      "#20 kg fosfor elementi",
+      "60 kg fosfor elementi",
+      "50 kg fosfor elementi",
+      "100 kg fosfor elementi"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "20 kg fosfor elementi",
+    "sourceExcerpts": [
+      "O‘g‘itlash. Yerlarga navbatlab har 3—4 yilda gektariga 30—40 t dan organik (go‘ng hisobida) o‘g‘it solib turiladi. Bu ish shudgorlash oldidan amalga oshiriladi. Go‘ng albatta chirigan bo‘lishi shart. Organik o‘g‘it solingan maydonlarda mikroelementlarning miqdori  ham oshadi. Paxta mineral o‘g‘itlardan azot, fosfor va kaliyga talabchan. o‘za 1 t paxta hosili yetishtirish uchun 60 kg azot, 20 kg fosfor va 50 kg kaliy elementi talab qiladi. Ingichka tolali g‘o‘zalar esa yana 10—15 foiz oshiqroq iste’mol qiladi."
+    ]
+  },
+  {
+    "id": 154,
+    "question": "Paxta hosilining shudgorlashdan oldin fosforli o'g'itining necha foizi solinadi?",
+    "options": [
+      "20 foiz miqdori",
+      "#70 foiz miqdori",
+      "100 foiz miqdori",
+      "10 foiz miqdori"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "70 foiz miqdori",
+    "sourceExcerpts": [
+      "Fosfor o‘g‘itining 70 foizi va kaliyning 50 foizi shudgorlashdan oldin beriladi. Fosforning qolgan qismi chigit ekish va birinchi  oziqlantirish paytida, kaliyning qolgan qismi esa ikkinchi oziqlantirishda ishlatiladi."
+    ]
+  },
+  {
+    "id": 155,
+    "question": "O'rta tolali paxta navlarini zamburug'li qaysi kasallik zararlaydi?",
+    "options": [
+      "Fuzarioz kasalligi",
+      "Qorakuya don kasalligi turi",
+      "#Vertitsillyoz vilt kasalligi",
+      "Un-shudring zang kasalligi"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Vertitsillyoz vilt kasalligi",
+    "sourceExcerpts": [
+      "Paxta vilti infeksion kasallik bo‘lib, uning 2 turi bor. O‘rta tolali paxtani vertitsillyoz, ingichka tolali paxtani esa, fuzarioz zararlantiradi. Vilt kassaligining qo‘zg‘atuvchisi vertitsilium paxtadan tashqari 40 dan ortiq madaniylashgan va yovvoyi o‘simliklarga zarar yetkazadi. G‘o‘za vilt kasalligi deyiladi, aslida esa bu infeksion kasallik tuproqda bo‘lib, tuproqdan ildiz orqali o‘simlikni butun tanasini zararlantiradi."
+    ]
+  },
+  {
+    "id": 156,
+    "question": "Ingichka tolali paxta navlariga vilt kasalligining qaysi turi zarar yetkazadi?",
+    "options": [
+      "Vertitsillyoz kasalligi",
+      "Un-shudring zang kasalligi",
+      "Qorakuya don kasalligi",
+      "#Fuzarioz vilt kasalligi"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Fuzarioz vilt kasalligi",
+    "sourceExcerpts": [
+      "Paxta vilti infeksion kasallik bo‘lib, uning 2 turi bor. O‘rta tolali paxtani vertitsillyoz, ingichka tolali paxtani esa, fuzarioz zararlantiradi. Vilt kassaligining qo‘zg‘atuvchisi vertitsilium paxtadan tashqari 40 dan ortiq madaniylashgan va yovvoyi o‘simliklarga zarar yetkazadi. G‘o‘za vilt kasalligi deyiladi, aslida esa bu infeksion kasallik tuproqda bo‘lib, tuproqdan ildiz orqali o‘simlikni butun tanasini zararlantiradi."
+    ]
+  }
+]
